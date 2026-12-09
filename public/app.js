@@ -1,5 +1,6 @@
 import { CURATED_NEWS } from "/data/curated.js";
 import { createTokenChart } from "/token-chart.js";
+import { createGuideSection } from "/guide-section.js";
 
 const UI = {
   es: {
@@ -20,6 +21,7 @@ const UI = {
     kpiSources: "Fuentes monitoreadas",
     tabNews: "Noticias en vivo",
     tabBenchmarks: "📊 Economía de tokens",
+    tabGuide: "🧭 Guía de uso",
     tabSources: "Fuentes e importar",
     showNow: "Mostrar ahora",
     presetAll: "Todo el catálogo",
@@ -231,6 +233,7 @@ const UI = {
     kpiSources: "Monitored sources",
     tabNews: "Live news",
     tabBenchmarks: "📊 Token economics",
+    tabGuide: "🧭 AI Playbook",
     tabSources: "Sources & import",
     showNow: "Show now",
     presetAll: "Full catalog",
@@ -1197,6 +1200,14 @@ function renderSources() {
 }
 
 const tokenChart = createTokenChart({ getLang: () => currentLang });
+const guideSection = createGuideSection({
+  getLang: () => currentLang,
+  onOpenTokensProfile(profile) {
+    tokenChart.setProfile(profile);
+    showTab("comparativos");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  },
+});
 
 function updateLiveBar() {
   const dict = L();
@@ -1232,6 +1243,7 @@ function setLanguage(lang) {
   applyStaticI18n();
   buildFilters();
   tokenChart.render();
+  guideSection.render();
   renderSources();
   updateLiveBar();
   render(false);
@@ -1339,7 +1351,7 @@ function applyPreset(name) {
 
 function showTab(tab) {
   document.querySelectorAll("nav.tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab));
-  ["noticias", "comparativos", "fuentes"].forEach((x) => $("#tab-" + x).classList.toggle("hidden", x !== tab));
+  ["noticias", "comparativos", "guia", "fuentes"].forEach((x) => $("#tab-" + x).classList.toggle("hidden", x !== tab));
 }
 
 function copyText(txt, btn) {
@@ -1588,6 +1600,7 @@ setInterval(() => {
 initTheme();
 applyStaticI18n();
 tokenChart.render();
+guideSection.render();
 buildFilters();
 render();
 await loadInitialStaticSnapshot();

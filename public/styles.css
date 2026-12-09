@@ -1285,3 +1285,146 @@ body.modal-open { overflow: hidden; }
   .te-bar-val { text-align: left; flex-direction: row; gap: 8px; align-items: baseline; }
   .te-ins-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* AI Usage Guide Section */
+.guide-hero {
+  margin-bottom: 18px;
+}
+.guide-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.guide-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.guide-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.guide-card-head h3 {
+  margin: 4px 0 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  line-height: 1.22;
+}
+.guide-ideal {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.guide-models-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 11px 14px;
+}
+.guide-models-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.guide-model-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 10px;
+  font-size: 13px;
+  align-items: baseline;
+}
+.guide-tier {
+  font-weight: 600;
+  color: var(--mute);
+}
+.guide-names {
+  font-size: 12.2px;
+  color: var(--ink);
+}
+
+.guide-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.guide-col {
+  border-radius: 9px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+}
+.guide-col-ok {
+  background: var(--acc-soft);
+  border-color: var(--acc);
+}
+.guide-col-warn {
+  background: var(--warn-soft);
+  border-color: var(--warn);
+}
+.guide-col-title {
+  font-weight: 700;
+  font-size: 12.5px;
+  margin-bottom: 6px;
+  color: var(--ink);
+}
+.guide-col ul {
+  margin: 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13.2px;
+  color: var(--ink-soft);
+}
+
+.guide-playbook {
+  background: var(--surface-alt);
+  border-left: 3px solid var(--acc);
+  border-radius: 0 9px 9px 0;
+  padding: 11px 14px;
+}
+.guide-playbook p {
+  margin: 0;
+  font-size: 13.6px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.mistakes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+.mistake-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--warn);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.mistake-title {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: var(--ink);
+}
+.mistake-card p {
+  margin: 0;
+  font-size: 13.2px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+@media (max-width: 780px) {
+  .guide-cols { grid-template-columns: 1fr; }
+  .guide-model-row { grid-template-columns: 1fr; gap: 2px; }
+  .mistakes-grid { grid-template-columns: 1fr; }
+}

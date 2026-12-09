@@ -702,6 +702,15 @@ export function createTokenChart({ getLang }) {
 
   return {
     render,
+    setProfile(profileKey) {
+      const p = PROFILES[profileKey];
+      if (!p) return;
+      state.profile = profileKey;
+      state.inK = p.inK;
+      state.cacheK = p.cacheK;
+      state.outK = p.outK;
+      render();
+    },
     setLiveItems(items) {
       parseLiveOpenRouter(items);
       if (state.includeLiveOr) render();
