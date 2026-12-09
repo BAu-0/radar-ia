@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import liveHandler from "./api/live.js";
 import translateHandler from "./api/translate.js";
+import articleHandler from "./api/article.js";
 
 const PORT = Number(process.env.PORT || 3000);
 const PUBLIC_DIR = path.join(process.cwd(), "public");
@@ -20,7 +21,7 @@ const MIME = {
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", `http://localhost:${PORT}`);
 
-  if (url.pathname === "/api/live" || url.pathname === "/api/translate") {
+  if (url.pathname === "/api/live" || url.pathname === "/api/translate" || url.pathname === "/api/article") {
     req.query = Object.fromEntries(url.searchParams.entries());
     const wrappedRes = {
       statusCode: 200,
@@ -35,7 +36,12 @@ const server = http.createServer(async (req, res) => {
       },
     };
     try {
-      const fn = url.pathname === "/api/translate" ? translateHandler : liveHandler;
+      const fn =
+        url.pathname === "/api/translate"
+          ? translateHandler
+          : url.pathname === "/api/article"
+          ? articleHandler
+          : liveHandler;
       await fn(req, wrappedRes);
     } catch (err) {
       res.statusCode = 500;

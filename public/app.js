@@ -50,8 +50,32 @@ const UI = {
     tryIt: "Pruébalo:",
     copy: "Copiar",
     copied: "¡Copiado!",
-    openSource: "Abrir fuente ↗",
+    openSource: "Ir a la fuente / repo ↗",
+    readMore: "Leer resumen y ejemplos →",
     source2: "Fuente 2 ↗",
+    hnComments: "Comentarios en HN ↗",
+    arxivPdf: "Ver PDF (arXiv) ↗",
+    shareLink: "Copiar enlace",
+    kickerSimple: "01 · ¿Qué es? (Resumen sencillo)",
+    kickerTech: "02 · Detalle técnico",
+    kickerExamples: "03 · Ejemplos de cómo usarlo",
+    viewOrigReader: "Ver escrito original",
+    hideOrigReader: "Ocultar escrito original",
+    origBoxLabel: "Texto original de la fuente",
+    enrichingNote: "Analizando repositorio / fuente en vivo para generar ficha técnica y ejemplos…",
+    kindLabels: {
+      mcp: "Servidor MCP",
+      skill: "Skill de IA",
+      agent: "Herramienta de agentes",
+      repo: "Proyecto open source",
+      release: "Actualización oficial",
+      hf: "Modelo abierto",
+      openrouter: "Nuevo modelo en API",
+      arxiv: "Investigación IA",
+      hn: "Comunidad técnica",
+      curated: "Nota curada",
+      blog: "Novedad IA",
+    },
     promote: "Promover",
     discard: "Descartar",
     officialSource: "fuente oficial",
@@ -204,8 +228,32 @@ const UI = {
     tryIt: "Try it:",
     copy: "Copy",
     copied: "Copied!",
-    openSource: "Open source ↗",
+    openSource: "Open original source / repo ↗",
+    readMore: "Read brief & examples →",
     source2: "Source 2 ↗",
+    hnComments: "HN discussion ↗",
+    arxivPdf: "View PDF (arXiv) ↗",
+    shareLink: "Copy link",
+    kickerSimple: "01 · What is it? (Plain summary)",
+    kickerTech: "02 · Technical details",
+    kickerExamples: "03 · Practical usage examples",
+    viewOrigReader: "View original text",
+    hideOrigReader: "Hide original text",
+    origBoxLabel: "Original source text",
+    enrichingNote: "Inspecting repository / source live to build technical details and usage examples…",
+    kindLabels: {
+      mcp: "MCP Server",
+      skill: "AI Skill",
+      agent: "Agent Tool",
+      repo: "Open-Source Project",
+      release: "Official Release",
+      hf: "Open Model",
+      openrouter: "New API Model",
+      arxiv: "AI Research",
+      hn: "Community Spotlight",
+      curated: "Curated Brief",
+      blog: "AI News",
+    },
     promote: "Promote",
     discard: "Dismiss",
     officialSource: "official source",
@@ -526,6 +574,9 @@ let secondsLeft = REFRESH_INTERVAL_SEC;
 let visibleLimit = PAGE_SIZE;
 let lastRenderedSlice = [];
 const selCats = new Set();
+const readerCache = new Map();
+let activeReaderItem = null;
+let readerFetchToken = 0;
 
 function L() {
   return UI[currentLang];
@@ -629,12 +680,54 @@ function buildFilters() {
     provs.map((p) => `<option${p === cur ? " selected" : ""}>${esc(p)}</option>`).join("");
 }
 
+function detectItemKindKey(n) {
+  const id = String(n.id || "");
+  const text = `${n.t || ""} ${n.r || ""}`.toLowerCase();
+  if (n.e && n.e !== "sin-revisar") return "curated";
+  if (id.startsWith("ghrepo-")) {
+    if (text.includes("mcp")) return "mcp";
+    if (text.includes("skill") || (n.c || []).includes("skills")) return "skill";
+    if ((n.c || []).includes("agentes")) return "agent";
+    return "repo";
+  }
+  if (id.startsWith("gh-")) return "release";
+  if (id.startsWith("hf-")) return "hf";
+  if (id.startsWith("or-")) return "openrouter";
+  if (id.startsWith("arxiv-")) return "arxiv";
+  if (id.startsWith("hn-")) return "hn";
+  return "blog";
+}
+
+function formatEditorialHeadline(n, disp, dict) {
+  const kindKey = detectItemKindKey(n);
+  const kicker = dict.kindLabels[kindKey] || dict.kindLabels.blog;
+  let headline = disp.t || n.t;
+  let slug = "";
+
+  const repoMatch = headline.match(/^([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+):\s*(.+)$/s);
+  if (repoMatch) {
+    slug = repoMatch[1];
+    headline = repoMatch[2].trim();
+  } else if (kindKey === "hf") {
+    slug = String(n.t || "").replace(/^Hugging Face:\s*/i, "").trim();
+    headline = currentLang === "en" ? `Open-weight model ${slug}` : `Nuevo modelo abierto: ${slug}`;
+  } else if (kindKey === "openrouter") {
+    headline = headline.replace(/^(?:Nuevo en OpenRouter|New on OpenRouter):\s*/i, "").trim();
+  }
+
+  if (headline && /^[a-zñáéíóú]/.test(headline)) {
+    headline = headline[0].toUpperCase() + headline.slice(1);
+  }
+  return { kindKey, kicker, slug, headline };
+}
+
 function renderCard(n) {
   const dict = L();
   const isAuto = n.e === "sin-revisar";
   const isAlert = isAuto && n.al;
   const cls = `card${isAlert ? " is-alert" : ""}${!isAuto ? " is-curated" : ""}`;
   const disp = getDisplayFields(n);
+  const ed = formatEditorialHeadline(n, disp, dict);
 
   const langName = disp.srcLang && dict.langNames?.[disp.srcLang];
   const trBtnLabel = disp.isTranslatedView
@@ -643,13 +736,16 @@ function renderCard(n) {
       : dict.translatedBadge
     : dict.originalBadge;
 
+  const shortSummary = disp.r.length > 220 ? disp.r.slice(0, 217).replace(/\s+\S*$/, "") + "…" : disp.r;
+
   return `
-    <article class="${cls}" data-id="${esc(n.id)}">
+    <article class="${cls}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(ed.headline)}">
       <div class="meta">
+        <span class="card-kicker">${esc(ed.kicker)}</span>
+        ${ed.slug ? `<span class="repo-pill" title="${esc(ed.slug)}">${esc(ed.slug)}</span>` : ""}
         <span class="mono">${esc(n.f)}</span>
         <span>·</span>
         <span class="prov-badge">${esc(n.p)}</span>
-        <span class="tag st-${esc(n.e)}">${esc(dict.estLabel[n.e] || n.e)}</span>
         ${
           isAuto
             ? isAlert
@@ -658,37 +754,164 @@ function renderCard(n) {
             : `<span class="d-score" title="${n.d}/5">${"●".repeat(n.d || 0)}${"○".repeat(5 - (n.d || 0))}</span>`
         }
       </div>
-      <h3><a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">${esc(disp.t)}</a></h3>
-      <div class="summary">${esc(disp.r)}</div>
+      <h3>${esc(ed.headline)}</h3>
+      <div class="summary">${esc(shortSummary)}</div>
       ${
         disp.hasTranslation
           ? `<div><button class="tr-toggle${disp.isTranslatedView ? "" : " showing-orig"}" data-toggle-tr="${esc(n.id)}">${esc(trBtnLabel)}</button></div>`
           : ""
       }
-      ${
-        n.x
-          ? `<div class="probar">
-               <div class="probar-body"><b>${esc(dict.tryIt)}</b> <code>${esc(n.x)}</code></div>
-               <button class="copy-mini" data-copy-cmd="${esc(n.x)}">${esc(dict.copy)}</button>
-             </div>`
-          : ""
-      }
       <div class="meta">${n.c.map((c) => `<span class="tag">${esc(dict.cats[c] || c)}</span>`).join("")}</div>
       <div class="card-foot">
-        <div>
-          <a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">${esc(dict.openSource)}</a>
-          ${n.u2 ? ` · <a href="${esc(n.u2)}" target="_blank" rel="noopener noreferrer">${esc(dict.source2)}</a>` : ""}
-        </div>
+        <span class="read-cta">${esc(dict.readMore)}</span>
         ${
           isAuto
             ? `<div class="card-actions">
                  <button class="copy-mini" data-copy="${esc(n.id)}">${esc(dict.promote)}</button>
                  <button class="copy-mini" data-desc="${esc(n.id)}">${esc(dict.discard)}</button>
                </div>`
-            : `<span class="tag">${n.v === "oficial" ? esc(dict.officialSource) : esc(n.v)}</span>`
+            : `<span class="tag st-${esc(n.e)}">${esc(dict.estLabel[n.e] || n.e)}</span>`
         }
       </div>
     </article>`;
+}
+
+function renderReaderExamples(examples, dict) {
+  if (!examples || !examples.length) {
+    return `<p class="muted">—</p>`;
+  }
+  return examples
+    .map(
+      (ex, idx) => `
+      <div class="example-card">
+        <div class="example-head">
+          <span class="example-title">${idx + 1}. ${esc(ex.title || "")}</span>
+          ${ex.code ? `<button class="copy-mini" data-copy-ex="${idx}">${esc(dict.copy)}</button>` : ""}
+        </div>
+        ${ex.description ? `<p class="example-desc">${esc(ex.description)}</p>` : ""}
+        ${ex.code ? `<pre class="example-code"><code>${esc(ex.code)}</code></pre>` : ""}
+      </div>`
+    )
+    .join("");
+}
+
+function populateReaderView(item, brief) {
+  const dict = L();
+  const disp = getDisplayFields(item);
+  const ed = formatEditorialHeadline(item, disp, dict);
+
+  $("#kickerSimple").textContent = dict.kickerSimple;
+  $("#kickerTech").textContent = dict.kickerTech;
+  $("#kickerExamples").textContent = dict.kickerExamples;
+
+  const badges = [
+    `<span class="card-kicker">${esc(brief?.badgeLabel || ed.kicker)}</span>`,
+    brief?.repoSlug || ed.slug ? `<span class="repo-pill">${esc(brief?.repoSlug || ed.slug)}</span>` : "",
+    `<span class="tag st-${esc(item.e)}">${esc(dict.estLabel[item.e] || item.e)}</span>`,
+    ...(item.c || []).map((c) => `<span class="tag">${esc(dict.cats[c] || c)}</span>`),
+  ];
+  $("#readerBadges").innerHTML = badges.filter(Boolean).join("");
+  $("#readerTitle").textContent = brief?.headline || ed.headline;
+  $("#readerSubmeta").innerHTML = `<span class="mono">${esc(item.f)}</span><span>·</span><span class="prov-badge">${esc(item.p)}</span>`;
+
+  const origBtn = $("#readerOrigBtn");
+  const origBox = $("#readerOrigBox");
+  origBox.classList.add("hidden");
+  const hasOrigDiff = Boolean(item.t && (item.t !== (brief?.headline || ed.headline) || NON_LATIN_RE.test(item.t)));
+  if (hasOrigDiff) {
+    origBtn.classList.remove("hidden", "showing-orig");
+    origBtn.textContent = dict.viewOrigReader;
+    const detCode = brief?.detectedLang || disp.srcLang;
+    const detName = detCode && dict.langNames?.[detCode] ? ` (${dict.langNames[detCode]})` : "";
+    $("#readerOrigLbl").textContent = `${dict.origBoxLabel}${detName}`;
+    $("#readerOrigTitle").textContent = item.t;
+    $("#readerOrigSummary").textContent = item.r || "";
+  } else {
+    origBtn.classList.add("hidden");
+  }
+
+  $("#readerSimple").textContent = brief?.simpleSummary || disp.r || disp.t;
+  $("#readerTech").textContent = brief?.technicalSummary || (item.x ? `${dict.tryIt} ${item.x}` : disp.r);
+  const bullets = Array.isArray(brief?.technicalBullets) ? brief.technicalBullets : [];
+  $("#readerBullets").innerHTML = bullets.map((b) => `<li>${esc(b)}</li>`).join("");
+  $("#readerBullets").classList.toggle("hidden", !bullets.length);
+
+  const examples = Array.isArray(brief?.examples) ? brief.examples : [];
+  $("#readerExamples").innerHTML = renderReaderExamples(examples, dict);
+  $("#readerExamples").dataset.examples = JSON.stringify(examples.map((e) => e.code || ""));
+
+  const links = [
+    `<a class="btn-sm primary" href="${esc(item.u)}" target="_blank" rel="noopener noreferrer">${esc(dict.openSource)}</a>`,
+    item.u2 ? `<a class="btn-sm" href="${esc(item.u2)}" target="_blank" rel="noopener noreferrer">${esc(dict.source2)}</a>` : "",
+    brief?.hnCommentsUrl ? `<a class="btn-sm" href="${esc(brief.hnCommentsUrl)}" target="_blank" rel="noopener noreferrer">${esc(dict.hnComments)}</a>` : "",
+    brief?.pdfUrl ? `<a class="btn-sm" href="${esc(brief.pdfUrl)}" target="_blank" rel="noopener noreferrer">${esc(dict.arxivPdf)}</a>` : "",
+  ];
+  $("#readerFooter").innerHTML = `
+    <div class="reader-footer-links">${links.filter(Boolean).join("")}</div>
+    <div class="reader-footer-links">
+      <button class="btn-sm" id="readerShareBtn">${esc(dict.shareLink)}</button>
+    </div>`;
+}
+
+async function openReader(item) {
+  if (!item) return;
+  activeReaderItem = item;
+  const token = ++readerFetchToken;
+  const lang = currentLang;
+  const key = `${lang}::${item.id}`;
+
+  document.body.classList.add("modal-open");
+  $("#readerOverlay").classList.remove("hidden");
+  try {
+    history.replaceState(null, "", `#nota=${encodeURIComponent(item.id)}`);
+  } catch {}
+
+  if (readerCache.has(key)) {
+    $("#readerLoading").classList.add("hidden");
+    populateReaderView(item, readerCache.get(key));
+    return;
+  }
+
+  const dict = L();
+  populateReaderView(item, {
+    simpleSummary: getDisplayFields(item).r || dict.enrichingNote,
+    technicalSummary: dict.enrichingNote,
+    technicalBullets: [],
+    examples: item.x
+      ? [{ title: dict.tryIt.replace(/:$/, ""), description: "", code: item.x }]
+      : [],
+  });
+  $("#readerLoading").classList.remove("hidden");
+
+  try {
+    const res = await fetch("/api/article", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ item, lang }),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const brief = await res.json();
+    readerCache.set(key, brief);
+    if (token === readerFetchToken && activeReaderItem?.id === item.id && currentLang === lang) {
+      $("#readerLoading").classList.add("hidden");
+      populateReaderView(item, brief);
+    }
+  } catch {
+    if (token === readerFetchToken) {
+      $("#readerLoading").classList.add("hidden");
+    }
+  }
+}
+
+function closeReader() {
+  activeReaderItem = null;
+  document.body.classList.remove("modal-open");
+  $("#readerOverlay").classList.add("hidden");
+  if (location.hash.startsWith("#nota=")) {
+    try {
+      history.replaceState(null, "", location.pathname + location.search);
+    } catch {}
+  }
 }
 
 async function translateVisibleCards(slice) {
@@ -937,6 +1160,7 @@ function setLanguage(lang) {
   renderSources();
   updateLiveBar();
   render(false);
+  if (activeReaderItem) openReader(activeReaderItem);
 }
 
 async function loadInitialStaticSnapshot() {
@@ -1139,35 +1363,85 @@ $("#loadMoreBtn").addEventListener("click", () => {
 
 $("#list").addEventListener("click", (e) => {
   const btn = e.target.closest("button");
-  if (!btn) return;
-  const d = btn.dataset;
-  if (d.toggleTr) {
-    if (showOriginalIds.has(d.toggleTr)) showOriginalIds.delete(d.toggleTr);
-    else showOriginalIds.add(d.toggleTr);
-    const item = lastRenderedSlice.find((x) => x.id === d.toggleTr);
-    const card = btn.closest("article");
-    if (item && card) card.outerHTML = renderCard(item);
-  } else if (d.copyCmd) {
-    copyText(d.copyCmd, btn);
-  } else if (d.copy) {
-    const n = getAllItems().find((x) => x.id === d.copy);
-    if (!n) return;
-    const o = {
-      id: n.id, f: n.f, p: n.p, c: n.c, e: "sin-confirmar", v: "secundaria", d: 3,
-      t: n.t, r: n.r.replace(/ \(\+\d+ versión\(es\) anterior\(es\) de este repo en el radar\)$/, ""), x: n.x, u: n.u,
-    };
-    const txt = "{" + Object.keys(o).map((k) => `${k}:${JSON.stringify(o[k])}`).join(",\n ") + "},";
-    copyText(txt, btn);
-  } else if (d.desc) {
-    descartadas.add(d.desc);
-    try { localStorage.setItem(DISCARD_KEY, JSON.stringify([...descartadas])); } catch {}
-    buildFilters();
-    render();
+  if (btn) {
+    e.stopPropagation();
+    const d = btn.dataset;
+    if (d.toggleTr) {
+      if (showOriginalIds.has(d.toggleTr)) showOriginalIds.delete(d.toggleTr);
+      else showOriginalIds.add(d.toggleTr);
+      const item = lastRenderedSlice.find((x) => x.id === d.toggleTr);
+      const card = btn.closest("article");
+      if (item && card) card.outerHTML = renderCard(item);
+    } else if (d.copyCmd) {
+      copyText(d.copyCmd, btn);
+    } else if (d.copy) {
+      const n = getAllItems().find((x) => x.id === d.copy);
+      if (!n) return;
+      const o = {
+        id: n.id, f: n.f, p: n.p, c: n.c, e: "sin-confirmar", v: "secundaria", d: 3,
+        t: n.t, r: n.r.replace(/ \(\+\d+ versión\(es\) anterior\(es\) de este repo en el radar\)$/, ""), x: n.x, u: n.u,
+      };
+      const txt = "{" + Object.keys(o).map((k) => `${k}:${JSON.stringify(o[k])}`).join(",\n ") + "},";
+      copyText(txt, btn);
+    } else if (d.desc) {
+      descartadas.add(d.desc);
+      try { localStorage.setItem(DISCARD_KEY, JSON.stringify([...descartadas])); } catch {}
+      buildFilters();
+      render();
+    }
+    return;
+  }
+
+  const card = e.target.closest("article.card");
+  if (card && card.dataset.id) {
+    const item = getAllItems().find((x) => x.id === card.dataset.id);
+    if (item) openReader(item);
   }
 });
 
+$("#list").addEventListener("keydown", (e) => {
+  if (e.key === "Enter" || e.key === " ") {
+    const card = e.target.closest("article.card");
+    if (card && e.target === card && card.dataset.id) {
+      e.preventDefault();
+      const item = getAllItems().find((x) => x.id === card.dataset.id);
+      if (item) openReader(item);
+    }
+  }
+});
+
+$("#readerCloseBtn").addEventListener("click", closeReader);
+$("#readerOverlay").addEventListener("click", (e) => {
+  if (e.target === $("#readerOverlay")) closeReader();
+});
+$("#readerOrigBtn").addEventListener("click", () => {
+  const box = $("#readerOrigBox");
+  const isHidden = box.classList.toggle("hidden");
+  $("#readerOrigBtn").classList.toggle("showing-orig", !isHidden);
+  $("#readerOrigBtn").textContent = isHidden ? L().viewOrigReader : L().hideOrigReader;
+});
+$("#readerExamples").addEventListener("click", (e) => {
+  const btn = e.target.closest("button[data-copy-ex]");
+  if (!btn) return;
+  try {
+    const list = JSON.parse($("#readerExamples").dataset.examples || "[]");
+    const code = list[Number(btn.dataset.copyEx)];
+    if (code) copyText(code, btn);
+  } catch {}
+});
+$("#readerFooter").addEventListener("click", (e) => {
+  const btn = e.target.closest("#readerShareBtn");
+  if (!btn || !activeReaderItem) return;
+  const shareUrl = `${location.origin}${location.pathname}#nota=${encodeURIComponent(activeReaderItem.id)}`;
+  copyText(shareUrl, btn);
+});
+
 document.addEventListener("keydown", (e) => {
-  if (e.key === "/" && document.activeElement !== $("#q") && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || "")) {
+  if (e.key === "Escape" && activeReaderItem) {
+    closeReader();
+    return;
+  }
+  if (e.key === "/" && !activeReaderItem && document.activeElement !== $("#q") && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || "")) {
     e.preventDefault();
     showTab("noticias");
     $("#q").focus();
@@ -1242,4 +1516,9 @@ renderCalculator();
 buildFilters();
 render();
 await loadInitialStaticSnapshot();
+if (location.hash.startsWith("#nota=")) {
+  const targetId = decodeURIComponent(location.hash.slice(6));
+  const match = getAllItems().find((x) => x.id === targetId);
+  if (match) openReader(match);
+}
 syncLive({ force: false, silent: false });

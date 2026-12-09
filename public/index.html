@@ -284,6 +284,56 @@
     <span id="footerMeta" class="mono"></span>
   </footer>
 
+  <!-- Editorial Article Reader Modal -->
+  <div id="readerOverlay" class="reader-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-dialog">
+      <div class="reader-topbar">
+        <div class="reader-badges" id="readerBadges"></div>
+        <div class="reader-top-actions">
+          <button id="readerOrigBtn" class="tr-toggle hidden"></button>
+          <button id="readerCloseBtn" class="reader-close" aria-label="Cerrar">✕</button>
+        </div>
+      </div>
+
+      <div class="reader-body">
+        <h2 id="readerTitle" class="reader-title"></h2>
+        <div id="readerSubmeta" class="reader-submeta"></div>
+
+        <div id="readerOrigBox" class="reader-orig-box hidden">
+          <div class="reader-orig-lbl" id="readerOrigLbl"></div>
+          <div id="readerOrigTitle" class="reader-orig-title"></div>
+          <div id="readerOrigSummary" class="muted" style="font-size:13px;margin-top:4px"></div>
+        </div>
+
+        <div id="readerLoading" class="reader-loading hidden">
+          <div class="sk-line w-85"></div>
+          <div class="sk-line w-65"></div>
+          <div class="sk-line w-95"></div>
+        </div>
+
+        <div id="readerContent">
+          <section class="reader-sec reader-sec-simple">
+            <div class="sec-kicker" id="kickerSimple">01 · ¿Qué es? (Resumen sencillo)</div>
+            <p id="readerSimple" class="reader-lead"></p>
+          </section>
+
+          <section class="reader-sec">
+            <div class="sec-kicker" id="kickerTech">02 · Detalle técnico</div>
+            <p id="readerTech" class="reader-para"></p>
+            <ul id="readerBullets" class="reader-bullets"></ul>
+          </section>
+
+          <section class="reader-sec">
+            <div class="sec-kicker" id="kickerExamples">03 · Ejemplos de cómo usarlo</div>
+            <div id="readerExamples" class="reader-examples"></div>
+          </section>
+        </div>
+      </div>
+
+      <div class="reader-footer" id="readerFooter"></div>
+    </div>
+  </div>
+
   <script type="module" src="/app.js"></script>
 </body>
 </html>
