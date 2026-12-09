@@ -57,7 +57,9 @@ const UI = {
     officialSource: "fuente oficial",
     alertBadge: "⚡ alerta",
     translatedBadge: "Traducido · Ver original",
-    originalBadge: "Original · Ver traducción",
+    translatedFrom: (name) => `Traducido del ${name} · Ver original`,
+    originalBadge: "Texto original · Ver traducción",
+    langNames: { ko: "coreano", "zh-CN": "chino", zh: "chino", ja: "japonés", ru: "ruso", ar: "árabe", hi: "hindi", th: "tailandés", el: "griego", iw: "hebreo", en: "inglés", fr: "francés", de: "alemán", pt: "portugués" },
     empty: "Sin resultados para estos filtros. Prueba limpiando la búsqueda o cambiando la ventana de fechas.",
     loadMore: (n, rem) => `Cargar ${n} más (${rem} restantes)`,
     countLine: (shown, filtered, total) => `Mostrando ${shown} de ${filtered} resultados (${total} totales)`,
@@ -209,7 +211,9 @@ const UI = {
     officialSource: "official source",
     alertBadge: "⚡ alert",
     translatedBadge: "Translated · View original",
-    originalBadge: "Original · View translation",
+    translatedFrom: (name) => `Translated from ${name} · View original`,
+    originalBadge: "Original text · View translation",
+    langNames: { ko: "Korean", "zh-CN": "Chinese", zh: "Chinese", ja: "Japanese", ru: "Russian", ar: "Arabic", hi: "Hindi", th: "Thai", el: "Greek", iw: "Hebrew", es: "Spanish", fr: "French", de: "German", pt: "Portuguese" },
     empty: "No results match these filters. Try clearing your search or expanding the date range.",
     loadMore: (n, rem) => `Load ${n} more (${rem} remaining)`,
     countLine: (shown, filtered, total) => `Showing ${shown} of ${filtered} results (${total} total)`,
@@ -329,8 +333,9 @@ const IMPORT_KEY = "radarIA.importadas";
 const DISCARD_KEY = "radarIA.descartadas";
 const THEME_KEY = "radarIA.theme";
 const LANG_KEY = "radarIA.lang";
-const TR_CACHE_PREFIX = "radarIA.tr.";
-const MAX_LOCAL_TR_CACHE = 700;
+const TR_CACHE_PREFIX = "radarIA.tr.v2.";
+const MAX_LOCAL_TR_CACHE = 800;
+const NON_LATIN_RE = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff\u0900-\u097f\u0e00-\u0e7f\u0370-\u03ff\u0590-\u05ff]/;
 
 const $ = (s) => document.querySelector(s);
 const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -468,20 +473,21 @@ function isPureCodeTitle(t) {
 
 function needsRemoteTranslation(n, lang) {
   const isAuto = n.e === "sin-revisar";
+  const tHasNonLatin = NON_LATIN_RE.test(n.t || "");
+  const rHasNonLatin = NON_LATIN_RE.test(n.r || "");
+
   if (lang === "es") {
-    // Curated stories are already in Spanish; scraped items are mostly English
-    if (!isAuto) return { needT: false, needR: false };
-    const needT = !isPureCodeTitle(n.t);
-    const needR = Boolean(n.r) && !isSpanishBoilerplateSummary(n.r);
+    // Curated stories are already in Spanish; scraped items may be English, Korean, Chinese, Russian, Japanese, etc.
+    if (!isAuto) return { needT: tHasNonLatin, needR: rHasNonLatin };
+    const needT = tHasNonLatin || !isPureCodeTitle(n.t);
+    const needR = rHasNonLatin || (Boolean(n.r) && !isSpanishBoilerplateSummary(n.r));
     return { needT, needR };
   }
-  // lang === "en"
+  // lang === "en": translate curated Spanish stories AND any scraped item containing non-Latin scripts (Korean, Chinese, Japanese, Russian, etc.)
   if (!isAuto) {
-    // Curated notes are in Spanish -> translate both title & summary to English
     return { needT: true, needR: Boolean(n.r) };
   }
-  // Scraped radar items are already English (only our Spanish boilerplate needs instant local swap)
-  return { needT: false, needR: false };
+  return { needT: tHasNonLatin, needR: rHasNonLatin };
 }
 
 function getDisplayFields(n) {
@@ -490,19 +496,22 @@ function getDisplayFields(n) {
   const showingOriginal = showOriginalIds.has(n.id);
   const localT = localizeBoilerplate(n.t, lang);
   const localR = localizeBoilerplate(n.r, lang);
+  const hasDifferent = Boolean(cached && ((cached.t && cached.t !== n.t && cached.t !== localT) || (cached.r && cached.r !== n.r && cached.r !== localR)));
 
-  if (!showingOriginal && cached && (cached.t !== localT || cached.r !== localR)) {
+  if (!showingOriginal && hasDifferent) {
     return {
       t: cached.t || localT,
       r: cached.r || localR,
+      srcLang: cached.src || "",
       hasTranslation: true,
       isTranslatedView: true,
     };
   }
   return {
-    t: localT,
-    r: localR,
-    hasTranslation: Boolean(cached && (cached.t !== localT || cached.r !== localR)),
+    t: showingOriginal ? n.t : localT,
+    r: showingOriginal ? n.r : localR,
+    srcLang: cached?.src || "",
+    hasTranslation: hasDifferent,
     isTranslatedView: false,
   };
 }
@@ -627,6 +636,13 @@ function renderCard(n) {
   const cls = `card${isAlert ? " is-alert" : ""}${!isAuto ? " is-curated" : ""}`;
   const disp = getDisplayFields(n);
 
+  const langName = disp.srcLang && dict.langNames?.[disp.srcLang];
+  const trBtnLabel = disp.isTranslatedView
+    ? langName && disp.srcLang !== currentLang
+      ? dict.translatedFrom(langName)
+      : dict.translatedBadge
+    : dict.originalBadge;
+
   return `
     <article class="${cls}" data-id="${esc(n.id)}">
       <div class="meta">
@@ -641,14 +657,14 @@ function renderCard(n) {
               : ""
             : `<span class="d-score" title="${n.d}/5">${"●".repeat(n.d || 0)}${"○".repeat(5 - (n.d || 0))}</span>`
         }
-        ${
-          disp.hasTranslation
-            ? `<button class="tr-toggle" data-toggle-tr="${esc(n.id)}">${esc(disp.isTranslatedView ? dict.translatedBadge : dict.originalBadge)}</button>`
-            : ""
-        }
       </div>
       <h3><a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">${esc(disp.t)}</a></h3>
       <div class="summary">${esc(disp.r)}</div>
+      ${
+        disp.hasTranslation
+          ? `<div><button class="tr-toggle${disp.isTranslatedView ? "" : " showing-orig"}" data-toggle-tr="${esc(n.id)}">${esc(trBtnLabel)}</button></div>`
+          : ""
+      }
       ${
         n.x
           ? `<div class="probar">
@@ -725,13 +741,15 @@ async function translateVisibleCards(slice) {
       if (!res.ok) break;
       const data = await res.json();
       const trs = Array.isArray(data?.translations) ? data.translations : [];
+      const dets = Array.isArray(data?.detected) ? data.detected : [];
       if (token !== activeTranslateToken || lang !== currentLang) return;
 
       let updatedAny = false;
       slots.forEach((s) => {
         const tOut = s.tIdx >= 0 && trs[s.tIdx] ? trs[s.tIdx] : s.localT;
         const rOut = s.rIdx >= 0 && trs[s.rIdx] ? trs[s.rIdx] : s.localR;
-        trCache[lang][s.id] = { t: tOut, r: rOut };
+        const src = (s.tIdx >= 0 && dets[s.tIdx]) || (s.rIdx >= 0 && dets[s.rIdx]) || "";
+        trCache[lang][s.id] = { t: tOut, r: rOut, src };
         updatedAny = true;
       });
 

@@ -187,15 +187,26 @@ button, input, select { font-family: inherit; }
 }
 
 .tr-toggle {
-  border: none;
-  background: transparent;
-  color: var(--mute);
+  border: 1px solid var(--line);
+  background: var(--surface-alt);
+  color: var(--ink-soft);
   font-size: 11px;
-  padding: 0;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 999px;
   cursor: pointer;
-  text-decoration: underline dotted;
+  transition: border-color 0.14s, color 0.14s, background 0.14s;
 }
-.tr-toggle:hover { color: var(--acc); }
+.tr-toggle:hover {
+  border-color: var(--acc);
+  color: var(--acc);
+  background: var(--acc-soft);
+}
+.tr-toggle.showing-orig {
+  border-color: var(--warn);
+  color: var(--warn);
+  background: var(--warn-soft);
+}
 
 .spin { display: inline-block; animation: spin 0.9s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
