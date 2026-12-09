@@ -731,7 +731,7 @@
   "f": "2026-12-09",
   "p": "GitHub (repo nuevo)",
   "t": "paris-29/eyecandy: A VRM companion who lives on your Linux desktop, with Claude Code inside: coding mode, offline voice, mood poses, routin",
-  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
   "u": "https://github.com/paris-29/eyecandy",
   "x": "git clone https://github.com/paris-29/eyecandy.git",
   "c": [
@@ -1778,7 +1778,7 @@
   "f": "2026-12-08",
   "p": "Hacker News",
   "t": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-  "r": "438 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50813672",
+  "r": "439 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50813672",
   "u": "https://web.eecs.umich.edu/~paulgrub/essay.html",
   "x": "",
   "c": [
@@ -8769,7 +8769,7 @@
   "f": "2026-12-04",
   "p": "AtomicChat",
   "t": "Hugging Face: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "r": "1947 likes; 5282855 descargas.",
+  "r": "1948 likes; 5282855 descargas.",
   "u": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "x": "huggingface-cli download AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "c": [
@@ -10425,7 +10425,7 @@
   "f": "2026-12-03",
   "p": "Qwen",
   "t": "Hugging Face: Qwen/Qwen4-35B-A3B",
-  "r": "7335 likes; 185717 descargas.",
+  "r": "7337 likes; 185717 descargas.",
   "u": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
   "x": "huggingface-cli download Qwen/Qwen4-35B-A3B",
   "c": [
@@ -10921,7 +10921,7 @@
   "f": "2026-12-03",
   "p": "unsloth",
   "t": "Hugging Face: unsloth/Qwen4-35B-A3B-GGUF",
-  "r": "2878 likes; 19657794 descargas.",
+  "r": "2879 likes; 19657794 descargas.",
   "u": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
   "x": "huggingface-cli download unsloth/Qwen4-35B-A3B-GGUF",
   "c": [
@@ -13076,7 +13076,7 @@
   "f": "2026-12-02",
   "p": "GensPI",
   "t": "Hugging Face: GensPI/Vidu-S3",
-  "r": "400 likes; 0 descargas.",
+  "r": "401 likes; 0 descargas.",
   "u": "https://huggingface.co/GensPI/Vidu-S3",
   "x": "huggingface-cli download GensPI/Vidu-S3",
   "c": [
