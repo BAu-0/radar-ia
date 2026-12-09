@@ -1,6 +1,7 @@
 import { CURATED_NEWS } from "/data/curated.js";
 import { createTokenChart } from "/token-chart.js";
 import { createGuideSection } from "/guide-section.js";
+import { createProjectSimulator } from "/project-simulator.js";
 
 const UI = {
   es: {
@@ -117,6 +118,9 @@ const UI = {
     tierFlagship: "Tope de gama",
     tierOpen: "Pesos abiertos",
     tierLiveOr: "+ Recientes OpenRouter",
+    tierAddCustom: "➕ Añadir mi IA",
+    cmOpenLbl: "Pesos abiertos",
+    cmAddBtn: "Guardar IA",
     sortCheapest: "↓ Más barato",
     sortExpensive: "↑ Más caro",
     sortValue: "⚖ Mejor calidad/precio",
@@ -329,6 +333,9 @@ const UI = {
     tierFlagship: "Flagship",
     tierOpen: "Open weights",
     tierLiveOr: "+ Recent OpenRouter",
+    tierAddCustom: "➕ Add my AI",
+    cmOpenLbl: "Open weights",
+    cmAddBtn: "Save AI",
     sortCheapest: "↓ Cheapest",
     sortExpensive: "↑ Most expensive",
     sortValue: "⚖ Best value",
@@ -1199,7 +1206,17 @@ function renderSources() {
     .join("");
 }
 
-const tokenChart = createTokenChart({ getLang: () => currentLang });
+let projectSimulator;
+const tokenChart = createTokenChart({
+  getLang: () => currentLang,
+  onModelsChange: () => {
+    if (projectSimulator) projectSimulator.render();
+  },
+});
+projectSimulator = createProjectSimulator({
+  getLang: () => currentLang,
+  getModels: () => tokenChart.getAllModels(),
+});
 const guideSection = createGuideSection({
   getLang: () => currentLang,
   onOpenTokensProfile(profile) {
@@ -1243,6 +1260,7 @@ function setLanguage(lang) {
   applyStaticI18n();
   buildFilters();
   tokenChart.render();
+  projectSimulator.render();
   guideSection.render();
   renderSources();
   updateLiveBar();
@@ -1600,6 +1618,7 @@ setInterval(() => {
 initTheme();
 applyStaticI18n();
 tokenChart.render();
+projectSimulator.render();
 guideSection.render();
 buildFilters();
 render();

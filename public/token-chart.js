@@ -8,6 +8,83 @@ const PROVIDER_COLORS = {
   Mistral: "#f97316",
   Inception: "#06b6d4",
   OpenRouter: "#64748b",
+  Local: "#16a34a",
+  Custom: "#a855f7",
+};
+
+const CUSTOM_MODELS_KEY = "radarIA.customModels";
+
+const PRIMER_CONTENT = {
+  es: {
+    summary: "📖 Cómo leer esta gráfica y entender la economía de tokens (Entrada, Caché, Salida, Agentes y Multi-IA)",
+    items: [
+      {
+        icon: "🔵",
+        title: "Tokens de Entrada (Input)",
+        body: "Todo lo que tú envías a la IA: tu mensaje, archivos, código o historial. 1,000 tokens equivalen aproximadamente a 750 palabras en inglés o ~600 en español. Se cobra por cada millón (1M).",
+      },
+      {
+        icon: "🟢",
+        title: "Lectura de Caché (Cache Read)",
+        body: "Es texto repetido que la IA ya leyó en turnos anteriores y reutiliza con un 80–95% de descuento. En agentes de código representa entre el 96% y 99% del consumo: por eso la barra verde domina el perfil Developer.",
+      },
+      {
+        icon: "🟠",
+        title: "Tokens de Salida (Output)",
+        body: "Lo que la IA escribe de respuesta (y sus pasos internos de razonamiento). Suele costar 3× a 5× más que la entrada, por eso en chats cortos o respuestas largas la barra naranja pesa mucho.",
+      },
+      {
+        icon: "🤖",
+        title: "Agentes vs. Chat cotidiano",
+        body: "En un chat normal haces 1 pregunta y recibes 1 respuesta (~20K tokens). En un agente (Claude Code, Codex, Cursor), el modelo ejecuta 20–60 pasos releyendo todo el proyecto (~2M tokens por sesión).",
+      },
+      {
+        icon: "🧩",
+        title: "Cómo usarlo con múltiples IAs",
+        body: "No uses un modelo de $10/$50 para todo. Combina uno económico (Haiku, DeepSeek, MiniMax) para buscar archivos, resumir y correr subagentes (80% del volumen) y reserva uno fuerte solo para arquitectura y decisiones críticas (20%).",
+      },
+      {
+        icon: "📊",
+        title: "Cómo leer las dos vistas",
+        body: "En Barras ves el costo total y qué parte (azul/verde/naranja) se come tu presupuesto. En el Mapa Calidad vs. Costo busca arriba-izquierda (más puntaje por menos dinero); la línea verde punteada marca la frontera óptima.",
+      },
+    ],
+  },
+  en: {
+    summary: "📖 How to read this chart & understand token economics (Input, Cache, Output, Agents & Multi-AI)",
+    items: [
+      {
+        icon: "🔵",
+        title: "Input Tokens",
+        body: "Everything you send to the AI: your prompt, files, code, and chat history. 1,000 tokens is roughly ~750 English words (~1.5 pages). API pricing is quoted per 1 million (1M) tokens.",
+      },
+      {
+        icon: "🟢",
+        title: "Cache Read Tokens",
+        body: "Repeated context the AI already processed in earlier turns and reuses at an 80–95% discount. In coding agents, cache reads account for 96–99% of volume — that's why the green bar dominates Developer mode.",
+      },
+      {
+        icon: "🟠",
+        title: "Output Tokens",
+        body: "Everything the AI generates back (including hidden reasoning tokens). Output usually costs 3× to 5× more than input, so in daily chats or long generations the amber bar drives the bill.",
+      },
+      {
+        icon: "🤖",
+        title: "Coding Agents vs. Daily Chat",
+        body: "A daily chat is 1 turn (~20K tokens). An autonomous coding agent (Claude Code, Codex, Cursor) runs 20–60 tool turns re-reading your repo context each time (~2M tokens per session).",
+      },
+      {
+        icon: "🧩",
+        title: "Multi-AI Routing Strategy",
+        body: "Never use a $10/$50 flagship for everything. Route high-volume exploration, tests, and subagents (80% of calls) to budget models (Haiku, DeepSeek, MiniMax) and save flagships for hard architecture (20%).",
+      },
+      {
+        icon: "📊",
+        title: "How to read both views",
+        body: "In Cost Bars, bar length is total cost and colors show where your money goes. In the Quality vs. Cost Map, top-left is best (higher score for less money); the dashed green line is the Pareto optimal frontier.",
+      },
+    ],
+  },
 };
 
 const BASE_MODELS = [
@@ -178,12 +255,15 @@ const BASE_MODELS = [
   },
 ];
 
-const PROFILES = {
+export const TOKEN_PROFILES = {
   developer: { inK: 200, cacheK: 1800, outK: 60, budget: 100, unitEs: "sesiones", unitEn: "sessions" },
   everyday: { inK: 15, cacheK: 5, outK: 6, budget: 10, unitEs: "chats", unitEn: "chats" },
   analysis: { inK: 500, cacheK: 100, outK: 20, budget: 25, unitEs: "análisis", unitEn: "docs" },
   volume: { inK: 50, cacheK: 400, outK: 15, budget: 50, unitEs: "tareas", unitEn: "runs" },
 };
+const PROFILES = TOKEN_PROFILES;
+
+export { PROVIDER_COLORS };
 
 const esc = (s) =>
   (s || "").toString().replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -195,7 +275,13 @@ function fmtCost(v) {
   return `$${v.toFixed(2)}`;
 }
 
-export function createTokenChart({ getLang }) {
+export function createTokenChart({ getLang, onModelsChange } = {}) {
+  let savedCustom = [];
+  try {
+    const parsed = JSON.parse(localStorage.getItem(CUSTOM_MODELS_KEY) || "[]");
+    if (Array.isArray(parsed)) savedCustom = parsed;
+  } catch {}
+
   const state = {
     view: "bars", // "bars" | "scatter"
     profile: "developer",
@@ -209,7 +295,19 @@ export function createTokenChart({ getLang }) {
     logScale: true,
     selectedId: "claude-sonnet-5.5",
     liveModels: [],
+    customModels: savedCustom,
   };
+
+  function saveCustomModels() {
+    try {
+      localStorage.setItem(CUSTOM_MODELS_KEY, JSON.stringify(state.customModels));
+    } catch {}
+    if (typeof onModelsChange === "function") onModelsChange(getAllModelsForSim());
+  }
+
+  function getAllModelsForSim() {
+    return BASE_MODELS.concat(state.customModels, state.liveModels);
+  }
 
   const $ = (s) => document.querySelector(s);
 
@@ -262,7 +360,53 @@ export function createTokenChart({ getLang }) {
   }
 
   function getPool() {
-    return state.includeLiveOr ? BASE_MODELS.concat(state.liveModels) : BASE_MODELS.slice();
+    const baseAndCustom = BASE_MODELS.concat(state.customModels);
+    return state.includeLiveOr ? baseAndCustom.concat(state.liveModels) : baseAndCustom;
+  }
+
+  function renderPrimer() {
+    const lang = getLang() === "en" ? "en" : "es";
+    const p = PRIMER_CONTENT[lang];
+    const sum = $("#tePrimerSum");
+    const body = $("#tePrimerBody");
+    if (!sum || !body) return;
+    sum.textContent = p.summary;
+    body.innerHTML = `<div class="primer-grid">${p.items
+      .map(
+        (it) => `
+      <div class="primer-item">
+        <div class="primer-title"><span>${it.icon}</span><span>${esc(it.title)}</span></div>
+        <p>${esc(it.body)}</p>
+      </div>`
+      )
+      .join("")}</div>`;
+  }
+
+  function renderCustomList() {
+    const isEn = getLang() === "en";
+    const el = $("#teCustomList");
+    if (!el) return;
+    $("#cmName").placeholder = isEn ? "Model name (e.g. Qwen3-Coder local, GPT-5 mini)" : "Nombre (ej. Qwen3-Coder local, GPT-5 mini)";
+    $("#cmProv").placeholder = isEn ? "Provider (e.g. Local, OpenAI)" : "Proveedor (ej. Local, OpenAI)";
+    $("#cmIn").placeholder = isEn ? "Input $/1M" : "Entrada $/1M";
+    $("#cmOut").placeholder = isEn ? "Output $/1M" : "Salida $/1M";
+    $("#cmCache").placeholder = isEn ? "Cache $/1M (opt.)" : "Caché $/1M (opc.)";
+    $("#cmScore").placeholder = isEn ? "Score % (opt.)" : "Puntaje % (opc.)";
+
+    if (!state.customModels.length) {
+      el.innerHTML = `<span class="muted" style="font-size:12px">${
+        isEn
+          ? "Add any custom or local model ($0/$0/$0) to compare it on the chart and use it in the Project Simulator below."
+          : "Añade cualquier modelo propio o local ($0/$0/$0) para compararlo en la gráfica y usarlo en el Simulador de Proyecto."
+      }</span>`;
+      return;
+    }
+    el.innerHTML = state.customModels
+      .map(
+        (m) =>
+          `<span class="chip on" style="display:inline-flex;align-items:center;gap:6px">${esc(m.name)} ($${m.inp}/$${m.out}) <button type="button" data-del-cm="${esc(m.id)}" style="border:none;background:transparent;color:inherit;cursor:pointer;font-weight:700;padding:0" title="${isEn ? "Remove" : "Eliminar"}">✕</button></span>`
+      )
+      .join("");
   }
 
   function computeRows() {
@@ -561,6 +705,8 @@ export function createTokenChart({ getLang }) {
     $("#teBarsView").classList.toggle("hidden", state.view !== "bars");
     $("#teScatterView").classList.toggle("hidden", state.view !== "scatter");
 
+    renderPrimer();
+    renderCustomList();
     renderProviders();
     const rows = computeRows();
 
@@ -652,6 +798,10 @@ export function createTokenChart({ getLang }) {
   });
 
   $("#teTiers").addEventListener("click", (e) => {
+    if (e.target.closest("#teAddCustomToggle")) {
+      $("#teCustomWrap").classList.toggle("hidden");
+      return;
+    }
     const liveBtn = e.target.closest("#teLiveOrBtn");
     if (liveBtn) {
       state.includeLiveOr = !state.includeLiveOr;
@@ -661,6 +811,55 @@ export function createTokenChart({ getLang }) {
     const btn = e.target.closest("button[data-tier]");
     if (!btn) return;
     state.tier = btn.dataset.tier;
+    render();
+  });
+
+  $("#teCustomForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = $("#cmName").value.trim();
+    if (!name) return;
+    const provider = $("#cmProv").value.trim() || "Custom";
+    const inp = Math.max(0, Number($("#cmIn").value) || 0);
+    const out = Math.max(0, Number($("#cmOut").value) || 0);
+    const cacheRaw = $("#cmCache").value.trim();
+    const cache = cacheRaw === "" ? inp * 0.1 : Math.max(0, Number(cacheRaw) || 0);
+    const scoreRaw = $("#cmScore").value.trim();
+    const score = scoreRaw === "" ? null : Math.min(100, Math.max(0, Number(scoreRaw)));
+    const open = $("#cmOpen").checked;
+    const tier = inp <= 0.35 ? "budget" : inp <= 2.2 ? "balanced" : "flagship";
+
+    const newModel = {
+      id: `custom-${Date.now().toString(36)}`,
+      name,
+      provider,
+      inp,
+      out,
+      cache,
+      score: Number.isFinite(score) ? score : null,
+      scoreLbl: Number.isFinite(score) ? `Custom ${score}%` : "IA personalizada",
+      context: "custom",
+      open,
+      tier,
+      bestFor: tier === "budget" ? ["everyday", "volume", "developer"] : ["developer", "analysis"],
+      noteEs: `Modelo personalizado agregado por ti ($${inp} entrada / $${out} salida / $${cache.toFixed(3)} caché por 1M).`,
+      noteEn: `Custom model added by you ($${inp} input / $${out} output / $${cache.toFixed(3)} cache per 1M).`,
+      isCustom: true,
+    };
+
+    state.customModels.push(newModel);
+    state.selectedId = newModel.id;
+    state.selectedProviders.clear();
+    state.tier = "all";
+    $("#teCustomForm").reset();
+    saveCustomModels();
+    render();
+  });
+
+  $("#teCustomList").addEventListener("click", (e) => {
+    const del = e.target.closest("button[data-del-cm]");
+    if (!del) return;
+    state.customModels = state.customModels.filter((m) => m.id !== del.dataset.delCm);
+    saveCustomModels();
     render();
   });
 
@@ -702,6 +901,7 @@ export function createTokenChart({ getLang }) {
 
   return {
     render,
+    getAllModels: getAllModelsForSim,
     setProfile(profileKey) {
       const p = PROFILES[profileKey];
       if (!p) return;
@@ -713,6 +913,7 @@ export function createTokenChart({ getLang }) {
     },
     setLiveItems(items) {
       parseLiveOpenRouter(items);
+      if (typeof onModelsChange === "function") onModelsChange(getAllModelsForSim());
       if (state.includeLiveOr) render();
     },
   };

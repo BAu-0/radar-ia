@@ -154,6 +154,12 @@
         </div>
       </div>
 
+      <!-- Introducción didáctica: cómo leer la gráfica y entender tokens/agentes/multi-IA -->
+      <details class="te-primer" id="tePrimer" open>
+        <summary class="te-primer-sum" id="tePrimerSum">📖 Cómo leer esta gráfica y entender la economía de tokens (Entrada, Caché, Salida, Agentes y Multi-IA)</summary>
+        <div class="te-primer-body" id="tePrimerBody"></div>
+      </details>
+
       <!-- Perfiles de uso -->
       <div class="te-card">
         <div class="te-section-lbl" data-i18n="teProfileLabel">1. Elige el tipo de uso</div>
@@ -207,8 +213,24 @@
               <button class="chip" data-tier="flagship" data-i18n="tierFlagship">Tope de gama</button>
               <button class="chip" data-tier="open" data-i18n="tierOpen">Pesos abiertos</button>
               <button class="chip" id="teLiveOrBtn" data-i18n="tierLiveOr">+ Recientes OpenRouter</button>
+              <button class="chip chip-accent" id="teAddCustomToggle" data-i18n="tierAddCustom">➕ Añadir mi IA</button>
             </div>
           </div>
+        </div>
+
+        <!-- Formulario para añadir IAs personalizadas -->
+        <div id="teCustomWrap" class="te-custom-wrap hidden">
+          <form id="teCustomForm" class="te-custom-form">
+            <input type="text" id="cmName" required placeholder="Nombre (ej. Qwen3-Coder local, GPT-5 mini)">
+            <input type="text" id="cmProv" placeholder="Proveedor (ej. Local, OpenAI, Custom)">
+            <input type="number" id="cmIn" step="0.001" min="0" required placeholder="Entrada $/1M">
+            <input type="number" id="cmOut" step="0.001" min="0" required placeholder="Salida $/1M">
+            <input type="number" id="cmCache" step="0.001" min="0" placeholder="Caché $/1M">
+            <input type="number" id="cmScore" step="0.1" min="0" max="100" placeholder="Puntaje % (opc.)">
+            <label class="te-cm-check"><input type="checkbox" id="cmOpen"> <span data-i18n="cmOpenLbl">Pesos abiertos</span></label>
+            <button type="submit" class="btn-sm primary" data-i18n="cmAddBtn">Guardar IA</button>
+          </form>
+          <div id="teCustomList" class="chips" style="margin:8px 0 0"></div>
         </div>
 
         <div class="te-sort-bar">
@@ -256,6 +278,9 @@
         <!-- Inspector interactivo al seleccionar / pasar por un modelo -->
         <div id="teInspector" class="te-inspector"></div>
       </div>
+
+      <!-- Simulador de Escenarios de Proyecto Multi-IA -->
+      <div id="projectSimRoot" class="sim-root"></div>
 
       <!-- Tabla numérica sincronizada con el gráfico -->
       <h2 data-i18n="calcTitle">Detalle numérico por sesión (sincronizado con el gráfico)</h2>

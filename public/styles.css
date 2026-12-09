@@ -1428,3 +1428,228 @@ body.modal-open { overflow: hidden; }
   .guide-model-row { grid-template-columns: 1fr; gap: 2px; }
   .mistakes-grid { grid-template-columns: 1fr; }
 }
+
+/* Token Primer (How to Read Chart) */
+.te-primer {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--acc);
+  border-radius: 10px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+.te-primer-sum {
+  padding: 12px 16px;
+  font-weight: 700;
+  font-size: 13.8px;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.te-primer-sum::-webkit-details-marker { display: none; }
+.te-primer-sum::after {
+  content: "▾";
+  font-size: 13px;
+  color: var(--mute);
+  transition: transform 0.15s;
+}
+.te-primer[open] .te-primer-sum::after { transform: rotate(180deg); }
+.te-primer-body {
+  padding: 0 16px 16px;
+  border-top: 1px dashed var(--line);
+}
+.primer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.primer-item {
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 11px 13px;
+}
+.primer-title {
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.primer-item p {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.48;
+  color: var(--ink-soft);
+}
+
+/* Custom AI Form */
+.chip-accent {
+  border-color: var(--acc);
+  color: var(--acc);
+  background: var(--acc-soft);
+  font-weight: 600;
+}
+.te-custom-wrap {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: var(--surface-alt);
+  border: 1px dashed var(--acc);
+  border-radius: 10px;
+}
+.te-custom-form {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr repeat(4, 0.85fr) auto auto;
+  gap: 8px;
+  align-items: center;
+}
+.te-custom-form input[type="text"],
+.te-custom-form input[type="number"] {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12.5px;
+}
+.te-cm-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+
+/* Multi-AI Project Economics Simulator */
+.sim-root {
+  margin: 22px 0;
+}
+.sim-card {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+}
+.sim-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.sim-presets {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.sim-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.sim-row {
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 10px 12px;
+  display: grid;
+  grid-template-columns: 1.3fr 1.35fr 1.1fr 0.72fr 0.65fr 92px 30px;
+  gap: 8px;
+  align-items: center;
+}
+.sim-row input, .sim-row select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12.5px;
+}
+.sim-field-lbl {
+  display: block;
+  font-size: 10.5px;
+  color: var(--mute);
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+.sim-row-cost {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--acc);
+  text-align: right;
+  white-space: nowrap;
+}
+.sim-del {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--mute);
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.sim-del:hover { color: var(--warn); border-color: var(--warn); }
+
+.sim-custom-toks {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--line);
+}
+
+.sim-dist-bar {
+  height: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  margin: 12px 0 8px;
+}
+.sim-dist-seg {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+.sim-dist-legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+.sim-savings {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 9px;
+  background: var(--acc-soft);
+  border: 1px solid var(--acc);
+  font-size: 13.2px;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 960px) {
+  .te-custom-form { grid-template-columns: 1fr 1fr; }
+  .sim-row { grid-template-columns: 1fr 1fr; }
+  .sim-row-cost { text-align: left; }
+}
