@@ -6,6 +6,9 @@
     "api/live.js": {
       "maxDuration": 30,
       "includeFiles": "public/data/**"
+    },
+    "api/translate.js": {
+      "maxDuration": 20
     }
   },
   "headers": [

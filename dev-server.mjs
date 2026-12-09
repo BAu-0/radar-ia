@@ -2,6 +2,7 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import liveHandler from "./api/live.js";
+import translateHandler from "./api/translate.js";
 
 const PORT = Number(process.env.PORT || 3000);
 const PUBLIC_DIR = path.join(process.cwd(), "public");
@@ -19,7 +20,7 @@ const MIME = {
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", `http://localhost:${PORT}`);
 
-  if (url.pathname === "/api/live") {
+  if (url.pathname === "/api/live" || url.pathname === "/api/translate") {
     req.query = Object.fromEntries(url.searchParams.entries());
     const wrappedRes = {
       statusCode: 200,
@@ -34,7 +35,8 @@ const server = http.createServer(async (req, res) => {
       },
     };
     try {
-      await liveHandler(req, wrappedRes);
+      const fn = url.pathname === "/api/translate" ? translateHandler : liveHandler;
+      await fn(req, wrappedRes);
     } catch (err) {
       res.statusCode = 500;
       res.setHeader("Content-Type", "application/json; charset=utf-8");

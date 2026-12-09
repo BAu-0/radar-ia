@@ -21,11 +21,16 @@
         </span>
         <span id="lastSyncText" class="muted">Conectando con fuentes en tiempo real…</span>
         <span id="countdownText" class="mono muted"></span>
+        <span id="translatingPill" class="tr-pill hidden">↻ Traduciendo…</span>
       </div>
       <div class="live-right">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button id="langEsBtn" class="lang-btn on" data-lang="es" title="Ver y traducir noticias al español">Español</button>
+          <button id="langEnBtn" class="lang-btn" data-lang="en" title="View and translate news to English">English</button>
+        </div>
         <button id="toggleAutoBtn" class="btn-sm" title="Pausar o reanudar la actualización automática cada 5 minutos">Pausar auto</button>
         <button id="refreshNowBtn" class="btn-sm primary" title="Consultar fuentes en tiempo real ahora mismo">
-          <span id="refreshIcon">↻</span> Actualizar ahora
+          <span id="refreshIcon">↻</span> <span data-i18n="refreshNow">Actualizar ahora</span>
         </button>
         <button id="themeBtn" class="btn-sm" title="Cambiar tema claro/oscuro">◐ Tema</button>
       </div>
@@ -36,54 +41,54 @@
     <div class="masthead-top">
       <div class="brand">
         <h1>Radar IA</h1>
-        <div class="edition" id="editionSub">
+        <div class="edition" id="editionSub" data-i18n="editionSub">
           Edición continua en vivo · OpenRouter, GitHub Releases &amp; Repos, Hugging Face, Blogs de Laboratorios, Hacker News y arXiv · Precios en USD por 1M de tokens
         </div>
       </div>
     </div>
 
     <div class="kpi-strip">
-      <div class="kpi" data-kpi="all" title="Ver todas las notas activas">
+      <div class="kpi" data-kpi="all">
         <span class="kpi-val" id="kpiTotal">—</span>
-        <span class="kpi-lbl">Notas activas (30 días + curadas)</span>
+        <span class="kpi-lbl" data-i18n="kpiTotal">Notas activas (30 días + curadas)</span>
       </div>
-      <div class="kpi" data-kpi="alerts" title="Filtrar por alertas del radar">
+      <div class="kpi" data-kpi="alerts">
         <span class="kpi-val acc" id="kpiAlerts">—</span>
-        <span class="kpi-lbl">Alertas del radar</span>
+        <span class="kpi-lbl" data-i18n="kpiAlerts">Alertas del radar</span>
       </div>
-      <div class="kpi" data-kpi="curated" title="Filtrar por notas curadas disruptivas">
+      <div class="kpi" data-kpi="curated">
         <span class="kpi-val" id="kpiCurated">—</span>
-        <span class="kpi-lbl">Notas curadas</span>
+        <span class="kpi-lbl" data-i18n="kpiCurated">Notas curadas</span>
       </div>
-      <div class="kpi" data-kpi="sources" title="Ver estado de las fuentes en vivo">
+      <div class="kpi" data-kpi="sources">
         <span class="kpi-val warn" id="kpiSources">—</span>
-        <span class="kpi-lbl">Fuentes monitoreadas</span>
+        <span class="kpi-lbl" data-i18n="kpiSources">Fuentes monitoreadas</span>
       </div>
     </div>
   </header>
 
   <nav class="tabs">
     <div class="tab-group">
-      <button data-tab="noticias" class="on">Noticias en vivo</button>
-      <button data-tab="comparativos">Comparativos y tokens</button>
-      <button data-tab="fuentes">Fuentes e importar</button>
+      <button data-tab="noticias" class="on" data-i18n="tabNews">Noticias en vivo</button>
+      <button data-tab="comparativos" data-i18n="tabBenchmarks">Comparativos y tokens</button>
+      <button data-tab="fuentes" data-i18n="tabSources">Fuentes e importar</button>
     </div>
   </nav>
 
   <main>
     <div id="newBanner" class="new-banner hidden">
       <span id="newBannerText"></span>
-      <button id="applyPendingBtn">Mostrar ahora</button>
+      <button id="applyPendingBtn" data-i18n="showNow">Mostrar ahora</button>
     </div>
 
     <!-- TAB 1: NOTICIAS -->
     <section id="tab-noticias">
       <div class="presets">
-        <button class="preset on" data-preset="all">Todo el catálogo</button>
-        <button class="preset" data-preset="alerta">🔥 Alertas del radar</button>
-        <button class="preset" data-preset="disruptivas">★ Disruptivas curadas (4–5)</button>
-        <button class="preset" data-preset="24h">⚡ Últimas 24–48 h</button>
-        <button class="preset" data-preset="7d">Últimos 7 días</button>
+        <button class="preset on" data-preset="all" data-i18n="presetAll">Todo el catálogo</button>
+        <button class="preset" data-preset="alerta" data-i18n="presetAlerts">🔥 Alertas del radar</button>
+        <button class="preset" data-preset="disruptivas" data-i18n="presetDisruptive">★ Disruptivas curadas (4–5)</button>
+        <button class="preset" data-preset="24h" data-i18n="preset24h">⚡ Últimas 24–48 h</button>
+        <button class="preset" data-preset="7d" data-i18n="preset7d">Últimos 7 días</button>
       </div>
 
       <div class="filters">
@@ -93,38 +98,38 @@
         </div>
         <select id="prov"><option value="">Todas las empresas</option></select>
         <select id="est">
-          <option value="">Todos los estados</option>
-          <option value="alerta">Alertas del radar (más relevante, sin revisar)</option>
-          <option value="disponible">Listado oficial: pruébalo (curadas)</option>
-          <option value="preview">Preview / acceso limitado</option>
-          <option value="anunciado">Anunciado, sin acceso</option>
-          <option value="sin-confirmar">Sin confirmar (falta ID/repo)</option>
-          <option value="contexto">Solo informativo (precios, retiros)</option>
-          <option value="sin-revisar">Radar automático sin revisar</option>
+          <option value="" data-i18n="estAll">Todos los estados</option>
+          <option value="alerta" data-i18n="estAlert">Alertas del radar (más relevante, sin revisar)</option>
+          <option value="disponible" data-i18n="estAvailable">Listado oficial: pruébalo (curadas)</option>
+          <option value="preview" data-i18n="estPreview">Preview / acceso limitado</option>
+          <option value="anunciado" data-i18n="estAnnounced">Anunciado, sin acceso</option>
+          <option value="sin-confirmar" data-i18n="estUnconfirmed">Sin confirmar (falta ID/repo)</option>
+          <option value="contexto" data-i18n="estContext">Solo informativo (precios, retiros)</option>
+          <option value="sin-revisar" data-i18n="estUnreviewed">Radar automático sin revisar</option>
         </select>
         <select id="rango">
-          <option value="0">Cualquier fecha</option>
-          <option value="2">Últimas 48 h</option>
-          <option value="3">Últimos 3 días</option>
-          <option value="7">Últimos 7 días</option>
-          <option value="30">Últimos 30 días</option>
+          <option value="0" data-i18n="rangeAny">Cualquier fecha</option>
+          <option value="2" data-i18n="range48h">Últimas 48 h</option>
+          <option value="3" data-i18n="range3d">Últimos 3 días</option>
+          <option value="7" data-i18n="range7d">Últimos 7 días</option>
+          <option value="30" data-i18n="range30d">Últimos 30 días</option>
         </select>
       </div>
 
       <div class="chips" id="cats"></div>
 
       <div class="row">
-        <label title="Solo notas curadas calificadas 4 o 5"><input type="checkbox" id="disr"> Solo disruptivas (4–5, curadas)</label>
-        <label title="El enlace principal es oficial del fabricante"><input type="checkbox" id="ofi"> Enlace oficial</label>
-        <label>Orden
+        <label><input type="checkbox" id="disr"> <span data-i18n="onlyDisruptive">Solo disruptivas (4–5, curadas)</span></label>
+        <label><input type="checkbox" id="ofi"> <span data-i18n="onlyOfficial">Enlace oficial</span></label>
+        <label><span data-i18n="sortLabel">Orden</span>
           <select id="orden">
-            <option value="fecha">Más recientes</option>
-            <option value="d">Más disruptivas</option>
+            <option value="fecha" data-i18n="sortRecent">Más recientes</option>
+            <option value="d" data-i18n="sortDisruptive">Más disruptivas</option>
           </select>
         </label>
         <span id="count"></span>
         <span id="refinfo"></span>
-        <button id="reset" class="chip">Limpiar filtros</button>
+        <button id="reset" class="chip" data-i18n="clearFilters">Limpiar filtros</button>
       </div>
 
       <div class="grid" id="list"></div>
@@ -135,23 +140,22 @@
 
     <!-- TAB 2: COMPARATIVOS Y TOKENS -->
     <section id="tab-comparativos" class="hidden">
-      <h2>Calculadora interactiva de sesión de agente</h2>
+      <h2 data-i18n="calcTitle">Calculadora interactiva de sesión de agente</h2>
       <div class="calc-box">
-        <p class="muted" style="margin-top:0">
-          Ajusta el volumen típico de tu agente de código para recalcular en tiempo real el costo por sesión y cuántas sesiones obtienes con $100 USD.
-          En agentes, la lectura de caché suele representar el <b>96–99%</b> del consumo total.
+        <p class="muted" style="margin-top:0" data-i18n="calcDesc">
+          Ajusta el volumen típico de tu agente de código para recalcular en tiempo real el costo por sesión y cuántas sesiones obtienes con $100 USD. En agentes, la lectura de caché suele representar el 96–99% del consumo total.
         </p>
         <div class="calc-controls">
           <div class="calc-field">
-            <label><span>Entrada nueva</span><span class="mono" id="valIn">200K</span></label>
+            <label><span data-i18n="calcIn">Entrada nueva</span><span class="mono" id="valIn">200K</span></label>
             <input type="range" id="slIn" min="20" max="1000" step="20" value="200">
           </div>
           <div class="calc-field">
-            <label><span>Lectura de caché</span><span class="mono" id="valCache">1,800K</span></label>
+            <label><span data-i18n="calcCache">Lectura de caché</span><span class="mono" id="valCache">1,800K</span></label>
             <input type="range" id="slCache" min="0" max="10000" step="100" value="1800">
           </div>
           <div class="calc-field">
-            <label><span>Salida generada</span><span class="mono" id="valOut">60K</span></label>
+            <label><span data-i18n="calcOut">Salida generada</span><span class="mono" id="valOut">60K</span></label>
             <input type="range" id="slOut" min="10" max="500" step="10" value="60">
           </div>
         </div>
@@ -159,12 +163,12 @@
           <table>
             <thead>
               <tr>
-                <th>Modelo</th>
-                <th class="num">Entrada / 1M</th>
-                <th class="num">Salida / 1M</th>
-                <th class="num">Caché / 1M</th>
-                <th class="num">Costo sesión</th>
-                <th class="num">Sesiones / $100</th>
+                <th data-i18n="thModel">Modelo</th>
+                <th class="num" data-i18n="thInput">Entrada / 1M</th>
+                <th class="num" data-i18n="thOutput">Salida / 1M</th>
+                <th class="num" data-i18n="thCache">Caché / 1M</th>
+                <th class="num" data-i18n="thSessionCost">Costo sesión</th>
+                <th class="num" data-i18n="thSessions100">Sesiones / $100</th>
               </tr>
             </thead>
             <tbody id="calcBody"></tbody>
@@ -172,9 +176,9 @@
         </div>
       </div>
 
-      <h2>1. Precios de lista (USD por 1M tokens)</h2>
+      <h2 data-i18n="tbl1Title">1. Precios de lista (USD por 1M tokens)</h2>
       <div class="wrap"><table>
-        <thead><tr><th>Modelo</th><th>Fecha</th><th>Entrada</th><th>Salida</th><th>Lectura caché</th><th>Notas</th></tr></thead>
+        <thead><tr><th data-i18n="thModel">Modelo</th><th data-i18n="thDate">Fecha</th><th data-i18n="thInShort">Entrada</th><th data-i18n="thOutShort">Salida</th><th data-i18n="thCacheShort">Lectura caché</th><th data-i18n="thNotes">Notas</th></tr></thead>
         <tbody>
           <tr><td>GPT-6 Astra (OpenAI)</td><td>03-sep</td><td class="num">10.00</td><td class="num">50.00</td><td class="num">1.00</td><td>Tope de gama OpenAI; GPT-6.1 Astra cancelado</td></tr>
           <tr><td>Claude Fable 5.1 (Anthropic)</td><td>01-sep</td><td class="num">10.00</td><td class="num">50.00</td><td class="num">0.25</td><td>Caché recortado 75%</td></tr>
@@ -194,10 +198,10 @@
         </tbody>
       </table></div>
 
-      <h2>2. Calidad contra costo en la misma tarea (Terminal-Bench 4.0)</h2>
-      <p class="muted">Un solo benchmark con 8 modelos, cruzado con el costo de sesión (200K entrada + 1.8M caché + 60K salida). “$ por punto” = costo ÷ puntaje; menor es mejor.</p>
+      <h2 data-i18n="tbl2Title">2. Calidad contra costo en la misma tarea (Terminal-Bench 4.0)</h2>
+      <p class="muted" data-i18n="tbl2Desc">Un solo benchmark con 8 modelos, cruzado con el costo de sesión (200K entrada + 1.8M caché + 60K salida). “$ por punto” = costo ÷ puntaje; menor es mejor.</p>
       <div class="wrap"><table>
-        <thead><tr><th>Modelo</th><th class="num">TB4</th><th>Costo de la sesión</th><th class="num">$ por punto</th><th>Fuente de la cifra</th></tr></thead>
+        <thead><tr><th data-i18n="thModel">Modelo</th><th class="num">TB4</th><th data-i18n="thSessionCost">Costo de la sesión</th><th class="num" data-i18n="thPerPoint">$ por punto</th><th data-i18n="thSource">Fuente</th></tr></thead>
         <tbody>
           <tr><td>Claude Sonnet 5.5</td><td class="num">70.6%</td><td>~$1.36 <i>estimado</i> (caché supuesta al 10% = $0.20; rango $1.36–$4.60)</td><td class="num">~0.019</td><td>Página de Haiku 5.5 (Anthropic)</td></tr>
           <tr><td>Claude Opus 5.5</td><td class="num">66.4%</td><td>$2.36</td><td class="num">0.036</td><td>Blog de Kimi K3.1 Pro (Moonshot)</td></tr>
@@ -210,9 +214,9 @@
         </tbody>
       </table></div>
 
-      <h2>3. Código de repositorios reales (DeepSWE v1.1) contra costo</h2>
+      <h2 data-i18n="tbl3Title">3. Código de repositorios reales (DeepSWE v1.1) contra costo</h2>
       <div class="wrap"><table>
-        <thead><tr><th>Modelo</th><th class="num">DeepSWE v1.1</th><th>Costo de la sesión</th><th class="num">$ por punto</th><th>Fuente</th></tr></thead>
+        <thead><tr><th data-i18n="thModel">Modelo</th><th class="num">DeepSWE v1.1</th><th data-i18n="thSessionCost">Costo de la sesión</th><th class="num" data-i18n="thPerPoint">$ por punto</th><th data-i18n="thSource">Fuente</th></tr></thead>
         <tbody>
           <tr><td>Gemini 4 Argon</td><td class="num">77.9%</td><td>$1.18 (introductorio; acceso limitado)</td><td class="num">0.015</td><td>Google</td></tr>
           <tr><td>MiniMax M3.1 Flash</td><td class="num">73.7%</td><td>$0.093</td><td class="num">0.0013</td><td>MiniMax</td></tr>
@@ -220,9 +224,9 @@
         </tbody>
       </table></div>
 
-      <h2>4. Contexto, velocidad y pesos descargables</h2>
+      <h2 data-i18n="tbl4Title">4. Contexto, velocidad y pesos descargables</h2>
       <div class="wrap"><table>
-        <thead><tr><th>Modelo</th><th>Contexto</th><th>Velocidad</th><th>Pesos descargables</th></tr></thead>
+        <thead><tr><th data-i18n="thModel">Modelo</th><th data-i18n="thContext">Contexto</th><th data-i18n="thSpeed">Velocidad</th><th data-i18n="thWeights">Pesos descargables</th></tr></thead>
         <tbody>
           <tr><td>GPT-6.1 Terra</td><td>1,050,000 (OpenRouter)</td><td>n/d</td><td>No</td></tr>
           <tr><td>Kimi K3.1 Pro</td><td>1M</td><td>Highspeed 2–3× más rápido que estándar</td><td>Prometidos 4-nov</td></tr>
@@ -236,9 +240,9 @@
         </tbody>
       </table></div>
 
-      <h2>5. Qué usar para qué</h2>
+      <h2 data-i18n="tbl5Title">5. Qué usar para qué</h2>
       <div class="wrap"><table>
-        <thead><tr><th>Necesidad</th><th>Primera opción</th><th>Por qué</th></tr></thead>
+        <thead><tr><th data-i18n="thNeed">Necesidad</th><th data-i18n="thChoice">Primera opción</th><th data-i18n="thWhy">Por qué</th></tr></thead>
         <tbody>
           <tr><td>Agente que opera interfaces (computer use) barato</td><td>Claude Haiku 5.5</td><td>OSWorld 72.4% a $0.068 por sesión; Terra cuesta ~9× más.</td></tr>
           <tr><td>Subagentes, resúmenes, clasificación masiva</td><td>Claude Haiku 5.5 o DeepSeek V4.1 Flash</td><td>~$0.07 por sesión de referencia.</td></tr>
@@ -253,29 +257,30 @@
 
     <!-- TAB 3: FUENTES E IMPORTAR -->
     <section id="tab-fuentes" class="hidden">
-      <h2>Estado del motor de actualización continua</h2>
-      <p class="muted">
-        Este sitio combina dos capas automáticas: <b>1) API en vivo en Vercel (<code>/api/live</code>)</b> con caché CDN de 5 minutos que consulta OpenRouter, Hacker News, GitHub Releases, Hugging Face Trending y blogs de laboratorios; y <b>2) GitHub Actions cada hora</b> que ejecuta <code>radar.py</code> completo (incluyendo repos nuevos por tema, 14 organizaciones de Hugging Face y arXiv) y acumula un archivo histórico de 30 días.
+      <h2 data-i18n="sourcesTitle">Estado del motor de actualización continua</h2>
+      <p class="muted" data-i18n="sourcesDesc">
+        Este sitio combina dos capas automáticas: 1) API en vivo en Vercel (/api/live) con caché CDN de 5 minutos que consulta OpenRouter, Hacker News, GitHub Releases, Hugging Face Trending y blogs de laboratorios; y 2) GitHub Actions cada hora que ejecuta radar.py completo (incluyendo repos nuevos por tema, 14 organizaciones de Hugging Face y arXiv) y acumula un archivo histórico de 30 días.
       </p>
       <div class="sources-grid" id="sourcesGrid"></div>
 
       <div class="panel-box">
-        <h2 style="margin-top:0">Importar respaldo local (<code>nuevos.json</code>)</h2>
-        <p class="muted">
-          Si ejecutas <code>radar.py</code> localmente, también puedes cargar un archivo <code>nuevos.json</code> manualmente en este navegador sin esperar a la sincronización.
+        <h2 style="margin-top:0" data-i18n="importTitle">Importar respaldo local (nuevos.json)</h2>
+        <p class="muted" data-i18n="importDesc">
+          Si ejecutas radar.py localmente, también puedes cargar un archivo nuevos.json manualmente en este navegador sin esperar a la sincronización.
         </p>
         <input type="file" id="file" accept=".json,application/json">
         <p id="impmsg" class="muted"></p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
-          <button id="borrar" class="chip">Borrar notas importadas</button>
-          <button id="restaurar" class="chip">Restaurar notas descartadas (<span id="descCount">0</span>)</button>
+          <button id="borrar" class="chip" data-i18n="clearImported">Borrar notas importadas</button>
+          <button id="restaurar" class="chip"><span data-i18n="restoreDiscarded">Restaurar notas descartadas</span> (<span id="descCount">0</span>)</button>
+          <button id="clearTrCache" class="chip" data-i18n="clearTrCache">Limpiar caché de traducciones</button>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <span>Radar IA · Monitor autónomo de Inteligencia Artificial</span>
+    <span data-i18n="footerBrand">Radar IA · Monitor autónomo de Inteligencia Artificial</span>
     <span id="footerMeta" class="mono"></span>
   </footer>
 

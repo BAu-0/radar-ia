@@ -1,37 +1,310 @@
 import { CURATED_NEWS } from "/data/curated.js";
 
-const CATS = {
-  skills: "Skills y plugins",
-  agentes: "Agentes y computer use",
-  modelos: "Modelos nuevos",
-  actualizaciones: "Actualizaciones",
-  economia: "Economía de tokens",
-  razonamiento: "Mejorar el pensamiento",
-  local: "Open-weight y local",
-  voz: "Voz y multimodal",
-  seguridad: "Seguridad y riesgos",
-  ciencia: "Investigación y ciencia",
-  industria: "Industria y regulación",
-};
-
-const ESTLABEL = {
-  disponible: "listado oficial",
-  preview: "preview",
-  anunciado: "anunciado",
-  "sin-confirmar": "sin confirmar",
-  contexto: "solo informativo",
-  "sin-revisar": "radar: sin revisar",
-};
-
-const SOURCE_META = {
-  openrouter: { label: "OpenRouter API", desc: "Nuevos modelos y tarifas de tokens" },
-  github: { label: "GitHub Releases", desc: "Claude Code, Codex, Vercel Skills, Gemini CLI, Ollama, vLLM" },
-  gh_nuevos: { label: "GitHub Repos Nuevos", desc: "Temas agent-skills, claude-code y mcp-server (cada hora)" },
-  hf: { label: "Hugging Face (14 orgs)", desc: "OpenAI, DeepSeek, Qwen, Meta, Google, Mistral, Liquid AI…" },
-  hf_trending: { label: "Hugging Face Trending", desc: "Modelos en tendencia de los últimos 14 días (en vivo)" },
-  blogs: { label: "Blogs de Laboratorios", desc: "OpenAI, Google AI, Hugging Face y Simon Willison" },
-  hn: { label: "Hacker News", desc: "Discusiones técnicas filtradas por tracción (Algolia)" },
-  arxiv: { label: "arXiv Papers", desc: "cs.CL, cs.AI y cs.LG (cada hora)" },
+const UI = {
+  es: {
+    pageTitle: "Radar IA — Periódico y Monitor Continuo de Inteligencia Artificial",
+    live: "EN VIVO",
+    updating: "ACTUALIZANDO",
+    paused: "PAUSADO",
+    pauseAuto: "Pausar auto",
+    resumeAuto: "Reanudar auto",
+    refreshNow: "Actualizar ahora",
+    translating: "↻ Traduciendo…",
+    themeLight: "☀ Claro",
+    themeDark: "☾ Oscuro",
+    editionSub: "Edición continua en vivo · OpenRouter, GitHub Releases & Repos, Hugging Face, Blogs de Laboratorios, Hacker News y arXiv · Precios en USD por 1M de tokens",
+    kpiTotal: "Notas activas (30 días + curadas)",
+    kpiAlerts: "Alertas del radar",
+    kpiCurated: "Notas curadas",
+    kpiSources: "Fuentes monitoreadas",
+    tabNews: "Noticias en vivo",
+    tabBenchmarks: "Comparativos y tokens",
+    tabSources: "Fuentes e importar",
+    showNow: "Mostrar ahora",
+    presetAll: "Todo el catálogo",
+    presetAlerts: "🔥 Alertas del radar",
+    presetDisruptive: "★ Disruptivas curadas (4–5)",
+    preset24h: "⚡ Últimas 24–48 h",
+    preset7d: "Últimos 7 días",
+    searchPlaceholder: "Buscar: modelo, empresa, comando, precio, abierto…",
+    allCompanies: "Todas las empresas",
+    estAll: "Todos los estados",
+    estAlert: "Alertas del radar (más relevante, sin revisar)",
+    estAvailable: "Listado oficial: pruébalo (curadas)",
+    estPreview: "Preview / acceso limitado",
+    estAnnounced: "Anunciado, sin acceso",
+    estUnconfirmed: "Sin confirmar (falta ID/repo)",
+    estContext: "Solo informativo (precios, retiros)",
+    estUnreviewed: "Radar automático sin revisar",
+    rangeAny: "Cualquier fecha",
+    range48h: "Últimas 48 h",
+    range3d: "Últimos 3 días",
+    range7d: "Últimos 7 días",
+    range30d: "Últimos 30 días",
+    onlyDisruptive: "Solo disruptivas (4–5, curadas)",
+    onlyOfficial: "Enlace oficial",
+    sortLabel: "Orden",
+    sortRecent: "Más recientes",
+    sortDisruptive: "Más disruptivas",
+    clearFilters: "Limpiar filtros",
+    tryIt: "Pruébalo:",
+    copy: "Copiar",
+    copied: "¡Copiado!",
+    openSource: "Abrir fuente ↗",
+    source2: "Fuente 2 ↗",
+    promote: "Promover",
+    discard: "Descartar",
+    officialSource: "fuente oficial",
+    alertBadge: "⚡ alerta",
+    translatedBadge: "Traducido · Ver original",
+    originalBadge: "Original · Ver traducción",
+    empty: "Sin resultados para estos filtros. Prueba limpiando la búsqueda o cambiando la ventana de fechas.",
+    loadMore: (n, rem) => `Cargar ${n} más (${rem} restantes)`,
+    countLine: (shown, filtered, total) => `Mostrando ${shown} de ${filtered} resultados (${total} totales)`,
+    windowFrom: (ref) => `· Ventana desde ${ref}`,
+    updatedRel: (rel, delta) => `Actualizado ${rel}${delta ? ` · +${delta} en vivo` : ""}`,
+    nextSync: (mm, ss) => `· Próx. ${mm}:${ss}`,
+    autoPaused: "· Auto pausado",
+    newDetected: (n) => `Se detectaron ${n} nota(s) nueva(s) en vivo.`,
+    offlineFallback: "Usando archivo local (sin conexión a /api/live)",
+    calcTitle: "Calculadora interactiva de sesión de agente",
+    calcDesc: "Ajusta el volumen típico de tu agente de código para recalcular en tiempo real el costo por sesión y cuántas sesiones obtienes con $100 USD. En agentes, la lectura de caché suele representar el 96–99% del consumo total.",
+    calcIn: "Entrada nueva",
+    calcCache: "Lectura de caché",
+    calcOut: "Salida generada",
+    thModel: "Modelo",
+    thInput: "Entrada / 1M",
+    thOutput: "Salida / 1M",
+    thCache: "Caché / 1M",
+    thSessionCost: "Costo sesión",
+    thSessions100: "Sesiones / $100",
+    thDate: "Fecha",
+    thInShort: "Entrada",
+    thOutShort: "Salida",
+    thCacheShort: "Lectura caché",
+    thNotes: "Notas",
+    thPerPoint: "$ por punto",
+    thSource: "Fuente",
+    thContext: "Contexto",
+    thSpeed: "Velocidad",
+    thWeights: "Pesos descargables",
+    thNeed: "Necesidad",
+    thChoice: "Primera opción",
+    thWhy: "Por qué",
+    tbl1Title: "1. Precios de lista (USD por 1M tokens)",
+    tbl2Title: "2. Calidad contra costo en la misma tarea (Terminal-Bench 4.0)",
+    tbl2Desc: "Un solo benchmark con 8 modelos, cruzado con el costo de sesión (200K entrada + 1.8M caché + 60K salida). “$ por punto” = costo ÷ puntaje; menor es mejor.",
+    tbl3Title: "3. Código de repositorios reales (DeepSWE v1.1) contra costo",
+    tbl4Title: "4. Contexto, velocidad y pesos descargables",
+    tbl5Title: "5. Qué usar para qué",
+    sourcesTitle: "Estado del motor de actualización continua",
+    sourcesDesc: "Este sitio combina dos capas automáticas: 1) API en vivo en Vercel (/api/live) con caché CDN de 5 minutos que consulta OpenRouter, Hacker News, GitHub Releases, Hugging Face Trending y blogs de laboratorios; y 2) GitHub Actions cada hora que ejecuta radar.py completo (incluyendo repos nuevos por tema, 14 organizaciones de Hugging Face y arXiv) y acumula un archivo histórico de 30 días.",
+    importTitle: "Importar respaldo local (nuevos.json)",
+    importDesc: "Si ejecutas radar.py localmente, también puedes cargar un archivo nuevos.json manualmente en este navegador sin esperar a la sincronización.",
+    clearImported: "Borrar notas importadas",
+    restoreDiscarded: "Restaurar notas descartadas",
+    clearTrCache: "Limpiar caché de traducciones",
+    footerBrand: "Radar IA · Monitor autónomo de Inteligencia Artificial",
+    footerMeta: (arch, ms) => `Archivo horario: ${arch} · Live API: ${ms} ms`,
+    liveOk: (c, ms) => `● Live OK (${c} notas · ${ms} ms)`,
+    liveErr: (e) => `▲ Live falló (${e})`,
+    archiveOk: "● Archivo horario OK",
+    waiting: "En espera",
+    lastFullSweep: (rel) => `Último barrido completo: ${rel}`,
+    liveQueried: "Consultada en tiempo real vía /api/live",
+    cats: {
+      skills: "Skills y plugins",
+      agentes: "Agentes y computer use",
+      modelos: "Modelos nuevos",
+      actualizaciones: "Actualizaciones",
+      economia: "Economía de tokens",
+      razonamiento: "Mejorar el pensamiento",
+      local: "Open-weight y local",
+      voz: "Voz y multimodal",
+      seguridad: "Seguridad y riesgos",
+      ciencia: "Investigación y ciencia",
+      industria: "Industria y regulación",
+    },
+    estLabel: {
+      disponible: "listado oficial",
+      preview: "preview",
+      anunciado: "anunciado",
+      "sin-confirmar": "sin confirmar",
+      contexto: "solo informativo",
+      "sin-revisar": "radar: sin revisar",
+    },
+    sourceMeta: {
+      openrouter: { label: "OpenRouter API", desc: "Nuevos modelos y tarifas de tokens" },
+      github: { label: "GitHub Releases", desc: "Claude Code, Codex, Vercel Skills, Gemini CLI, Ollama, vLLM" },
+      gh_nuevos: { label: "GitHub Repos Nuevos", desc: "Temas agent-skills, claude-code y mcp-server (cada hora)" },
+      hf: { label: "Hugging Face (14 orgs)", desc: "OpenAI, DeepSeek, Qwen, Meta, Google, Mistral, Liquid AI…" },
+      hf_trending: { label: "Hugging Face Trending", desc: "Modelos en tendencia de los últimos 14 días (en vivo)" },
+      blogs: { label: "Blogs de Laboratorios", desc: "OpenAI, Google AI, Hugging Face y Simon Willison" },
+      hn: { label: "Hacker News", desc: "Discusiones técnicas filtradas por tracción (Algolia)" },
+      arxiv: { label: "arXiv Papers", desc: "cs.CL, cs.AI y cs.LG (cada hora)" },
+    },
+    relTime(sec) {
+      if (sec < 15) return "hace unos segundos";
+      if (sec < 60) return `hace ${sec} s`;
+      const min = Math.round(sec / 60);
+      if (min < 60) return `hace ${min} min`;
+      const hrs = Math.round(min / 60);
+      if (hrs < 48) return `hace ${hrs} h`;
+      return `hace ${Math.round(hrs / 24)} d`;
+    },
+  },
+  en: {
+    pageTitle: "Radar IA — Live Continuous AI News & Token Monitor",
+    live: "LIVE",
+    updating: "UPDATING",
+    paused: "PAUSED",
+    pauseAuto: "Pause auto",
+    resumeAuto: "Resume auto",
+    refreshNow: "Refresh now",
+    translating: "↻ Translating…",
+    themeLight: "☀ Light",
+    themeDark: "☾ Dark",
+    editionSub: "Continuous live edition · OpenRouter, GitHub Releases & Repos, Hugging Face, Lab Blogs, Hacker News & arXiv · Prices in USD per 1M tokens",
+    kpiTotal: "Active items (30 days + curated)",
+    kpiAlerts: "Radar alerts",
+    kpiCurated: "Curated stories",
+    kpiSources: "Monitored sources",
+    tabNews: "Live news",
+    tabBenchmarks: "Benchmarks & tokens",
+    tabSources: "Sources & import",
+    showNow: "Show now",
+    presetAll: "Full catalog",
+    presetAlerts: "🔥 Radar alerts",
+    presetDisruptive: "★ Curated top (4–5)",
+    preset24h: "⚡ Last 24–48 h",
+    preset7d: "Last 7 days",
+    searchPlaceholder: "Search: model, company, command, price, open-weight…",
+    allCompanies: "All companies",
+    estAll: "All statuses",
+    estAlert: "Radar alerts (top signals, unreviewed)",
+    estAvailable: "Official listing: try it (curated)",
+    estPreview: "Preview / limited access",
+    estAnnounced: "Announced, no access",
+    estUnconfirmed: "Unconfirmed (missing ID/repo)",
+    estContext: "Informational only (pricing, deprecations)",
+    estUnreviewed: "Auto radar (unreviewed)",
+    rangeAny: "Any date",
+    range48h: "Last 48 h",
+    range3d: "Last 3 days",
+    range7d: "Last 7 days",
+    range30d: "Last 30 days",
+    onlyDisruptive: "Disruptive only (4–5, curated)",
+    onlyOfficial: "Official link",
+    sortLabel: "Sort",
+    sortRecent: "Most recent",
+    sortDisruptive: "Most disruptive",
+    clearFilters: "Clear filters",
+    tryIt: "Try it:",
+    copy: "Copy",
+    copied: "Copied!",
+    openSource: "Open source ↗",
+    source2: "Source 2 ↗",
+    promote: "Promote",
+    discard: "Dismiss",
+    officialSource: "official source",
+    alertBadge: "⚡ alert",
+    translatedBadge: "Translated · View original",
+    originalBadge: "Original · View translation",
+    empty: "No results match these filters. Try clearing your search or expanding the date range.",
+    loadMore: (n, rem) => `Load ${n} more (${rem} remaining)`,
+    countLine: (shown, filtered, total) => `Showing ${shown} of ${filtered} results (${total} total)`,
+    windowFrom: (ref) => `· Window from ${ref}`,
+    updatedRel: (rel, delta) => `Updated ${rel}${delta ? ` · +${delta} live` : ""}`,
+    nextSync: (mm, ss) => `· Next ${mm}:${ss}`,
+    autoPaused: "· Auto paused",
+    newDetected: (n) => `${n} new live item(s) detected.`,
+    offlineFallback: "Using static archive (no connection to /api/live)",
+    calcTitle: "Interactive Agent Session Cost Calculator",
+    calcDesc: "Adjust your coding agent's typical token volume to recalculate session cost and sessions per $100 USD in real time. In agent loops, cache reads typically account for 96–99% of input tokens.",
+    calcIn: "New input",
+    calcCache: "Cache read",
+    calcOut: "Generated output",
+    thModel: "Model",
+    thInput: "Input / 1M",
+    thOutput: "Output / 1M",
+    thCache: "Cache / 1M",
+    thSessionCost: "Session cost",
+    thSessions100: "Sessions / $100",
+    thDate: "Date",
+    thInShort: "Input",
+    thOutShort: "Output",
+    thCacheShort: "Cache read",
+    thNotes: "Notes",
+    thPerPoint: "$ per point",
+    thSource: "Source",
+    thContext: "Context",
+    thSpeed: "Speed",
+    thWeights: "Open weights",
+    thNeed: "Use case",
+    thChoice: "Top choice",
+    thWhy: "Why",
+    tbl1Title: "1. List prices (USD per 1M tokens)",
+    tbl2Title: "2. Quality vs. cost on the same task (Terminal-Bench 4.0)",
+    tbl2Desc: "Single benchmark across 8 models crossed with session cost (200K input + 1.8M cache + 60K output). “$ per point” = cost ÷ score; lower is better.",
+    tbl3Title: "3. Real-repository coding (DeepSWE v1.1) vs. cost",
+    tbl4Title: "4. Context window, speed & downloadable weights",
+    tbl5Title: "5. What to use for what",
+    sourcesTitle: "Continuous Update Engine Status",
+    sourcesDesc: "This site combines two automatic layers: 1) Vercel Live API (/api/live) with a 5-minute CDN cache querying OpenRouter, Hacker News, GitHub Releases, Hugging Face Trending, and lab blogs; and 2) hourly GitHub Actions running full radar.py (including new GitHub repos by topic, 14 Hugging Face orgs, and arXiv) maintaining a 30-day rolling archive.",
+    importTitle: "Import local backup (nuevos.json)",
+    importDesc: "If you run radar.py locally, you can also load a nuevos.json file directly into this browser without waiting for sync.",
+    clearImported: "Clear imported notes",
+    restoreDiscarded: "Restore dismissed notes",
+    clearTrCache: "Clear translation cache",
+    footerBrand: "Radar IA · Autonomous AI News Monitor",
+    footerMeta: (arch, ms) => `Hourly archive: ${arch} · Live API: ${ms} ms`,
+    liveOk: (c, ms) => `● Live OK (${c} items · ${ms} ms)`,
+    liveErr: (e) => `▲ Live failed (${e})`,
+    archiveOk: "● Hourly archive OK",
+    waiting: "Waiting",
+    lastFullSweep: (rel) => `Last full sweep: ${rel}`,
+    liveQueried: "Queried live via /api/live",
+    cats: {
+      skills: "Skills & plugins",
+      agentes: "Agents & computer use",
+      modelos: "New models",
+      actualizaciones: "Releases & updates",
+      economia: "Token economics",
+      razonamiento: "Reasoning",
+      local: "Open-weight & local",
+      voz: "Voice & multimodal",
+      seguridad: "Safety & security",
+      ciencia: "Research & science",
+      industria: "Industry & policy",
+    },
+    estLabel: {
+      disponible: "official listing",
+      preview: "preview",
+      anunciado: "announced",
+      "sin-confirmar": "unconfirmed",
+      contexto: "info only",
+      "sin-revisar": "radar: unreviewed",
+    },
+    sourceMeta: {
+      openrouter: { label: "OpenRouter API", desc: "New models and live token pricing" },
+      github: { label: "GitHub Releases", desc: "Claude Code, Codex, Vercel Skills, Gemini CLI, Ollama, vLLM" },
+      gh_nuevos: { label: "GitHub New Repos", desc: "Topics agent-skills, claude-code & mcp-server (hourly)" },
+      hf: { label: "Hugging Face (14 orgs)", desc: "OpenAI, DeepSeek, Qwen, Meta, Google, Mistral, Liquid AI…" },
+      hf_trending: { label: "Hugging Face Trending", desc: "Trending models created in last 14 days (live)" },
+      blogs: { label: "AI Lab Blogs", desc: "OpenAI, Google AI, Hugging Face & Simon Willison" },
+      hn: { label: "Hacker News", desc: "High-signal technical stories (Algolia)" },
+      arxiv: { label: "arXiv Papers", desc: "cs.CL, cs.AI & cs.LG (hourly)" },
+    },
+    relTime(sec) {
+      if (sec < 15) return "just now";
+      if (sec < 60) return `${sec}s ago`;
+      const min = Math.round(sec / 60);
+      if (min < 60) return `${min}m ago`;
+      const hrs = Math.round(min / 60);
+      if (hrs < 48) return `${hrs}h ago`;
+      return `${Math.round(hrs / 24)}d ago`;
+    },
+  },
 };
 
 const CALC_MODELS = [
@@ -39,22 +312,25 @@ const CALC_MODELS = [
   { name: "DeepSeek V4.1 Flash", inp: 0.15, out: 0.60, cache: 0.003 },
   { name: "GPT-6 Luna", inp: 0.10, out: 0.50, cache: 0.01 },
   { name: "MiniMax M3.1 Flash", inp: 0.15, out: 0.60, cache: 0.015 },
-  { name: "Mercury 3 (estándar)", inp: 0.20, out: 0.70, cache: 0.02 },
+  { name: "Mercury 3 (standard)", inp: 0.20, out: 0.70, cache: 0.02 },
   { name: "GPT-6.1 Terra", inp: 1.00, out: 5.00, cache: 0.05 },
   { name: "GPT-6.1 Sol", inp: 2.00, out: 10.00, cache: 0.10 },
   { name: "Gemini 4 Argon (intro)", inp: 2.00, out: 10.00, cache: 0.10 },
   { name: "Kimi K3.1 Pro", inp: 2.00, out: 10.00, cache: 0.20 },
-  { name: "Claude Sonnet 5.5 (caché est.)", inp: 2.00, out: 10.00, cache: 0.20 },
+  { name: "Claude Sonnet 5.5 (est. cache)", inp: 2.00, out: 10.00, cache: 0.20 },
   { name: "Claude Opus 5.5", inp: 4.00, out: 20.00, cache: 0.20 },
-  { name: "Mistral Large 4 (sin caché)", inp: 1.36, out: 4.18, cache: 1.36 },
+  { name: "Mistral Large 4 (no cache)", inp: 1.36, out: 4.18, cache: 1.36 },
   { name: "GPT-6 Astra", inp: 10.00, out: 50.00, cache: 1.00 },
 ];
 
-const REFRESH_INTERVAL_SEC = 300; // 5 minutos
+const REFRESH_INTERVAL_SEC = 300;
 const PAGE_SIZE = 60;
 const IMPORT_KEY = "radarIA.importadas";
 const DISCARD_KEY = "radarIA.descartadas";
 const THEME_KEY = "radarIA.theme";
+const LANG_KEY = "radarIA.lang";
+const TR_CACHE_PREFIX = "radarIA.tr.";
+const MAX_LOCAL_TR_CACHE = 700;
 
 const $ = (s) => document.querySelector(s);
 const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -95,7 +371,7 @@ function yaCurada(n) {
   return CUBRE.some((c) => id.startsWith(c[0]) && n.f <= c[1]);
 }
 
-// Synonym search matching radar-ia.html
+// Synonym search
 const SIN = [
   ["precio", "precios", "costo", "costos", "tarifa", "tarifas", "cuesta", "cuestan", "price", "pricing", "cost", "$"],
   ["modelo", "modelos", "model"],
@@ -117,23 +393,119 @@ function dias(a, b) {
   return Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
 }
 
-function relativeTime(isoStr) {
-  if (!isoStr) return "sin registro";
-  const diffSec = Math.max(0, Math.round((Date.now() - Date.parse(isoStr)) / 1000));
-  if (diffSec < 15) return "hace unos segundos";
-  if (diffSec < 60) return `hace ${diffSec} s`;
-  const min = Math.round(diffSec / 60);
-  if (min < 60) return `hace ${min} min`;
-  const hrs = Math.round(min / 60);
-  if (hrs < 48) return `hace ${hrs} h`;
-  return `hace ${Math.round(hrs / 24)} d`;
-}
-
 // State
+let currentLang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "es";
 let imported = [];
 let descartadas = new Set();
 try { imported = JSON.parse(localStorage.getItem(IMPORT_KEY) || "[]"); } catch {}
 try { descartadas = new Set(JSON.parse(localStorage.getItem(DISCARD_KEY) || "[]")); } catch {}
+
+// Translation caches per language: { [id]: { t, r } }
+const trCache = { es: {}, en: {} };
+for (const l of ["es", "en"]) {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(TR_CACHE_PREFIX + l) || "{}");
+    if (parsed && typeof parsed === "object") trCache[l] = parsed;
+  } catch {}
+}
+const showOriginalIds = new Set();
+let activeTranslateToken = 0;
+
+function saveTrCache(lang) {
+  try {
+    const keys = Object.keys(trCache[lang]);
+    if (keys.length > MAX_LOCAL_TR_CACHE) {
+      const keep = {};
+      keys.slice(keys.length - MAX_LOCAL_TR_CACHE).forEach((k) => (keep[k] = trCache[lang][k]));
+      trCache[lang] = keep;
+    }
+    localStorage.setItem(TR_CACHE_PREFIX + lang, JSON.stringify(trCache[lang]));
+  } catch {}
+}
+
+// Fast local template localization (zero API calls for radar.py's own boilerplate strings)
+function localizeBoilerplate(text, lang) {
+  if (!text) return "";
+  if (lang === "en") {
+    return text
+      .replace(/^Nuevo en OpenRouter:\s*/i, "New on OpenRouter: ")
+      .replace(/\bentrada \/ /g, "input / ")
+      .replace(/\bsalida \/ /g, "output / ")
+      .replace(/\bcache por 1M\./g, "cache per 1M.")
+      .replace(/\bContexto:/g, "Context:")
+      .replace(/(\d+)\s+puntos en HN\.\s*Comentarios:/g, "$1 points on HN. Comments:")
+      .replace(/(\d+)\s+likes;\s*(\d+)\s+descargas\./g, "$1 likes; $2 downloads.")
+      .replace(/^Repo nuevo con tema ([^;]+);\s*(\d+)\s+estrellas\./i, "New repo with topic $1; $2 stars.")
+      .replace(/^Nueva versi[oó]n publicada en GitHub\./i, "New release published on GitHub.")
+      .replace(/^Publicado en el blog de (.+)\.$/i, "Published on $1 blog.")
+      .replace(/\(\+(\d+) versión\(es\) anterior\(es\) de este repo en el radar\)/g, "(+$1 earlier release(s) from this repo on radar)")
+      .replace(/:\s*sin descripcion$/i, ": no description");
+  }
+  return text;
+}
+
+function isSpanishBoilerplateSummary(r) {
+  if (!r) return true;
+  return (
+    /^\d+\s+puntos en HN\./i.test(r) ||
+    /^\d+\s+likes;\s*\d+\s+descargas\./i.test(r) ||
+    /^Repo nuevo con tema /i.test(r) ||
+    /^\$[\d.n/d]+.*entrada \/ .*salida \/ .*cache por 1M/i.test(r) ||
+    /^Nueva versi[oó]n publicada en GitHub\./i.test(r) ||
+    /^Publicado en el blog de /i.test(r)
+  );
+}
+
+function isPureCodeTitle(t) {
+  if (!t) return true;
+  // e.g. "Hugging Face: Qwen/Qwen3-32B" or "openai/codex rust-v0.175.0" or "Nuevo en OpenRouter: ..."
+  return (
+    /^Hugging Face:\s*\S+$/i.test(t) ||
+    /^Nuevo en OpenRouter:/i.test(t) ||
+    /^[a-z0-9_.-]+\/[a-z0-9_.-]+\s+v?[\w.-]+$/i.test(t)
+  );
+}
+
+function needsRemoteTranslation(n, lang) {
+  const isAuto = n.e === "sin-revisar";
+  if (lang === "es") {
+    // Curated stories are already in Spanish; scraped items are mostly English
+    if (!isAuto) return { needT: false, needR: false };
+    const needT = !isPureCodeTitle(n.t);
+    const needR = Boolean(n.r) && !isSpanishBoilerplateSummary(n.r);
+    return { needT, needR };
+  }
+  // lang === "en"
+  if (!isAuto) {
+    // Curated notes are in Spanish -> translate both title & summary to English
+    return { needT: true, needR: Boolean(n.r) };
+  }
+  // Scraped radar items are already English (only our Spanish boilerplate needs instant local swap)
+  return { needT: false, needR: false };
+}
+
+function getDisplayFields(n) {
+  const lang = currentLang;
+  const cached = trCache[lang][n.id];
+  const showingOriginal = showOriginalIds.has(n.id);
+  const localT = localizeBoilerplate(n.t, lang);
+  const localR = localizeBoilerplate(n.r, lang);
+
+  if (!showingOriginal && cached && (cached.t !== localT || cached.r !== localR)) {
+    return {
+      t: cached.t || localT,
+      r: cached.r || localR,
+      hasTranslation: true,
+      isTranslatedView: true,
+    };
+  }
+  return {
+    t: localT,
+    r: localR,
+    hasTranslation: Boolean(cached && (cached.t !== localT || cached.r !== localR)),
+    isTranslatedView: false,
+  };
+}
 
 let autoItems = [];
 let pendingAutoItems = null;
@@ -143,8 +515,18 @@ let isSyncing = false;
 let autoRefreshEnabled = true;
 let secondsLeft = REFRESH_INTERVAL_SEC;
 let visibleLimit = PAGE_SIZE;
-let activePreset = "all";
+let lastRenderedSlice = [];
 const selCats = new Set();
+
+function L() {
+  return UI[currentLang];
+}
+
+function relativeTime(isoStr) {
+  if (!isoStr) return currentLang === "en" ? "no record" : "sin registro";
+  const diffSec = Math.max(0, Math.round((Date.now() - Date.parse(isoStr)) / 1000));
+  return L().relTime(diffSec);
+}
 
 function getAllItems() {
   const vistos = new Set(CURATED_NEWS.map((n) => n.id));
@@ -187,82 +569,197 @@ function refFecha(items) {
   return m || hoy;
 }
 
+function applyStaticI18n() {
+  const dict = L();
+  document.documentElement.lang = currentLang === "en" ? "en" : "es-MX";
+  document.title = dict.pageTitle;
+  $("#langEsBtn").classList.toggle("on", currentLang === "es");
+  $("#langEnBtn").classList.toggle("on", currentLang === "en");
+  $("#q").placeholder = dict.searchPlaceholder;
+  $("#translatingPill").textContent = dict.translating;
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.dataset.i18n;
+    if (typeof dict[key] === "string") {
+      el.textContent = dict[key];
+    }
+  });
+
+  const dark = document.documentElement.dataset.theme === "dark";
+  $("#themeBtn").textContent = dark ? dict.themeLight : dict.themeDark;
+}
+
 function updateKpis(items) {
-  $("#kpiTotal").textContent = items.length.toLocaleString("es-MX");
-  $("#kpiAlerts").textContent = items.filter((n) => n.e === "sin-revisar" && n.al).length.toLocaleString("es-MX");
-  $("#kpiCurated").textContent = CURATED_NEWS.length.toLocaleString("es-MX");
+  const loc = currentLang === "en" ? "en-US" : "es-MX";
+  $("#kpiTotal").textContent = items.length.toLocaleString(loc);
+  $("#kpiAlerts").textContent = items.filter((n) => n.e === "sin-revisar" && n.al).length.toLocaleString(loc);
+  $("#kpiCurated").textContent = CURATED_NEWS.length.toLocaleString(loc);
   const liveOk = lastPayloadMeta?.liveSources
     ? Object.values(lastPayloadMeta.liveSources).filter((s) => s.ok).length
     : 0;
   const archiveCount = Object.keys(lastPayloadMeta?.archiveSources || {}).length;
-  $("#kpiSources").textContent = liveOk ? `${liveOk} live / ${archiveCount || 7} total` : `${archiveCount || 7} activas`;
+  $("#kpiSources").textContent = liveOk
+    ? `${liveOk} live / ${archiveCount || 7} total`
+    : `${archiveCount || 7} ${currentLang === "en" ? "active" : "activas"}`;
   $("#descCount").textContent = descartadas.size;
 }
 
 function buildFilters() {
   const items = getAllItems();
+  const dict = L();
   updateKpis(items);
   const counts = {};
   items.forEach((n) => n.c.forEach((c) => (counts[c] = (counts[c] || 0) + 1)));
-  $("#cats").innerHTML = Object.keys(CATS)
-    .map((k) => `<button class="chip${selCats.has(k) ? " on" : ""}" data-c="${k}">${CATS[k]} (${counts[k] || 0})</button>`)
+  $("#cats").innerHTML = Object.keys(dict.cats)
+    .map((k) => `<button class="chip${selCats.has(k) ? " on" : ""}" data-c="${k}">${dict.cats[k]} (${counts[k] || 0})</button>`)
     .join("");
-  const provs = [...new Set(items.map((n) => n.p))].sort((a, b) => a.localeCompare(b, "es"));
+  const provs = [...new Set(items.map((n) => n.p))].sort((a, b) => a.localeCompare(b, currentLang));
   const cur = $("#prov").value;
   $("#prov").innerHTML =
-    `<option value="">Todas las empresas</option>` +
+    `<option value="">${esc(dict.allCompanies)}</option>` +
     provs.map((p) => `<option${p === cur ? " selected" : ""}>${esc(p)}</option>`).join("");
 }
 
 function renderCard(n) {
+  const dict = L();
   const isAuto = n.e === "sin-revisar";
   const isAlert = isAuto && n.al;
   const cls = `card${isAlert ? " is-alert" : ""}${!isAuto ? " is-curated" : ""}`;
+  const disp = getDisplayFields(n);
+
   return `
-    <article class="${cls}">
+    <article class="${cls}" data-id="${esc(n.id)}">
       <div class="meta">
         <span class="mono">${esc(n.f)}</span>
         <span>·</span>
         <span class="prov-badge">${esc(n.p)}</span>
-        <span class="tag st-${esc(n.e)}">${esc(ESTLABEL[n.e] || n.e)}</span>
+        <span class="tag st-${esc(n.e)}">${esc(dict.estLabel[n.e] || n.e)}</span>
         ${
           isAuto
             ? isAlert
-              ? `<span class="tag st-alerta" title="Regla del radar: modelo nuevo en OpenRouter, blog destacado de OpenAI/Google, HF en tendencia, repo >=50★ o HN >=100 pts">⚡ alerta</span>`
+              ? `<span class="tag st-alerta">${esc(dict.alertBadge)}</span>`
               : ""
-            : `<span class="d-score" title="Disruptómetro (${n.d}/5)">${"●".repeat(n.d || 0)}${"○".repeat(5 - (n.d || 0))}</span>`
+            : `<span class="d-score" title="${n.d}/5">${"●".repeat(n.d || 0)}${"○".repeat(5 - (n.d || 0))}</span>`
+        }
+        ${
+          disp.hasTranslation
+            ? `<button class="tr-toggle" data-toggle-tr="${esc(n.id)}">${esc(disp.isTranslatedView ? dict.translatedBadge : dict.originalBadge)}</button>`
+            : ""
         }
       </div>
-      <h3><a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">${esc(n.t)}</a></h3>
-      <div class="summary">${esc(n.r)}</div>
+      <h3><a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">${esc(disp.t)}</a></h3>
+      <div class="summary">${esc(disp.r)}</div>
       ${
         n.x
           ? `<div class="probar">
-               <div class="probar-body"><b>Pruébalo:</b> <code>${esc(n.x)}</code></div>
-               <button class="copy-mini" data-copy-cmd="${esc(n.x)}" title="Copiar comando">Copiar</button>
+               <div class="probar-body"><b>${esc(dict.tryIt)}</b> <code>${esc(n.x)}</code></div>
+               <button class="copy-mini" data-copy-cmd="${esc(n.x)}">${esc(dict.copy)}</button>
              </div>`
           : ""
       }
-      <div class="meta">${n.c.map((c) => `<span class="tag">${esc(CATS[c] || c)}</span>`).join("")}</div>
+      <div class="meta">${n.c.map((c) => `<span class="tag">${esc(dict.cats[c] || c)}</span>`).join("")}</div>
       <div class="card-foot">
         <div>
-          <a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a>
-          ${n.u2 ? ` · <a href="${esc(n.u2)}" target="_blank" rel="noopener noreferrer">Fuente 2 ↗</a>` : ""}
+          <a href="${esc(n.u)}" target="_blank" rel="noopener noreferrer">${esc(dict.openSource)}</a>
+          ${n.u2 ? ` · <a href="${esc(n.u2)}" target="_blank" rel="noopener noreferrer">${esc(dict.source2)}</a>` : ""}
         </div>
         ${
           isAuto
             ? `<div class="card-actions">
-                 <button class="copy-mini" data-copy="${esc(n.id)}" title="Copiar JSON para curadas.js">Promover</button>
-                 <button class="copy-mini" data-desc="${esc(n.id)}" title="Ocultar en este navegador">Descartar</button>
+                 <button class="copy-mini" data-copy="${esc(n.id)}">${esc(dict.promote)}</button>
+                 <button class="copy-mini" data-desc="${esc(n.id)}">${esc(dict.discard)}</button>
                </div>`
-            : `<span class="tag">${n.v === "oficial" ? "fuente oficial" : esc(n.v)}</span>`
+            : `<span class="tag">${n.v === "oficial" ? esc(dict.officialSource) : esc(n.v)}</span>`
         }
       </div>
     </article>`;
 }
 
+async function translateVisibleCards(slice) {
+  const token = ++activeTranslateToken;
+  const lang = currentLang;
+
+  // Collect cards needing translation not yet in cache
+  const queue = [];
+  for (const n of slice) {
+    if (trCache[lang][n.id]) continue;
+    const { needT, needR } = needsRemoteTranslation(n, lang);
+    if (!needT && !needR) continue;
+    queue.push({ n, needT, needR });
+  }
+
+  if (!queue.length) {
+    $("#translatingPill").classList.add("hidden");
+    return;
+  }
+
+  $("#translatingPill").classList.remove("hidden");
+
+  // Process in crisp batches of 12 cards (<= 24 texts per POST) so cards update progressively
+  const BATCH_CARDS = 12;
+  try {
+    for (let start = 0; start < queue.length; start += BATCH_CARDS) {
+      if (token !== activeTranslateToken || lang !== currentLang) return;
+      const batch = queue.slice(start, start + BATCH_CARDS);
+      const texts = [];
+      const slots = [];
+
+      batch.forEach(({ n, needT, needR }) => {
+        const slot = { id: n.id, localT: localizeBoilerplate(n.t, lang), localR: localizeBoilerplate(n.r, lang), tIdx: -1, rIdx: -1 };
+        if (needT) {
+          slot.tIdx = texts.length;
+          texts.push(n.t);
+        }
+        if (needR) {
+          slot.rIdx = texts.length;
+          texts.push(n.r);
+        }
+        slots.push(slot);
+      });
+
+      const res = await fetch("/api/translate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ to: lang, texts }),
+      });
+      if (!res.ok) break;
+      const data = await res.json();
+      const trs = Array.isArray(data?.translations) ? data.translations : [];
+      if (token !== activeTranslateToken || lang !== currentLang) return;
+
+      let updatedAny = false;
+      slots.forEach((s) => {
+        const tOut = s.tIdx >= 0 && trs[s.tIdx] ? trs[s.tIdx] : s.localT;
+        const rOut = s.rIdx >= 0 && trs[s.rIdx] ? trs[s.rIdx] : s.localR;
+        trCache[lang][s.id] = { t: tOut, r: rOut };
+        updatedAny = true;
+      });
+
+      if (updatedAny) {
+        saveTrCache(lang);
+        // Patch only the cards currently in the DOM without jumping scroll
+        const mapById = new Map(lastRenderedSlice.map((item) => [item.id, item]));
+        slots.forEach((s) => {
+          const item = mapById.get(s.id);
+          if (!item) return;
+          const el = $("#list").querySelector(`article[data-id="${CSS.escape(s.id)}"]`);
+          if (el) el.outerHTML = renderCard(item);
+        });
+      }
+    }
+  } catch {
+    // Silent fallback: cards remain in original language
+  } finally {
+    if (token === activeTranslateToken) {
+      $("#translatingPill").classList.add("hidden");
+    }
+  }
+}
+
 function render(resetLimit = false) {
   if (resetLimit) visibleLimit = PAGE_SIZE;
+  const dict = L();
+  const loc = currentLang === "en" ? "en-US" : "es-MX";
   const items = getAllItems();
   const q = norm($("#q").value).split(/\s+/).filter(Boolean);
   const prov = $("#prov").value;
@@ -282,7 +779,10 @@ function render(resetLimit = false) {
     if (disr && !(n.e !== "sin-revisar" && (n.d || 0) >= 4)) return false;
     if (ofi && n.v !== "oficial") return false;
     if (q.length) {
-      const hay = norm([n.t, n.r, n.x, n.p, n.f, n.c.map((c) => CATS[c] || c).join(" ")].join(" "));
+      const tr = trCache[currentLang][n.id];
+      const hay = norm(
+        [n.t, n.r, tr?.t || "", tr?.r || "", n.x, n.p, n.f, n.c.map((c) => dict.cats[c] || c).join(" ")].join(" ")
+      );
       if (!q.every((w) => expande(w).some((s) => coincide(hay, s)))) return false;
     }
     return true;
@@ -294,40 +794,48 @@ function render(resetLimit = false) {
       : (a, b) => b.f.localeCompare(a.f) || (b.d || 0) - (a.d || 0)
   );
 
-  $("#count").textContent = `Mostrando ${Math.min(visibleLimit, res.length)} de ${res.length.toLocaleString("es-MX")} resultados (${items.length.toLocaleString("es-MX")} totales)`;
-  $("#refinfo").textContent = rango ? `· Ventana desde ${REF}` : "";
+  $("#count").textContent = dict.countLine(
+    Math.min(visibleLimit, res.length).toLocaleString(loc),
+    res.length.toLocaleString(loc),
+    items.length.toLocaleString(loc)
+  );
+  $("#refinfo").textContent = rango ? dict.windowFrom(REF) : "";
 
   const slice = res.slice(0, visibleLimit);
+  lastRenderedSlice = slice;
   $("#list").innerHTML = slice.length
     ? slice.map(renderCard).join("")
-    : `<div class="empty">Sin resultados para estos filtros. Prueba limpiando la búsqueda o cambiando la ventana de fechas.</div>`;
+    : `<div class="empty">${esc(dict.empty)}</div>`;
 
   const remaining = res.length - slice.length;
   if (remaining > 0) {
     $("#loadMoreWrap").classList.remove("hidden");
-    $("#loadMoreBtn").textContent = `Cargar ${Math.min(PAGE_SIZE, remaining)} más (${remaining} restantes)`;
+    $("#loadMoreBtn").textContent = dict.loadMore(Math.min(PAGE_SIZE, remaining), remaining);
   } else {
     $("#loadMoreWrap").classList.add("hidden");
   }
+
+  translateVisibleCards(slice);
 }
 
 function renderSources() {
+  const dict = L();
   const live = lastPayloadMeta?.liveSources || {};
   const archive = lastPayloadMeta?.archiveSources || {};
-  const keys = Object.keys(SOURCE_META);
+  const keys = Object.keys(dict.sourceMeta);
 
   $("#sourcesGrid").innerHTML = keys
     .map((k) => {
-      const info = SOURCE_META[k];
+      const info = dict.sourceMeta[k];
       const lv = live[k];
       const ar = archive[k];
-      let statusHtml = `<span class="muted">En espera</span>`;
+      let statusHtml = `<span class="muted">${esc(dict.waiting)}</span>`;
       if (lv) {
         statusHtml = lv.ok
-          ? `<span class="status-ok">● Live OK (${lv.count} notas · ${lv.ms} ms)</span>`
-          : `<span class="status-err">▲ Live falló (${esc(lv.error || "timeout")})</span>`;
+          ? `<span class="status-ok">${esc(dict.liveOk(lv.count, lv.ms))}</span>`
+          : `<span class="status-err">${esc(dict.liveErr(lv.error || "timeout"))}</span>`;
       } else if (ar) {
-        statusHtml = `<span class="status-ok">● Archivo horario OK</span>`;
+        statusHtml = `<span class="status-ok">${esc(dict.archiveOk)}</span>`;
       }
       return `
         <div class="source-card">
@@ -337,7 +845,7 @@ function renderSources() {
           <div>${statusHtml}</div>
           <div class="muted" style="font-size:12.5px">${esc(info.desc)}</div>
           <div class="mono muted" style="font-size:11.5px;margin-top:auto">
-            ${ar ? `Último barrido completo: ${relativeTime(ar)}` : "Consultada en tiempo real vía /api/live"}
+            ${ar ? esc(dict.lastFullSweep(relativeTime(ar))) : esc(dict.liveQueried)}
           </div>
         </div>`;
     })
@@ -345,12 +853,13 @@ function renderSources() {
 }
 
 function renderCalculator() {
+  const loc = currentLang === "en" ? "en-US" : "es-MX";
   const inK = Number($("#slIn").value);
   const cacheK = Number($("#slCache").value);
   const outK = Number($("#slOut").value);
-  $("#valIn").textContent = `${inK.toLocaleString("es-MX")}K`;
-  $("#valCache").textContent = `${cacheK.toLocaleString("es-MX")}K`;
-  $("#valOut").textContent = `${outK.toLocaleString("es-MX")}K`;
+  $("#valIn").textContent = `${inK.toLocaleString(loc)}K`;
+  $("#valCache").textContent = `${cacheK.toLocaleString(loc)}K`;
+  $("#valOut").textContent = `${outK.toLocaleString(loc)}K`;
 
   const rows = CALC_MODELS.map((m) => {
     const cost = (inK / 1000) * m.inp + (cacheK / 1000) * m.cache + (outK / 1000) * m.out;
@@ -367,35 +876,49 @@ function renderCalculator() {
         <td class="num">$${r.out.toFixed(2)}</td>
         <td class="num">$${r.cache.toFixed(3)}</td>
         <td class="num" style="color:var(--acc);font-weight:700">$${r.cost.toFixed(3)}</td>
-        <td class="num">~${r.sessions.toLocaleString("es-MX")}</td>
+        <td class="num">~${r.sessions.toLocaleString(loc)}</td>
       </tr>`
     )
     .join("");
 }
 
 function updateLiveBar() {
+  const dict = L();
   if (lastSyncIso) {
-    const liveDelta = lastPayloadMeta?.liveAdded ? ` · +${lastPayloadMeta.liveAdded} en vivo` : "";
-    $("#lastSyncText").textContent = `Actualizado ${relativeTime(lastSyncIso)}${liveDelta}`;
-    $("#lastSyncText").title = `Sincronización en vivo: ${new Date(lastSyncIso).toLocaleString("es-MX")}`;
+    $("#lastSyncText").textContent = dict.updatedRel(relativeTime(lastSyncIso), lastPayloadMeta?.liveAdded || 0);
+    $("#lastSyncText").title = new Date(lastSyncIso).toLocaleString(currentLang === "en" ? "en-US" : "es-MX");
   }
   if (autoRefreshEnabled) {
     const mm = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
     const ss = String(secondsLeft % 60).padStart(2, "0");
-    $("#countdownText").textContent = `· Próx. ${mm}:${ss}`;
+    $("#countdownText").textContent = dict.nextSync(mm, ss);
     $("#livePill").classList.remove("paused");
-    $("#liveStateText").textContent = isSyncing ? "ACTUALIZANDO" : "EN VIVO";
-    $("#toggleAutoBtn").textContent = "Pausar auto";
+    $("#liveStateText").textContent = isSyncing ? dict.updating : dict.live;
+    $("#toggleAutoBtn").textContent = dict.pauseAuto;
   } else {
-    $("#countdownText").textContent = "· Auto pausado";
+    $("#countdownText").textContent = dict.autoPaused;
     $("#livePill").classList.add("paused");
-    $("#liveStateText").textContent = "PAUSADO";
-    $("#toggleAutoBtn").textContent = "Reanudar auto";
+    $("#liveStateText").textContent = dict.paused;
+    $("#toggleAutoBtn").textContent = dict.resumeAuto;
   }
 
   if (lastPayloadMeta?.archiveUpdatedAt) {
-    $("#footerMeta").textContent = `Archivo horario: ${relativeTime(lastPayloadMeta.archiveUpdatedAt)} · Live API: ${lastPayloadMeta.durationMs || 0} ms`;
+    $("#footerMeta").textContent = dict.footerMeta(relativeTime(lastPayloadMeta.archiveUpdatedAt), lastPayloadMeta.durationMs || 0);
   }
+}
+
+function setLanguage(lang) {
+  const next = lang === "en" ? "en" : "es";
+  if (next === currentLang) return;
+  currentLang = next;
+  localStorage.setItem(LANG_KEY, next);
+  showOriginalIds.clear();
+  applyStaticI18n();
+  buildFilters();
+  renderCalculator();
+  renderSources();
+  updateLiveBar();
+  render(false);
 }
 
 async function loadInitialStaticSnapshot() {
@@ -451,7 +974,7 @@ async function syncLive({ force = false, silent = false } = {}) {
 
     if (silent && autoItems.length > 0 && newlyArrived > 0 && window.scrollY > 240) {
       pendingAutoItems = mapped;
-      $("#newBannerText").textContent = `Se detectaron ${newlyArrived} nota(s) nueva(s) en vivo.`;
+      $("#newBannerText").textContent = L().newDetected(newlyArrived);
       $("#newBanner").classList.remove("hidden");
     } else {
       autoItems = mapped;
@@ -461,9 +984,9 @@ async function syncLive({ force = false, silent = false } = {}) {
       render();
     }
     renderSources();
-  } catch (err) {
+  } catch {
     if (!lastSyncIso) {
-      $("#lastSyncText").textContent = "Usando archivo local (sin conexión a /api/live)";
+      $("#lastSyncText").textContent = L().offlineFallback;
     }
   } finally {
     isSyncing = false;
@@ -474,7 +997,6 @@ async function syncLive({ force = false, silent = false } = {}) {
 }
 
 function applyPreset(name) {
-  activePreset = name;
   document.querySelectorAll(".preset").forEach((b) => b.classList.toggle("on", b.dataset.preset === name));
   selCats.clear();
   $("#prov").value = "";
@@ -502,16 +1024,17 @@ function showTab(tab) {
 }
 
 function copyText(txt, btn) {
+  const dict = L();
   const done = () => {
     if (!btn) return;
     const prev = btn.textContent;
-    btn.textContent = "¡Copiado!";
+    btn.textContent = dict.copied;
     setTimeout(() => (btn.textContent = prev), 1400);
   };
   if (navigator.clipboard?.writeText) {
-    navigator.clipboard.writeText(txt).then(done, () => window.prompt("Copia este texto:", txt));
+    navigator.clipboard.writeText(txt).then(done, () => window.prompt(dict.copy, txt));
   } else {
-    window.prompt("Copia este texto:", txt);
+    window.prompt(dict.copy, txt);
   }
 }
 
@@ -519,15 +1042,17 @@ function initTheme() {
   const saved = localStorage.getItem(THEME_KEY);
   const dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
   document.documentElement.dataset.theme = dark ? "dark" : "light";
-  $("#themeBtn").textContent = dark ? "☀ Claro" : "☾ Oscuro";
 }
 
 // Event Listeners
+$("#langEsBtn").addEventListener("click", () => setLanguage("es"));
+$("#langEnBtn").addEventListener("click", () => setLanguage("en"));
+
 $("#themeBtn").addEventListener("click", () => {
   const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
   localStorage.setItem(THEME_KEY, next);
-  $("#themeBtn").textContent = next === "dark" ? "☀ Claro" : "☾ Oscuro";
+  $("#themeBtn").textContent = next === "dark" ? L().themeLight : L().themeDark;
 });
 
 $("#refreshNowBtn").addEventListener("click", () => syncLive({ force: true, silent: false }));
@@ -598,7 +1123,13 @@ $("#list").addEventListener("click", (e) => {
   const btn = e.target.closest("button");
   if (!btn) return;
   const d = btn.dataset;
-  if (d.copyCmd) {
+  if (d.toggleTr) {
+    if (showOriginalIds.has(d.toggleTr)) showOriginalIds.delete(d.toggleTr);
+    else showOriginalIds.add(d.toggleTr);
+    const item = lastRenderedSlice.find((x) => x.id === d.toggleTr);
+    const card = btn.closest("article");
+    if (item && card) card.outerHTML = renderCard(item);
+  } else if (d.copyCmd) {
     copyText(d.copyCmd, btn);
   } else if (d.copy) {
     const n = getAllItems().find((x) => x.id === d.copy);
@@ -636,18 +1167,22 @@ $("#file").addEventListener("change", async (e) => {
     const nuevos = (Array.isArray(data) ? data : []).filter((n) => valida(n) && !ids.has(n.id)).map(mapAuto);
     imported = imported.concat(nuevos);
     try { localStorage.setItem(IMPORT_KEY, JSON.stringify(imported)); } catch {}
-    $("#impmsg").textContent = `Importadas ${nuevos.length} notas nuevas (duplicadas ignoradas).`;
+    $("#impmsg").textContent = currentLang === "en"
+      ? `Imported ${nuevos.length} new items (duplicates skipped).`
+      : `Importadas ${nuevos.length} notas nuevas (duplicadas ignoradas).`;
     buildFilters();
     render();
   } catch {
-    $("#impmsg").textContent = "El archivo no es un JSON válido del radar.";
+    $("#impmsg").textContent = currentLang === "en"
+      ? "File is not a valid radar JSON."
+      : "El archivo no es un JSON válido del radar.";
   }
 });
 
 $("#borrar").addEventListener("click", () => {
   imported = [];
   try { localStorage.removeItem(IMPORT_KEY); } catch {}
-  $("#impmsg").textContent = "Notas importadas borradas.";
+  $("#impmsg").textContent = currentLang === "en" ? "Imported notes cleared." : "Notas importadas borradas.";
   buildFilters();
   render();
 });
@@ -655,12 +1190,23 @@ $("#borrar").addEventListener("click", () => {
 $("#restaurar").addEventListener("click", () => {
   descartadas = new Set();
   try { localStorage.removeItem(DISCARD_KEY); } catch {}
-  $("#impmsg").textContent = "Notas descartadas restauradas.";
+  $("#impmsg").textContent = currentLang === "en" ? "Dismissed notes restored." : "Notas descartadas restauradas.";
   buildFilters();
   render();
 });
 
-// Auto-refresh ticker (every second updates countdown & relative time)
+$("#clearTrCache").addEventListener("click", () => {
+  trCache.es = {};
+  trCache.en = {};
+  try {
+    localStorage.removeItem(TR_CACHE_PREFIX + "es");
+    localStorage.removeItem(TR_CACHE_PREFIX + "en");
+  } catch {}
+  $("#impmsg").textContent = currentLang === "en" ? "Translation cache cleared." : "Caché de traducciones limpiada.";
+  render(false);
+});
+
+// Auto-refresh ticker
 setInterval(() => {
   if (autoRefreshEnabled && !isSyncing) {
     secondsLeft -= 1;
@@ -673,6 +1219,7 @@ setInterval(() => {
 
 // Boot
 initTheme();
+applyStaticI18n();
 renderCalculator();
 buildFilters();
 render();
