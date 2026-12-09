@@ -70,7 +70,7 @@
   <nav class="tabs">
     <div class="tab-group">
       <button data-tab="noticias" class="on" data-i18n="tabNews">Noticias en vivo</button>
-      <button data-tab="comparativos" data-i18n="tabBenchmarks">Comparativos y tokens</button>
+      <button data-tab="comparativos" data-i18n="tabBenchmarks">📊 Economía de tokens</button>
       <button data-tab="fuentes" data-i18n="tabSources">Fuentes e importar</button>
     </div>
   </nav>
@@ -138,42 +138,141 @@
       </div>
     </section>
 
-    <!-- TAB 2: COMPARATIVOS Y TOKENS -->
+    <!-- TAB 2: COMPARATIVOS Y ECONOMÍA DE TOKENS -->
     <section id="tab-comparativos" class="hidden">
-      <h2 data-i18n="calcTitle">Calculadora interactiva de sesión de agente</h2>
-      <div class="calc-box">
-        <p class="muted" style="margin-top:0" data-i18n="calcDesc">
-          Ajusta el volumen típico de tu agente de código para recalcular en tiempo real el costo por sesión y cuántas sesiones obtienes con $100 USD. En agentes, la lectura de caché suele representar el 96–99% del consumo total.
-        </p>
-        <div class="calc-controls">
+      <div class="te-header">
+        <div>
+          <h2 style="margin-top:6px" data-i18n="teTitle">Economía de tokens · Explorador interactivo</h2>
+          <p class="muted" style="margin:4px 0 0" data-i18n="teSubtitle">
+            Compara cuánto cuesta realmente cada IA según cómo la usas. Cambia el perfil (Developer vs. Cotidiano), filtra proveedores y toca cualquier barra o punto para ver el desglose.
+          </p>
+        </div>
+        <div class="te-view-switch" role="group" aria-label="Tipo de gráfico">
+          <button class="te-view-btn on" data-te-view="bars" data-i18n="teViewBars">▤ Barras de costo</button>
+          <button class="te-view-btn" data-te-view="scatter" data-i18n="teViewScatter">✦ Mapa Calidad vs. Costo</button>
+        </div>
+      </div>
+
+      <!-- Perfiles de uso -->
+      <div class="te-card">
+        <div class="te-section-lbl" data-i18n="teProfileLabel">1. Elige el tipo de uso</div>
+        <div class="te-profiles" id="teProfiles">
+          <button class="te-profile-btn on" data-profile="developer">
+            <span class="te-prof-title" data-i18n="profDevTitle">💻 Uso Developer (Agente)</span>
+            <span class="te-prof-sub" data-i18n="profDevSub">200K entrada · 1.8M caché · 60K salida</span>
+          </button>
+          <button class="te-profile-btn" data-profile="everyday">
+            <span class="te-prof-title" data-i18n="profDayTitle">☕ Uso Cotidiano (Chat diario)</span>
+            <span class="te-prof-sub" data-i18n="profDaySub">15K entrada · 5K caché · 6K salida</span>
+          </button>
+          <button class="te-profile-btn" data-profile="analysis">
+            <span class="te-prof-title" data-i18n="profDocTitle">📄 Análisis de documentos</span>
+            <span class="te-prof-sub" data-i18n="profDocSub">500K entrada · 100K caché · 20K salida</span>
+          </button>
+          <button class="te-profile-btn" data-profile="volume">
+            <span class="te-prof-title" data-i18n="profVolTitle">⚡ Subagentes / Alto volumen</span>
+            <span class="te-prof-sub" data-i18n="profVolSub">50K entrada · 400K caché · 15K salida</span>
+          </button>
+        </div>
+
+        <!-- Sliders personalizados -->
+        <div class="calc-controls" style="margin-top:14px">
           <div class="calc-field">
             <label><span data-i18n="calcIn">Entrada nueva</span><span class="mono" id="valIn">200K</span></label>
-            <input type="range" id="slIn" min="20" max="1000" step="20" value="200">
+            <input type="range" id="slIn" min="5" max="1000" step="5" value="200">
           </div>
           <div class="calc-field">
             <label><span data-i18n="calcCache">Lectura de caché</span><span class="mono" id="valCache">1,800K</span></label>
-            <input type="range" id="slCache" min="0" max="10000" step="100" value="1800">
+            <input type="range" id="slCache" min="0" max="5000" step="5" value="1800">
           </div>
           <div class="calc-field">
             <label><span data-i18n="calcOut">Salida generada</span><span class="mono" id="valOut">60K</span></label>
-            <input type="range" id="slOut" min="10" max="500" step="10" value="60">
+            <input type="range" id="slOut" min="2" max="500" step="2" value="60">
           </div>
         </div>
-        <div class="wrap" style="margin-bottom:0">
-          <table>
-            <thead>
-              <tr>
-                <th data-i18n="thModel">Modelo</th>
-                <th class="num" data-i18n="thInput">Entrada / 1M</th>
-                <th class="num" data-i18n="thOutput">Salida / 1M</th>
-                <th class="num" data-i18n="thCache">Caché / 1M</th>
-                <th class="num" data-i18n="thSessionCost">Costo sesión</th>
-                <th class="num" data-i18n="thSessions100">Sesiones / $100</th>
-              </tr>
-            </thead>
-            <tbody id="calcBody"></tbody>
-          </table>
+
+        <!-- Filtros de IA y orden -->
+        <div class="te-controls-row">
+          <div class="te-filter-group">
+            <span class="te-section-lbl" data-i18n="teFilterProviders">2. Filtra las IAs</span>
+            <div class="chips" id="teProviders" style="margin:4px 0 0"></div>
+          </div>
+          <div class="te-filter-group">
+            <span class="te-section-lbl" data-i18n="teFilterTier">Gama / extras</span>
+            <div class="chips" id="teTiers" style="margin:4px 0 0">
+              <button class="chip on" data-tier="all" data-i18n="tierAll">Todas</button>
+              <button class="chip" data-tier="budget" data-i18n="tierBudget">Económicas</button>
+              <button class="chip" data-tier="balanced" data-i18n="tierBalanced">Balanceadas</button>
+              <button class="chip" data-tier="flagship" data-i18n="tierFlagship">Tope de gama</button>
+              <button class="chip" data-tier="open" data-i18n="tierOpen">Pesos abiertos</button>
+              <button class="chip" id="teLiveOrBtn" data-i18n="tierLiveOr">+ Recientes OpenRouter</button>
+            </div>
+          </div>
         </div>
+
+        <div class="te-sort-bar">
+          <div class="te-sort-pills" id="teSortPills">
+            <button class="preset on" data-sort="cheapest" data-i18n="sortCheapest">↓ Más barato</button>
+            <button class="preset" data-sort="expensive" data-i18n="sortExpensive">↑ Más caro</button>
+            <button class="preset" data-sort="value" data-i18n="sortValue">⚖ Mejor calidad/precio</button>
+            <button class="preset" data-sort="quality" data-i18n="sortQuality">★ Mayor puntaje</button>
+          </div>
+          <div class="te-legend" id="teLegend">
+            <span class="te-leg-item"><i class="te-swatch sw-in"></i><span data-i18n="legIn">Entrada</span></span>
+            <span class="te-leg-item"><i class="te-swatch sw-cache"></i><span data-i18n="legCache">Caché</span></span>
+            <span class="te-leg-item"><i class="te-swatch sw-out"></i><span data-i18n="legOut">Salida</span></span>
+          </div>
+        </div>
+
+        <!-- KPI Resumen dinámico del filtro actual -->
+        <div class="te-kpis" id="teKpis">
+          <div class="te-kpi">
+            <span class="te-kpi-lbl" data-i18n="teKpiCheapest">🏆 Más barato</span>
+            <span class="te-kpi-val acc" id="teCheapestVal">—</span>
+            <span class="te-kpi-sub" id="teCheapestName">—</span>
+          </div>
+          <div class="te-kpi">
+            <span class="te-kpi-lbl" data-i18n="teKpiExpensive">💎 Más caro</span>
+            <span class="te-kpi-val warn" id="teExpensiveVal">—</span>
+            <span class="te-kpi-sub" id="teExpensiveName">—</span>
+          </div>
+          <div class="te-kpi">
+            <span class="te-kpi-lbl" data-i18n="teKpiSpread">⚡ Brecha de precio</span>
+            <span class="te-kpi-val" id="teSpreadVal">—</span>
+            <span class="te-kpi-sub" id="teSpreadSub">—</span>
+          </div>
+          <div class="te-kpi">
+            <span class="te-kpi-lbl" data-i18n="teKpiBestVal">⚖ Mejor valor</span>
+            <span class="te-kpi-val acc" id="teBestValScore">—</span>
+            <span class="te-kpi-sub" id="teBestValName">—</span>
+          </div>
+        </div>
+
+        <!-- Contenedor de gráfico interactivo -->
+        <div id="teBarsView" class="te-bars-wrap"></div>
+        <div id="teScatterView" class="te-scatter-wrap hidden"></div>
+
+        <!-- Inspector interactivo al seleccionar / pasar por un modelo -->
+        <div id="teInspector" class="te-inspector"></div>
+      </div>
+
+      <!-- Tabla numérica sincronizada con el gráfico -->
+      <h2 data-i18n="calcTitle">Detalle numérico por sesión (sincronizado con el gráfico)</h2>
+      <div class="wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="thModel">Modelo</th>
+              <th data-i18n="thProvider">Proveedor</th>
+              <th class="num" data-i18n="thInput">Entrada / 1M</th>
+              <th class="num" data-i18n="thOutput">Salida / 1M</th>
+              <th class="num" data-i18n="thCache">Caché / 1M</th>
+              <th class="num" data-i18n="thSessionCost">Costo uso</th>
+              <th class="num" id="thBudgetCount">Usos / $100</th>
+            </tr>
+          </thead>
+          <tbody id="calcBody"></tbody>
+        </table>
       </div>
 
       <h2 data-i18n="tbl1Title">1. Precios de lista (USD por 1M tokens)</h2>

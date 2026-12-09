@@ -1,4 +1,5 @@
 import { CURATED_NEWS } from "/data/curated.js";
+import { createTokenChart } from "/token-chart.js";
 
 const UI = {
   es: {
@@ -18,7 +19,7 @@ const UI = {
     kpiCurated: "Notas curadas",
     kpiSources: "Fuentes monitoreadas",
     tabNews: "Noticias en vivo",
-    tabBenchmarks: "Comparativos y tokens",
+    tabBenchmarks: "📊 Economía de tokens",
     tabSources: "Fuentes e importar",
     showNow: "Mostrar ahora",
     presetAll: "Todo el catálogo",
@@ -93,7 +94,40 @@ const UI = {
     autoPaused: "· Auto pausado",
     newDetected: (n) => `Se detectaron ${n} nota(s) nueva(s) en vivo.`,
     offlineFallback: "Usando archivo local (sin conexión a /api/live)",
-    calcTitle: "Calculadora interactiva de sesión de agente",
+    teTitle: "Economía de tokens · Explorador interactivo",
+    teSubtitle: "Compara cuánto cuesta realmente cada IA según cómo la usas. Cambia el perfil (Developer vs. Cotidiano), filtra proveedores y toca cualquier barra o punto para ver el desglose.",
+    teViewBars: "▤ Barras de costo",
+    teViewScatter: "✦ Mapa Calidad vs. Costo",
+    teProfileLabel: "1. Elige el tipo de uso",
+    profDevTitle: "💻 Uso Developer (Agente)",
+    profDevSub: "200K entrada · 1.8M caché · 60K salida",
+    profDayTitle: "☕ Uso Cotidiano (Chat diario)",
+    profDaySub: "15K entrada · 5K caché · 6K salida",
+    profDocTitle: "📄 Análisis de documentos",
+    profDocSub: "500K entrada · 100K caché · 20K salida",
+    profVolTitle: "⚡ Subagentes / Alto volumen",
+    profVolSub: "50K entrada · 400K caché · 15K salida",
+    teFilterProviders: "2. Filtra las IAs",
+    teFilterTier: "Gama / extras",
+    tierAll: "Todas",
+    tierBudget: "Económicas",
+    tierBalanced: "Balanceadas",
+    tierFlagship: "Tope de gama",
+    tierOpen: "Pesos abiertos",
+    tierLiveOr: "+ Recientes OpenRouter",
+    sortCheapest: "↓ Más barato",
+    sortExpensive: "↑ Más caro",
+    sortValue: "⚖ Mejor calidad/precio",
+    sortQuality: "★ Mayor puntaje",
+    legIn: "Entrada",
+    legCache: "Caché",
+    legOut: "Salida",
+    teKpiCheapest: "🏆 Más barato",
+    teKpiExpensive: "💎 Más caro",
+    teKpiSpread: "⚡ Brecha de precio",
+    teKpiBestVal: "⚖ Mejor valor",
+    thProvider: "Proveedor",
+    calcTitle: "Detalle numérico por sesión (sincronizado con el gráfico)",
     calcDesc: "Ajusta el volumen típico de tu agente de código para recalcular en tiempo real el costo por sesión y cuántas sesiones obtienes con $100 USD. En agentes, la lectura de caché suele representar el 96–99% del consumo total.",
     calcIn: "Entrada nueva",
     calcCache: "Lectura de caché",
@@ -196,7 +230,7 @@ const UI = {
     kpiCurated: "Curated stories",
     kpiSources: "Monitored sources",
     tabNews: "Live news",
-    tabBenchmarks: "Benchmarks & tokens",
+    tabBenchmarks: "📊 Token economics",
     tabSources: "Sources & import",
     showNow: "Show now",
     presetAll: "Full catalog",
@@ -271,7 +305,40 @@ const UI = {
     autoPaused: "· Auto paused",
     newDetected: (n) => `${n} new live item(s) detected.`,
     offlineFallback: "Using static archive (no connection to /api/live)",
-    calcTitle: "Interactive Agent Session Cost Calculator",
+    teTitle: "Token Economics · Interactive Explorer",
+    teSubtitle: "Compare what each AI actually costs for your real workflow. Switch profiles (Developer vs. Everyday), filter providers, and click any bar or dot for the full cost breakdown.",
+    teViewBars: "▤ Cost bars",
+    teViewScatter: "✦ Quality vs. Cost map",
+    teProfileLabel: "1. Choose usage profile",
+    profDevTitle: "💻 Developer (Coding Agent)",
+    profDevSub: "200K input · 1.8M cache · 60K output",
+    profDayTitle: "☕ Everyday Use (Daily Chat)",
+    profDaySub: "15K input · 5K cache · 6K output",
+    profDocTitle: "📄 Long Document Analysis",
+    profDocSub: "500K input · 100K cache · 20K output",
+    profVolTitle: "⚡ Subagents / High Volume",
+    profVolSub: "50K input · 400K cache · 15K output",
+    teFilterProviders: "2. Filter AIs",
+    teFilterTier: "Tier / extras",
+    tierAll: "All",
+    tierBudget: "Budget",
+    tierBalanced: "Balanced",
+    tierFlagship: "Flagship",
+    tierOpen: "Open weights",
+    tierLiveOr: "+ Recent OpenRouter",
+    sortCheapest: "↓ Cheapest",
+    sortExpensive: "↑ Most expensive",
+    sortValue: "⚖ Best value",
+    sortQuality: "★ Top score",
+    legIn: "Input",
+    legCache: "Cache",
+    legOut: "Output",
+    teKpiCheapest: "🏆 Cheapest",
+    teKpiExpensive: "💎 Most expensive",
+    teKpiSpread: "⚡ Price spread",
+    teKpiBestVal: "⚖ Best value",
+    thProvider: "Provider",
+    calcTitle: "Numeric breakdown per usage (synced with chart)",
     calcDesc: "Adjust your coding agent's typical token volume to recalculate session cost and sessions per $100 USD in real time. In agent loops, cache reads typically account for 96–99% of input tokens.",
     calcIn: "New input",
     calcCache: "Cache read",
@@ -1129,35 +1196,7 @@ function renderSources() {
     .join("");
 }
 
-function renderCalculator() {
-  const loc = currentLang === "en" ? "en-US" : "es-MX";
-  const inK = Number($("#slIn").value);
-  const cacheK = Number($("#slCache").value);
-  const outK = Number($("#slOut").value);
-  $("#valIn").textContent = `${inK.toLocaleString(loc)}K`;
-  $("#valCache").textContent = `${cacheK.toLocaleString(loc)}K`;
-  $("#valOut").textContent = `${outK.toLocaleString(loc)}K`;
-
-  const rows = CALC_MODELS.map((m) => {
-    const cost = (inK / 1000) * m.inp + (cacheK / 1000) * m.cache + (outK / 1000) * m.out;
-    const sessions = cost > 0 ? Math.floor(100 / cost) : 0;
-    return { ...m, cost, sessions };
-  }).sort((a, b) => a.cost - b.cost);
-
-  $("#calcBody").innerHTML = rows
-    .map(
-      (r) => `
-      <tr>
-        <td><b>${esc(r.name)}</b></td>
-        <td class="num">$${r.inp.toFixed(2)}</td>
-        <td class="num">$${r.out.toFixed(2)}</td>
-        <td class="num">$${r.cache.toFixed(3)}</td>
-        <td class="num" style="color:var(--acc);font-weight:700">$${r.cost.toFixed(3)}</td>
-        <td class="num">~${r.sessions.toLocaleString(loc)}</td>
-      </tr>`
-    )
-    .join("");
-}
+const tokenChart = createTokenChart({ getLang: () => currentLang });
 
 function updateLiveBar() {
   const dict = L();
@@ -1192,7 +1231,7 @@ function setLanguage(lang) {
   showOriginalIds.clear();
   applyStaticI18n();
   buildFilters();
-  renderCalculator();
+  tokenChart.render();
   renderSources();
   updateLiveBar();
   render(false);
@@ -1222,6 +1261,7 @@ async function loadInitialStaticSnapshot() {
     }
     buildFilters();
     render();
+    tokenChart.setLiveItems(autoItems);
     renderSources();
     updateLiveBar();
   } catch {
@@ -1261,6 +1301,7 @@ async function syncLive({ force = false, silent = false } = {}) {
       buildFilters();
       render();
     }
+    tokenChart.setLiveItems(mapped);
     renderSources();
   } catch {
     if (!lastSyncIso) {
@@ -1484,8 +1525,6 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-["#slIn", "#slCache", "#slOut"].forEach((s) => $(s).addEventListener("input", renderCalculator));
-
 $("#file").addEventListener("change", async (e) => {
   const f = e.target.files[0];
   if (!f) return;
@@ -1548,7 +1587,7 @@ setInterval(() => {
 // Boot
 initTheme();
 applyStaticI18n();
-renderCalculator();
+tokenChart.render();
 buildFilters();
 render();
 await loadInitialStaticSnapshot();
