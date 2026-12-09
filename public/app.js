@@ -384,6 +384,23 @@ const LANG_KEY = "radarIA.lang";
 const TR_CACHE_PREFIX = "radarIA.tr.v2.";
 const MAX_LOCAL_TR_CACHE = 800;
 const NON_LATIN_RE = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff\u0900-\u097f\u0e00-\u0e7f\u0370-\u03ff\u0590-\u05ff]/;
+const EMPTY_DESC_RE = /^(?:sin descripci[oó]n|no description|none|n\/a|tbd|wip|\.+|-+)$/i;
+
+function isEmptyDesc(s = "") {
+  const clean = String(s || "").trim();
+  return clean.length < 4 || EMPTY_DESC_RE.test(clean);
+}
+
+function humanizeRepoName(slug = "") {
+  const name = String(slug).split("/").pop() || slug;
+  const acronyms = new Set(["ai", "ia", "mcp", "ppt", "pdf", "cli", "api", "sdk", "ui", "ux", "llm", "rag", "cad", "dwg", "aaa", "cn", "sql", "db"]);
+  return name
+    .replace(/[-_]+/g, " ")
+    .trim()
+    .split(/\s+/)
+    .map((w) => (acronyms.has(w.toLowerCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(" ");
+}
 
 const $ = (s) => document.querySelector(s);
 const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -511,7 +528,8 @@ function isSpanishBoilerplateSummary(r) {
 
 function isPureCodeTitle(t) {
   if (!t) return true;
-  // e.g. "Hugging Face: Qwen/Qwen3-32B" or "openai/codex rust-v0.175.0" or "Nuevo en OpenRouter: ..."
+  const repoMatch = String(t).match(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+:\s*(.+)$/s);
+  if (repoMatch && isEmptyDesc(repoMatch[1])) return true;
   return (
     /^Hugging Face:\s*\S+$/i.test(t) ||
     /^Nuevo en OpenRouter:/i.test(t) ||
@@ -713,6 +731,24 @@ function formatEditorialHeadline(n, disp, dict) {
     headline = currentLang === "en" ? `Open-weight model ${slug}` : `Nuevo modelo abierto: ${slug}`;
   } else if (kindKey === "openrouter") {
     headline = headline.replace(/^(?:Nuevo en OpenRouter|New on OpenRouter):\s*/i, "").trim();
+  }
+
+  // Never show "sin descripcion" or "no description" as a headline!
+  if (isEmptyDesc(headline)) {
+    const niceName = humanizeRepoName(slug || n.id.replace(/^ghrepo-/, ""));
+    if (kindKey === "mcp") {
+      headline = currentLang === "en"
+        ? `${niceName}: MCP server to connect external tools to AI agents`
+        : `${niceName}: servidor MCP para conectar herramientas a agentes de IA`;
+    } else if (kindKey === "skill") {
+      headline = currentLang === "en"
+        ? `${niceName}: reusable skill to automate workflows in AI agents`
+        : `${niceName}: skill reutilizable para automatizar tareas en agentes de IA`;
+    } else {
+      headline = currentLang === "en"
+        ? `${niceName}: open-source tool for AI coding and agent workflows`
+        : `${niceName}: herramienta abierta para flujos con agentes de IA`;
+    }
   }
 
   if (headline && /^[a-zñáéíóú]/.test(headline)) {

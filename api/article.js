@@ -52,6 +52,45 @@ function stripMarkdown(md = "") {
     .trim();
 }
 
+function isEmptyDesc(s = "") {
+  const clean = String(s || "").trim();
+  return clean.length < 4 || /^(?:sin descripci[oó]n|no description|none|n\/a|tbd|wip|\.+|-+)$/i.test(clean);
+}
+
+function humanizeSlug(slug = "") {
+  const name = String(slug).split("/").pop() || slug;
+  const acronyms = new Set(["ai", "ia", "mcp", "ppt", "pdf", "cli", "api", "sdk", "ui", "ux", "llm", "rag", "cad", "dwg", "aaa", "cn", "sql", "db"]);
+  return name
+    .replace(/[-_]+/g, " ")
+    .trim()
+    .split(/\s+/)
+    .map((w) => (acronyms.has(w.toLowerCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(" ");
+}
+
+function extractReadmeHeadline(md = "", repoSlug = "") {
+  const repoShort = String(repoSlug).split("/").pop()?.toLowerCase() || "";
+  const cleaned = md.replace(/```[\s\S]*?```/g, "\n").replace(/<[^>]+>/g, " ");
+  for (const line of cleaned.split(/\r?\n/)) {
+    const s = line
+      .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
+      .replace(/\[([^\]]*)\]\([^)]+\)/g, "$1")
+      .replace(/https?:\/\/\S+/g, "")
+      .replace(/^#+\s*/, "")
+      .replace(/[*_`~>|]/g, "")
+      .replace(/\s+/g, " ")
+      .trim()
+      .replace(/^[-:|]+|[-:|]+$/g, "")
+      .trim();
+    const hasCjk = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]/.test(s);
+    if (s.length < (hasCjk ? 14 : 28)) continue;
+    if (/^(?:license|mit|apache|table of contents|badges?|install|installation|usage|quick ?start|overview|requirements|built by|created by|made by|powered by|author|demo)\b/i.test(s)) continue;
+    if (repoShort && s.toLowerCase().includes(repoShort) && s.length < repoShort.length + 16) continue;
+    return s.slice(0, 140);
+  }
+  return "";
+}
+
 function extractReadmeParagraphs(md = "") {
   const withoutCode = md.replace(/```[\s\S]*?```/g, "\n\n").replace(/<[^>]+>/g, " ");
   const blocks = withoutCode
@@ -174,7 +213,8 @@ async function enrichGitHubRepo(item) {
 
   return {
     repoSlug: `${owner}/${repo}`,
-    description: meta.description || "",
+    description: !isEmptyDesc(meta.description) ? meta.description : "",
+    readmeHeadline: extractReadmeHeadline(readme, `${owner}/${repo}`),
     stars: meta.stargazers_count,
     forks: meta.forks_count,
     language: meta.language || "",
@@ -320,20 +360,32 @@ async function buildStructuredBrief(item, kind, enriched, lang) {
 
   // Prepare raw pieces to translate in one clean pass
   const repoSlugMatch = String(item.t || "").match(/^([A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+):\s*(.+)$/s);
-  const rawCoreTitle = repoSlugMatch
+  let rawCoreTitle = repoSlugMatch
     ? repoSlugMatch[2].trim()
     : String(item.t || "")
         .replace(/^Nuevo en OpenRouter:\s*/i, "")
         .replace(/^Hugging Face:\s*/i, "")
         .trim();
 
+  const slugForFallback = enriched.repoSlug || repoSlugMatch?.[1] || "";
+  if (isEmptyDesc(rawCoreTitle)) {
+    rawCoreTitle =
+      enriched.description ||
+      enriched.readmeHeadline ||
+      (enriched.paragraphs?.[0] ? enriched.paragraphs[0].slice(0, 120) : "") ||
+      (isEs
+        ? `${humanizeSlug(slugForFallback)} — ${prefixLabel.toLowerCase()} para flujos de IA${enriched.language ? ` (${enriched.language})` : ""}`
+        : `${humanizeSlug(slugForFallback)} — ${prefixLabel.toLowerCase()} for AI workflows${enriched.language ? ` (${enriched.language})` : ""}`);
+  }
+
   const rawDesc =
     enriched.description ||
     enriched.abstract ||
     enriched.metaDesc ||
     (enriched.paragraphs?.[0] || "") ||
-    item.r ||
-    "";
+    enriched.readmeHeadline ||
+    (!isEmptyDesc(item.r) ? item.r : "") ||
+    rawCoreTitle;
 
   const rawTechPara =
     (enriched.paragraphs && enriched.paragraphs.length > 1 ? enriched.paragraphs.slice(0, 2).join(" ") : enriched.paragraphs?.[0]) ||

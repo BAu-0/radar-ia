@@ -200,6 +200,51 @@ def _gh_buscar(topic, a, b, min_stars, estado):
         pagina += 1
 
 
+def _readme_resumen(full_name, branch="main"):
+    """Extrae el primer parrafo o subtitulo util del README.md cuando un repo no tiene description."""
+    repo_short = full_name.split("/")[-1].lower()
+    for br in (branch or "main", "main", "master"):
+        try:
+            raw = get(f"https://raw.githubusercontent.com/{full_name}/{br}/README.md", timeout=8).decode("utf-8", "ignore")
+        except Exception:
+            continue
+        raw = re.sub(r"```[\s\S]*?```", "\n", raw)
+        raw = re.sub(r"<[^>]+>", " ", raw)
+        for line in raw.splitlines():
+            s = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", line)
+            s = re.sub(r"\[([^\]]*)\]\([^)]+\)", r"\1", s)
+            s = re.sub(r"https?://\S+", "", s)
+            s = re.sub(r"^#+\s*", "", s).replace("*", "").replace("`", "").strip(" -:|>")
+            s = re.sub(r"\s+", " ", s).strip()
+            has_cjk = bool(re.search(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]", s))
+            min_len = 14 if has_cjk else 28
+            if len(s) < min_len:
+                continue
+            if re.match(r"^(?:license|mit|apache|table of contents|badges?|install|usage|built by|created by|made by|powered by|author|demo|screenshot|english|中文|한국어)\b", s, re.I):
+                continue
+            # Evita lineas que solo repiten el nombre del repo (ej. "buying-guide-cn（工作名）")
+            if repo_short in s.lower() and len(s) < len(repo_short) + 16:
+                continue
+            return s[:140]
+    return ""
+
+
+def _desc_repo(r, topic):
+    desc = (r.get("description") or "").strip()
+    if desc and not re.match(r"^(?:sin descripci[oó]n|no description|none|n/a)$", desc, re.I):
+        return desc[:140]
+    from_readme = _readme_resumen(r["full_name"], r.get("default_branch") or "main")
+    if from_readme:
+        return from_readme
+    # Respaldo descriptivo basado en nombre humanizado, lenguaje y tema (nunca 'sin descripcion')
+    slug = r["full_name"].split("/")[-1]
+    humano = re.sub(r"[-_]+", " ", slug).strip()
+    lang = r.get("language") or ""
+    rol = "Servidor MCP" if topic == "mcp-server" else ("Skill de agentes IA" if topic == "agent-skills" else "Herramienta para Claude Code")
+    extra = f" en {lang}" if lang else ""
+    return f"{rol} ({humano}){extra}"
+
+
 def gh_nuevos(since):
     """Repos de skills/plugins/MCP creados desde 'since'. Si hay mas de 100, pagina; si hay mas de 1000, parte la ventana en el tiempo
     (asi los repos nuevos de 2 a 10 estrellas no quedan fuera por ordenar por estrellas). Solo falla si se acaba el presupuesto de llamadas o la API responde mal."""
@@ -217,8 +262,9 @@ def gh_nuevos(since):
             fecha = parse_fecha(r.get("created_at")) or since
             cat = ["skills"] if topic == "agent-skills" else ["skills", "agentes"]
             estrellas = r.get("stargazers_count", 0)
+            desc = _desc_repo(r, topic)
             out.append(item(f"ghrepo-{r['full_name']}", fecha.isoformat(), "GitHub (repo nuevo)",
-                            f"{r['full_name']}: {(r.get('description') or 'sin descripcion')[:120]}",
+                            f"{r['full_name']}: {desc}",
                             f"Repo nuevo con tema {topic}; {estrellas} estrellas.",
                             r["html_url"], cat, f"git clone {r['clone_url']}",
                             d=3, al=estrellas >= GH_ALERTA_STARS))
