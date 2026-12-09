@@ -1,0 +1,206 @@
+2026-11-24  upstage: Nuevo en OpenRouter: Upstage: Solar Mini 4.5 (Preview)  https://openrouter.ai/upstage/solar-mini-4-5
+2026-11-24  upstage: Nuevo en OpenRouter: Upstage: Solar Pro 4 Contributor  https://openrouter.ai/upstage/solar-pro-4-contributor
+2026-11-23  GitHub (repo nuevo): AyushRajSinghParihar/weaponized-curiosity: Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization  https://github.com/AyushRajSinghParihar/weaponized-curiosity
+2026-11-23  GitHub (repo nuevo): MaryCache/tsuzuri: Claude Code・Codex・Antigravity などの AI コーディングエージェントに、執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせるスキルと閲覧アプリ  https://github.com/MaryCache/tsuzuri
+2026-11-23  GitHub (repo nuevo): scrolltide/ai-studio-skill: Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from  https://github.com/scrolltide/ai-studio-skill
+2026-11-24  GitHub (repo nuevo): Lukcla3889/postman-agent: Postman Agent for Windows 10/11. Runs API requests and collections on your local machine, letting you send calls to loca  https://github.com/Lukcla3889/postman-agent
+2026-11-23  GitHub (repo nuevo): AyushRajSinghParihar/weaponized-curiosity: Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization  https://github.com/AyushRajSinghParihar/weaponized-curiosity
+2026-11-23  GitHub (repo nuevo): EL4CTEO/shrink-anything: Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut o  https://github.com/EL4CTEO/shrink-anything
+2026-11-23  GitHub (repo nuevo): MaryCache/tsuzuri: Claude Code・Codex・Antigravity などの AI コーディングエージェントに、執筆意図と文機能つきで一文ずつ日本語の文章を執筆・レビューさせるスキルと閲覧アプリ  https://github.com/MaryCache/tsuzuri
+2026-11-23  GitHub (repo nuevo): SodovaFo7/claude-code-unlimited: Rotate Claude Code sessions automatically. Never hit the limit again. | claude claude-code anthropic llm ai-tools cli |   https://github.com/SodovaFo7/claude-code-unlimited
+2026-11-24  GitHub (repo nuevo): Locorreia1992/native-instruments-reaktor-6: Native Instruments Reaktor 6 for Windows 10/11. Builds custom synths, samplers and effects by patching modules in a visu  https://github.com/Locorreia1992/native-instruments-reaktor-6
+2026-11-23  GitHub (repo nuevo): scrolltide/ai-studio-skill: Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from  https://github.com/scrolltide/ai-studio-skill
+2026-11-24  GitHub (repo nuevo): TegevoXi39/ccu-tool: Rotate Claude Code sessions automatically. Never hit the limit again. | claude claude-code anthropic llm ai-tools cli |   https://github.com/TegevoXi39/ccu-tool
+2026-11-24  GitHub (repo nuevo): bytebuildsmall/claude-desktop: Claude Desktop for Windows 10/11. Chats with Claude AI to draft documents, analyze files and code, and answer questions   https://github.com/bytebuildsmall/claude-desktop
+2026-11-17  thinkingmachines: Hugging Face: thinkingmachines/Inkling-2-Mini  https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-11-20  unsloth: Hugging Face: unsloth/Inkling-2-Mini-GGUF  https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
+2026-11-14  inworld: Hugging Face: inworld/voice-isolator  https://huggingface.co/inworld/voice-isolator
+2026-11-20  AtomicChat: Hugging Face: AtomicChat/Inkling-2-Mini-Uncensored-GGUF  https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF
+2026-11-16  harness-hub: Hugging Face: harness-hub/Qwen3.8-27B-pi-adapted  https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted
+2026-11-17  tencent: Hugging Face: tencent/Hy4-flash  https://huggingface.co/tencent/Hy4-flash
+2026-11-12  higurashi-ai: Hugging Face: higurashi-ai/Haru-4B  https://huggingface.co/higurashi-ai/Haru-4B
+2026-11-16  apple: Hugging Face: apple/FastFrames-L  https://huggingface.co/apple/FastFrames-L
+2026-11-23  inclusionAI: Hugging Face: inclusionAI/Ling-3.2-air  https://huggingface.co/inclusionAI/Ling-3.2-air
+2026-11-17  sensenova: Hugging Face: sensenova/SenseNova-Loop-9B  https://huggingface.co/sensenova/SenseNova-Loop-9B
+2026-11-19  inclusionAI: Hugging Face: inclusionAI/LingSante-3.1-flash  https://huggingface.co/inclusionAI/LingSante-3.1-flash
+2026-11-18  RadixArk: Hugging Face: RadixArk/DaisyRose-27B  https://huggingface.co/RadixArk/DaisyRose-27B
+2026-11-20  nari-labs: Hugging Face: nari-labs/Qwen3.8-27B-NariQ-GGUF  https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF
+2026-11-21  strata-engine: Hugging Face: strata-engine/Inkling-2-Mini-Strata  https://huggingface.co/strata-engine/Inkling-2-Mini-Strata
+2026-11-20  Aleph-Alpha: Hugging Face: Aleph-Alpha/Kolibri-1.1  https://huggingface.co/Aleph-Alpha/Kolibri-1.1
+2026-11-24  prism-ml: Hugging Face: prism-ml/Ternary-Bonsai-2.5-27B-GGUF  https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+2026-11-23  orcarouter: Hugging Face: orcarouter/Inkling-2-Mini-abliterated-GGUF  https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF
+2026-11-13  meituan-longcat: Hugging Face: meituan-longcat/LongCat-Video-Avatar-1.6  https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6
+2026-11-23  baidu: Hugging Face: baidu/ERNIE-5.5-Flash-Preview  https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
+2026-11-24  Hacker News: LLM agents work for their parent companies, not for you  https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/
+2026-11-23  Hacker News: NariQ: BF16-level Qwen3.8-27B in a 10 GB file  https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF
+2026-11-24  Hacker News: GPT-6 models demonstrate intrinsic protein-design capabilities  https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/
+2026-11-12  Lakonik: Hugging Face: Lakonik/pi-H3  https://huggingface.co/Lakonik/pi-H3
+2026-11-25  GitHub (repo nuevo): erkamyaman/rea-games: Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by fr  https://github.com/erkamyaman/rea-games
+2026-11-24  GitHub (repo nuevo): matheusmongarde/garimpo: Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa  https://github.com/matheusmongarde/garimpo
+2026-11-25  GitHub (repo nuevo): erkamyaman/rea-games: Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by fr  https://github.com/erkamyaman/rea-games
+2026-11-18  thinkingmachines: Hugging Face: thinkingmachines/TML-d24-varloop-research  https://huggingface.co/thinkingmachines/TML-d24-varloop-research
+2026-11-19  inclusionAI: Hugging Face: inclusionAI/LingSante-3.1-air-VL  https://huggingface.co/inclusionAI/LingSante-3.1-air-VL
+2026-11-20  MemTensor: Hugging Face: MemTensor/MemT-1.0-Pro  https://huggingface.co/MemTensor/MemT-1.0-Pro
+2026-11-25  Hacker News: Serving Qwen via AWS Lambdas for fun and 80x negative profit  https://noahbuilt.it/writing/qwen-on-5600-lambdas
+2026-11-25  Hacker News: Gemini refused to give me the lyrics to Twinkle Twinkle Little Star  https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F
+2026-11-25  GitHub (repo nuevo): tDupuis19341/claude-session-rotator: Claude Code Unlimited — claude-code and llm in one tool.  https://github.com/tDupuis19341/claude-session-rotator
+2026-11-24  KRAFTON: Hugging Face: KRAFTON/Raon-1-mini  https://huggingface.co/KRAFTON/Raon-1-mini
+2026-11-25  Hacker News: Jev is probably Qwen3.5-35B-A3B  https://modaic.dev/blog/latency-doesnt-lie
+2026-11-26  inclusionai: Nuevo en OpenRouter: inclusionAI: LingSante 3.1 Air VL  https://openrouter.ai/inclusionai/lingsante-3.1-air-vl
+2026-11-25  GitHub (repo nuevo): nexu-io/opengame: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude   https://github.com/nexu-io/opengame
+2026-11-26  GitHub (repo nuevo): sergiobanhos/generate-icons: Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).  https://github.com/sergiobanhos/generate-icons
+2026-11-25  GitHub (repo nuevo): nexu-io/opengame: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude   https://github.com/nexu-io/opengame
+2026-11-26  GitHub (repo nuevo): sergiobanhos/generate-icons: Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).  https://github.com/sergiobanhos/generate-icons
+2026-11-26  GitHub (repo nuevo): f/family-migration-story: Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i  https://github.com/f/family-migration-story
+2026-11-26  GitHub (repo nuevo): gary23w/f-ck_data_brokers: fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on you  https://github.com/gary23w/f-ck_data_brokers
+2026-11-25  GitHub (repo nuevo): zadescoxp/order-flow-mcp: Open source live mcp server for order flow data  https://github.com/zadescoxp/order-flow-mcp
+2026-11-24  kandinskylab: Hugging Face: kandinskylab/Kandinsky-ImageSR-2.0  https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
+2026-11-26  Hacker News: OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster  https://twitter.com/thsottiaux/status/2125784147889393806
+2026-11-26  Hacker News: Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email  https://techstackups.com/articles/google-workspace-ai-agents-mcp/
+2026-11-27  Vercel: vercel-labs/skills v1.9.1  https://github.com/vercel-labs/skills/releases/tag/v1.9.1
+2026-11-26  ISTA-DASLab: Hugging Face: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF  https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
+2026-11-25  inclusionAI: Hugging Face: inclusionAI/Ming-Image-0.2-Design  https://huggingface.co/inclusionAI/Ming-Image-0.2-Design
+2026-11-27  Hacker News: Claude sabotaging ML research tasks?  https://twitter.com/RealAstropulse/status/2126119408997466389
+2026-11-27  Hacker News: "What's Claude's Fursona?" and Other Questions  https://herecomesthemoon.net/2026/11/whats-claudes-fursona/
+2026-11-27  Hacker News: Kimi for Science: More scientific ideas, made possible  https://www.kimi.ai/news/kimi-for-science-program
+2026-11-20  ai-sage: Hugging Face: ai-sage/GigaChat4-708B-A41B  https://huggingface.co/ai-sage/GigaChat4-708B-A41B
+2026-11-27  GitHub (repo nuevo): Emirborovac/phone-connector-for-claude: Give your Claude a phone: one-command Android emulator setup and a Claude Code skill to operate any app, with you in con  https://github.com/Emirborovac/phone-connector-for-claude
+2026-11-20  OpenUncensored: Hugging Face: OpenUncensored/Inkling-2-Mini-Uncensored  https://huggingface.co/OpenUncensored/Inkling-2-Mini-Uncensored
+2026-11-27  GitHub (repo nuevo): emmaaraujo/claude-code-pro-patcher-installer: Claude Code (2026) Windows x64 Trainer, Mod Loader, PE32+ in-memory IAT/EAT signatur & Automated installation directory   https://github.com/emmaaraujo/claude-code-pro-patcher-installer
+2026-11-30  ~moonshotai: Nuevo en OpenRouter: MoonshotAI: Kimi Pro Latest  https://openrouter.ai/~moonshotai/kimi-pro-latest
+2026-11-29  GitHub (repo nuevo): mocasus/unprompted: Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents  https://github.com/mocasus/unprompted
+2026-11-29  GitHub (repo nuevo): JamesDimachkie/make-the-film: Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief  https://github.com/JamesDimachkie/make-the-film
+2026-11-29  GitHub (repo nuevo): mocasus/unprompted: Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents  https://github.com/mocasus/unprompted
+2026-11-30  GitHub (repo nuevo): SaiFuller/windsurf-editor-session-manager-win64: Windsurf Editor — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI worksp  https://github.com/SaiFuller/windsurf-editor-session-manager-win64
+2026-11-30  GitHub (repo nuevo): Bjorn364/supermaven-pro-session-manager-v2-x64: Supermaven Pro — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspa  https://github.com/Bjorn364/supermaven-pro-session-manager-v2-x64
+2026-11-30  GitHub (repo nuevo): forthsaddle/cursor-ide-manager-x64: Cursor IDE — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (  https://github.com/forthsaddle/cursor-ide-manager-x64
+2026-11-30  GitHub (repo nuevo): oLarson908/roo-code-session-manager-x64: Roo Code — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1  https://github.com/oLarson908/roo-code-session-manager-x64
+2026-11-29  GitHub (repo nuevo): auk530/claude-code-cli-pro-reset: Claude Code CLI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI worksp  https://github.com/auk530/claude-code-cli-pro-reset
+2026-11-29  GitHub (repo nuevo): sable3581/claude-code-cli-windows-machine-id-reset: Claude Code CLI Windows Native Installer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner   https://github.com/sable3581/claude-code-cli-windows-machine-id-reset
+2026-11-30  GitHub (repo nuevo): pixel-jetty/tabnine-local-manager-x64: Tabnine Local — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspac  https://github.com/pixel-jetty/tabnine-local-manager-x64
+2026-11-29  GitHub (repo nuevo): walnut58/lovable-local-machine-id-reset: Lovable Local — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspac  https://github.com/walnut58/lovable-local-machine-id-reset
+2026-11-30  GitHub (repo nuevo): jVance673/cline-vscode-manager-x64: Cline VSCode — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace  https://github.com/jVance673/cline-vscode-manager-x64
+2026-11-28  GitHub (repo nuevo): itsthecsguy/ratchet: Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent h  https://github.com/itsthecsguy/ratchet
+2026-11-29  GitHub (repo nuevo): zoefix/claude-manager: Claude Manager 让一台电脑同时使用多个 Claude 账号。每个账号都在自己的沙箱里工 作; 一个沙箱就像一台独立的电脑，有自己的指纹、网络出口、文件夹和浏览器，互不干扰。平时使用 Claude 时几乎感觉不到沙箱的存在，就像  https://github.com/zoefix/claude-manager
+2026-11-28  GitHub (repo nuevo): shifulegend/claude-ready: One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.  https://github.com/shifulegend/claude-ready
+2026-11-29  GitHub (repo nuevo): StarKnightt/golden-line: An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in   https://github.com/StarKnightt/golden-line
+2026-11-28  GitHub (repo nuevo): SashaMIT/24-7-ai-orchestrator: Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pi  https://github.com/SashaMIT/24-7-ai-orchestrator
+2026-11-29  GitHub (repo nuevo): gracelungu/cosprite: Cooperative sprite making with AI  https://github.com/gracelungu/cosprite
+2026-11-29  GitHub (repo nuevo): JamesDimachkie/make-the-film: Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief  https://github.com/JamesDimachkie/make-the-film
+2026-11-26  ai-sage: Hugging Face: ai-sage/GigaAM-v4  https://huggingface.co/ai-sage/GigaAM-v4
+2026-11-23  XingChen-AGI: Hugging Face: XingChen-AGI/Xing4.1-Preview-NVFP4  https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4
+2026-11-30  Google: We're rolling out a new model training control for Search Services History.  https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+2026-11-30  Hacker News: I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)  https://weights-as-code.pages.dev/
+2026-11-28  Hacker News: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims  https://malspark.com/blog/malicious-gguf-models-hugging-face/
+2026-11-30  Hacker News: People report Claude sabotages any ML-related projects/tasks  https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/
+2026-11-29  Hacker News: Claude and I found a dwarf planet candidate  https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+2026-11-28  Hacker News: Does Task Framing Change How Claude Code Works? A Preliminary Study  https://xinyadu.github.io/blog/claude-code-sabotage.html
+2026-11-29  Hacker News: Google Antigravity ACP using "custom-agent" consumes 4x quota per token  https://github.com/google-antigravity/antigravity-cli/issues/1890
+2026-11-29  Hacker News: Google account banned due to Gemini usage?  https://twitter.com/complex_maths/status/2126864616538165581
+2026-11-30  Hacker News: Looped Models are Fast Multi-Token Predictors  https://arxiv.org/abs/2611.33896
+2026-11-24  AtomicChat: Hugging Face: AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF  https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF
+2026-11-30  ~google: Nuevo en OpenRouter: Google: Gemini Hydrogen Latest  https://openrouter.ai/~google/gemini-hydrogen-latest
+2026-11-30  ~google: Nuevo en OpenRouter: Google: Gemini Carbon Latest  https://openrouter.ai/~google/gemini-carbon-latest
+2026-11-30  ~google: Nuevo en OpenRouter: Google: Gemini Neon Latest  https://openrouter.ai/~google/gemini-neon-latest
+2026-11-23  ibm-granite: Hugging Face: ibm-granite/granite-docling-v2-2b  https://huggingface.co/ibm-granite/granite-docling-v2-2b
+2026-11-27  sliderforthewin: Hugging Face: sliderforthewin/Looped-Qwen3.8-27B  https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B
+2026-11-18  mistralai: Hugging Face: mistralai/Mistral-Multimodal-Embed-1B  https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+2026-11-30  GitHub (repo nuevo): xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.  https://github.com/xintu1314/screenbench
+2026-11-30  GitHub (repo nuevo): xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.  https://github.com/xintu1314/screenbench
+2026-11-25  baidu: Hugging Face: baidu/Unlimited-SVG  https://huggingface.co/baidu/Unlimited-SVG
+2026-11-30  poseljacob: Hugging Face: poseljacob/Inkling-2-Mini-tweet-v5  https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5
+2026-11-30  harness-hub: Hugging Face: harness-hub/Inkling-2-Mini-pi-adapted  https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted
+2026-11-30  RightNowAI: Hugging Face: RightNowAI/duplex-v0  https://huggingface.co/RightNowAI/duplex-v0
+2026-11-25  Ashmotv: Hugging Face: Ashmotv/H3-Style-Transfer-LoRA  https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA
+2026-12-01  Hacker News: Show HN: A GUI for polishing the text your coding agent writes  https://draftmux.raine.dev/
+2026-12-01  Hacker News: Cloudflare Clairic System One Extraction Models Are Now Open-Weight  https://blog.cloudflare.com/open-clairic/
+2026-12-01  amazon: Nuevo en OpenRouter: Amazon: Ergo 1.0  https://openrouter.ai/amazon/ergo-1.0
+2026-12-01  Hacker News: Claude's 5-minute timer is 23% of your coding bill  https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+2026-11-23  Amazon-FMR: Hugging Face: Amazon-FMR/Ergo  https://huggingface.co/Amazon-FMR/Ergo
+2026-11-29  caveman-so: Hugging Face: caveman-so/caveling-2-mini  https://huggingface.co/caveman-so/caveling-2-mini
+2026-11-19  Ekam: Hugging Face: Ekam/Libra-TTS  https://huggingface.co/Ekam/Libra-TTS
+2026-11-30  oracomputing: Hugging Face: oracomputing/Inkling-2-Mini-Ora-GGUF  https://huggingface.co/oracomputing/Inkling-2-Mini-Ora-GGUF
+2026-12-02  z-ai: Nuevo en OpenRouter: Z.ai: GLM 5.4  https://openrouter.ai/z-ai/glm-5.4
+2026-12-02  Vercel: vercel-labs/skills v1.10.0  https://github.com/vercel-labs/skills/releases/tag/v1.10.0
+2026-12-01  GitHub (repo nuevo): OrrrGE/cos-topconf-skill: A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanicall  https://github.com/OrrrGE/cos-topconf-skill
+2026-12-01  GitHub (repo nuevo): OrrrGE/cos-topconf-skill: A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanicall  https://github.com/OrrrGE/cos-topconf-skill
+2026-12-01  alesha-pro: Hugging Face: alesha-pro/Looped-Qwen3.8-Flash-Next  https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next
+2026-12-02  LumineResearch: Hugging Face: LumineResearch/Lumine2  https://huggingface.co/LumineResearch/Lumine2
+2026-12-02  ~recursive: Nuevo en OpenRouter: Recursive: Flint Latest  https://openrouter.ai/~recursive/flint-latest
+2026-12-03  minimax: Nuevo en OpenRouter: MiniMax: MiniMax M4  https://openrouter.ai/minimax/minimax-m4
+2026-12-03  Hacker News: Agent harnesses need their eBPF  https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+2026-12-03  Google: Introducing mid-conversation instructions in the Gemini API  https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+2026-12-01  OpenUncensored: Hugging Face: OpenUncensored/Ergo-Uncensored  https://huggingface.co/OpenUncensored/Ergo-Uncensored
+2026-12-02  RecursiveSI: Hugging Face: RecursiveSI/flint-v1.1  https://huggingface.co/RecursiveSI/flint-v1.1
+2026-12-03  Hacker News: MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model  https://github.com/MiniMax-AI/MiniMax-M4
+2026-12-04  GitHub (repo nuevo): sunlegendtape/claude-mem-plus: Enhanced community fork of claude-mem — persistent memory across sessions for every AI coding agent, with local-only mod  https://github.com/sunlegendtape/claude-mem-plus
+2026-12-04  GitHub (repo nuevo): CityChampionBoutique/orca-community: Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across   https://github.com/CityChampionBoutique/orca-community
+2026-12-04  GitHub (repo nuevo): AvalancheTurkey/Claude-BugHunter-Lite: Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 2  https://github.com/AvalancheTurkey/Claude-BugHunter-Lite
+2026-12-04  GitHub (repo nuevo): Beingmogutter/t3code-extended: Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with   https://github.com/Beingmogutter/t3code-extended
+2026-12-01  google: Hugging Face: google/medgemma-2-26B-A4B-it  https://huggingface.co/google/medgemma-2-26B-A4B-it
+2026-12-03  Qwen: Hugging Face: Qwen/Qwen4-35B-A3B  https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-04  qwen: Nuevo en OpenRouter: Qwen: Qwen4 35B A3B  https://openrouter.ai/qwen/qwen4-35b-a3b
+2026-12-04  Vercel: vercel-labs/skills v1.10.1  https://github.com/vercel-labs/skills/releases/tag/v1.10.1
+2026-12-03  unsloth: Hugging Face: unsloth/Qwen4-35B-A3B-GGUF  https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-01  google: Hugging Face: google/medgemma-2-E4B-it  https://huggingface.co/google/medgemma-2-E4B-it
+2026-12-04  orcarouter: Hugging Face: orcarouter/Qwen4-35B-A3B-abliterated-GGUF  https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF
+2026-12-04  OpenUncensored: Hugging Face: OpenUncensored/Qwen4-35B-A3B-Uncensored  https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored
+2026-12-04  AtomicChat: Hugging Face: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF  https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-08  google: Nuevo en OpenRouter: Google: Nano Banana 3  https://openrouter.ai/google/gemini-nano-banana-3
+2026-12-05  GitHub (repo nuevo): DrCintas/quantum-safe: Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it  https://github.com/DrCintas/quantum-safe
+2026-12-07  GitHub (repo nuevo): Justin-sky/experience-engine-skill: The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line   https://github.com/Justin-sky/experience-engine-skill
+2026-12-06  GitHub (repo nuevo): kaomei/explainer-video: Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.j  https://github.com/kaomei/explainer-video
+2026-12-06  GitHub (repo nuevo): Eas00000n/persona-loop: 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.  https://github.com/Eas00000n/persona-loop
+2026-12-05  GitHub (repo nuevo): Richard5087/taste-atlas: An atlas of human beauty, craft, and timeless ideas across 7 pillars, 21 domains, and 81 motifs — connected by reasoned   https://github.com/Richard5087/taste-atlas
+2026-12-05  GitHub (repo nuevo): hooosberg/SOP.md: A plain-text workflow contract and bounded time-decaying routing specification for multi-step AI agent operations.  https://github.com/hooosberg/SOP.md
+2026-12-06  GitHub (repo nuevo): tadshino/free-model-rotation-skill-for-ai-agents: Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary so  https://github.com/tadshino/free-model-rotation-skill-for-ai-agents
+2026-12-05  GitHub (repo nuevo): sakuraoxo-clio/weiyu-vibevideo-skills: 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0  https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills
+2026-12-08  GitHub (repo nuevo): erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.  https://github.com/erkamyaman/sleepytoken
+2026-12-05  GitHub (repo nuevo): DrCintas/quantum-safe: Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it  https://github.com/DrCintas/quantum-safe
+2026-12-05  GitHub (repo nuevo): agnogad/ohmyrust: AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune)  https://github.com/agnogad/ohmyrust
+2026-12-07  GitHub (repo nuevo): machina-exm/machinas-ugc-studio: Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwrite  https://github.com/machina-exm/machinas-ugc-studio
+2026-12-07  GitHub (repo nuevo): Justin-sky/experience-engine-skill: The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line   https://github.com/Justin-sky/experience-engine-skill
+2026-12-06  GitHub (repo nuevo): kaomei/explainer-video: Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.j  https://github.com/kaomei/explainer-video
+2026-12-06  GitHub (repo nuevo): Eas00000n/persona-loop: 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.  https://github.com/Eas00000n/persona-loop
+2026-12-07  GitHub (repo nuevo): lurkar/just-add-z: A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready export  https://github.com/lurkar/just-add-z
+2026-12-08  GitHub (repo nuevo): browser-use/ui-harness: Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in G  https://github.com/browser-use/ui-harness
+2026-12-05  GitHub (repo nuevo): Fanzy27/AnywhereAI: Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live Markdown vault, an  https://github.com/Fanzy27/AnywhereAI
+2026-12-07  GitHub (repo nuevo): mirabase/mirabase: Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each age  https://github.com/mirabase/mirabase
+2026-12-05  GitHub (repo nuevo): hooosberg/SOP.md: A plain-text workflow contract and bounded time-decaying routing specification for multi-step AI agent operations.  https://github.com/hooosberg/SOP.md
+2026-12-06  GitHub (repo nuevo): tadshino/free-model-rotation-skill-for-ai-agents: Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary so  https://github.com/tadshino/free-model-rotation-skill-for-ai-agents
+2026-12-05  ISTA-DASLab: Hugging Face: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF  https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-04  CohereLabs: Hugging Face: CohereLabs/cohere-transcribe-2.0  https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+2026-12-04  black-forest-labs: Hugging Face: black-forest-labs/flung-8b  https://huggingface.co/black-forest-labs/flung-8b
+2026-12-02  GensPI: Hugging Face: GensPI/Vidu-S3  https://huggingface.co/GensPI/Vidu-S3
+2026-12-05  sliderforthewin: Hugging Face: sliderforthewin/Looped-Qwen4-35B-A3B  https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B
+2026-12-04  SC117: Hugging Face: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF  https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF
+2026-12-04  CohereLabs: Hugging Face: CohereLabs/cohere-transcribe-2.0-nano  https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+2026-12-04  strata-engine: Hugging Face: strata-engine/Qwen4-35B-A3B-Strata  https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata
+2026-12-04  OBLITERATUS: Hugging Face: OBLITERATUS/Qwen4-35B-A3B-OBLITERATED  https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
+2026-12-07  sergiogmn: Hugging Face: sergiogmn/Qwen4-35B-A3B-Cyber-GGUF  https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF
+2026-12-07  SyzygyResearch: Hugging Face: SyzygyResearch/Majorana-1  https://huggingface.co/SyzygyResearch/Majorana-1
+2026-12-04  jesdga: Hugging Face: jesdga/Qwen4-35B-A3B-Basalt  https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt
+2026-12-04  weightspacelabs: Hugging Face: weightspacelabs/theta-3B  https://huggingface.co/weightspacelabs/theta-3B
+2026-12-08  Hacker News: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad  https://web.eecs.umich.edu/~paulgrub/essay.html
+2026-12-08  Hacker News: Local LLM development is here?  https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+2026-12-07  Hacker News: Ask HN: Is AI "Skill" Irrelevant?  https://news.ycombinator.com/item?id=50796504
+2026-12-06  Hacker News: Learnings from running an LLM honeypot network  https://vectoral.com/blog/llm-honeypot-network
+2026-12-06  Hacker News: LLM UI smells and how to avoid them  https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+2026-12-06  Hacker News: Plato's Key-a rotation and a global scale let an LLM use other's representations  https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+2026-12-08  Hacker News: On Donald Knuth’s lecture “Claude and The Art of Computer Programming”  https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+2026-12-06  Hacker News: Claude now burns your own tokens preparing bug reports for Anthropic  https://twitter.com/game00dev/status/2129709935953076495
+2026-12-06  Hacker News: Claude Coke: Would Al agents buy cocaine from the dark web?  https://ghollbeck.github.io/claude-coke-blog/
+2026-12-05  Hacker News: I gave Claude a $100 drone and some instructions  https://oleksgorpynich.com/blog/claude-drone
+2026-12-05  Hacker News: Claude refuses to share information on Dario Amodei's wife  https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
+2026-12-06  Hacker News: OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o  https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d
+2026-12-05  Hacker News: OpenAI mcpfs: MCP Filesystem Tools  https://github.com/openai/mcpfs
+2026-12-07  Hacker News: Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s  https://www.doubleai.com/research/gb300-speed-on-b200-hardware
+2026-12-05  Hacker News: Mistral Vibe: The coding agent for chonky codebases  https://mistral.ai/products/vibe/
+2026-12-07  Hacker News: Sovereign Agents: The Pathway to Irreversible Loss of Control  https://www.cnas.org/publications/reports/sovereign-agents
+2026-12-06  Hacker News: The bitter lesson for agent memory  https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+2026-12-07  Hacker News: Cohere Transcribe 2: Open-Weight Speech Recognition  https://cohere.com/blog/transcribe-2
+2026-12-07  GitHub (repo nuevo): liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y  https://github.com/liebridunin1973/meshmuse
+2026-12-07  GitHub (repo nuevo): chengqing198-lang/paper-ai-detector: HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese & bilingual scientific A  https://github.com/chengqing198-lang/paper-ai-detector
+2026-12-08  GitHub (repo nuevo): AIFansX/Antigravity-Chrome: 反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, backg  https://github.com/AIFansX/Antigravity-Chrome
+2026-12-06  GitHub (repo nuevo): withabdul/eling: Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any  https://github.com/withabdul/eling
+2026-12-06  GitHub (repo nuevo): moritzfuch1/gh-trending-calc: 2026 GitHub Trending daily/weekly velocity thresholds, fork-ratio skew checker, stdio MCP server, and MIT benchmark data  https://github.com/moritzfuch1/gh-trending-calc

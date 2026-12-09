@@ -1,0 +1,14 @@
+{
+  "name": "radar-ia-web",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Radar IA — Periódico continuo de Inteligencia Artificial con actualización en vivo en Vercel y GitHub Actions",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "radar": "python radar.py --horas 24 --dias 30 --web-dir public/data"
+  }
+}

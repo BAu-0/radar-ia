@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar IA — Periódico y Monitor Continuo de Inteligencia Artificial</title>
+  <meta name="description" content="Monitor continuo en vivo de Inteligencia Artificial: modelos LLM, agentes, skills, MCP, Hugging Face, arXiv, Hacker News y economía de tokens.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="live-bar">
+    <div class="live-bar-inner">
+      <div class="live-left">
+        <span id="livePill" class="live-pill">
+          <span class="live-dot"></span>
+          <span id="liveStateText">EN VIVO</span>
+        </span>
+        <span id="lastSyncText" class="muted">Conectando con fuentes en tiempo real…</span>
+        <span id="countdownText" class="mono muted"></span>
+      </div>
+      <div class="live-right">
+        <button id="toggleAutoBtn" class="btn-sm" title="Pausar o reanudar la actualización automática cada 5 minutos">Pausar auto</button>
+        <button id="refreshNowBtn" class="btn-sm primary" title="Consultar fuentes en tiempo real ahora mismo">
+          <span id="refreshIcon">↻</span> Actualizar ahora
+        </button>
+        <button id="themeBtn" class="btn-sm" title="Cambiar tema claro/oscuro">◐ Tema</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="brand">
+        <h1>Radar IA</h1>
+        <div class="edition" id="editionSub">
+          Edición continua en vivo · OpenRouter, GitHub Releases &amp; Repos, Hugging Face, Blogs de Laboratorios, Hacker News y arXiv · Precios en USD por 1M de tokens
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-strip">
+      <div class="kpi" data-kpi="all" title="Ver todas las notas activas">
+        <span class="kpi-val" id="kpiTotal">—</span>
+        <span class="kpi-lbl">Notas activas (30 días + curadas)</span>
+      </div>
+      <div class="kpi" data-kpi="alerts" title="Filtrar por alertas del radar">
+        <span class="kpi-val acc" id="kpiAlerts">—</span>
+        <span class="kpi-lbl">Alertas del radar</span>
+      </div>
+      <div class="kpi" data-kpi="curated" title="Filtrar por notas curadas disruptivas">
+        <span class="kpi-val" id="kpiCurated">—</span>
+        <span class="kpi-lbl">Notas curadas</span>
+      </div>
+      <div class="kpi" data-kpi="sources" title="Ver estado de las fuentes en vivo">
+        <span class="kpi-val warn" id="kpiSources">—</span>
+        <span class="kpi-lbl">Fuentes monitoreadas</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <div class="tab-group">
+      <button data-tab="noticias" class="on">Noticias en vivo</button>
+      <button data-tab="comparativos">Comparativos y tokens</button>
+      <button data-tab="fuentes">Fuentes e importar</button>
+    </div>
+  </nav>
+
+  <main>
+    <div id="newBanner" class="new-banner hidden">
+      <span id="newBannerText"></span>
+      <button id="applyPendingBtn">Mostrar ahora</button>
+    </div>
+
+    <!-- TAB 1: NOTICIAS -->
+    <section id="tab-noticias">
+      <div class="presets">
+        <button class="preset on" data-preset="all">Todo el catálogo</button>
+        <button class="preset" data-preset="alerta">🔥 Alertas del radar</button>
+        <button class="preset" data-preset="disruptivas">★ Disruptivas curadas (4–5)</button>
+        <button class="preset" data-preset="24h">⚡ Últimas 24–48 h</button>
+        <button class="preset" data-preset="7d">Últimos 7 días</button>
+      </div>
+
+      <div class="filters">
+        <div class="search-wrap">
+          <input id="q" type="search" placeholder="Buscar: modelo, empresa, comando, precio, abierto…">
+          <span class="kbd-hint">/</span>
+        </div>
+        <select id="prov"><option value="">Todas las empresas</option></select>
+        <select id="est">
+          <option value="">Todos los estados</option>
+          <option value="alerta">Alertas del radar (más relevante, sin revisar)</option>
+          <option value="disponible">Listado oficial: pruébalo (curadas)</option>
+          <option value="preview">Preview / acceso limitado</option>
+          <option value="anunciado">Anunciado, sin acceso</option>
+          <option value="sin-confirmar">Sin confirmar (falta ID/repo)</option>
+          <option value="contexto">Solo informativo (precios, retiros)</option>
+          <option value="sin-revisar">Radar automático sin revisar</option>
+        </select>
+        <select id="rango">
+          <option value="0">Cualquier fecha</option>
+          <option value="2">Últimas 48 h</option>
+          <option value="3">Últimos 3 días</option>
+          <option value="7">Últimos 7 días</option>
+          <option value="30">Últimos 30 días</option>
+        </select>
+      </div>
+
+      <div class="chips" id="cats"></div>
+
+      <div class="row">
+        <label title="Solo notas curadas calificadas 4 o 5"><input type="checkbox" id="disr"> Solo disruptivas (4–5, curadas)</label>
+        <label title="El enlace principal es oficial del fabricante"><input type="checkbox" id="ofi"> Enlace oficial</label>
+        <label>Orden
+          <select id="orden">
+            <option value="fecha">Más recientes</option>
+            <option value="d">Más disruptivas</option>
+          </select>
+        </label>
+        <span id="count"></span>
+        <span id="refinfo"></span>
+        <button id="reset" class="chip">Limpiar filtros</button>
+      </div>
+
+      <div class="grid" id="list"></div>
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button id="loadMoreBtn" class="btn-load-more">Cargar más notas</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: COMPARATIVOS Y TOKENS -->
+    <section id="tab-comparativos" class="hidden">
+      <h2>Calculadora interactiva de sesión de agente</h2>
+      <div class="calc-box">
+        <p class="muted" style="margin-top:0">
+          Ajusta el volumen típico de tu agente de código para recalcular en tiempo real el costo por sesión y cuántas sesiones obtienes con $100 USD.
+          En agentes, la lectura de caché suele representar el <b>96–99%</b> del consumo total.
+        </p>
+        <div class="calc-controls">
+          <div class="calc-field">
+            <label><span>Entrada nueva</span><span class="mono" id="valIn">200K</span></label>
+            <input type="range" id="slIn" min="20" max="1000" step="20" value="200">
+          </div>
+          <div class="calc-field">
+            <label><span>Lectura de caché</span><span class="mono" id="valCache">1,800K</span></label>
+            <input type="range" id="slCache" min="0" max="10000" step="100" value="1800">
+          </div>
+          <div class="calc-field">
+            <label><span>Salida generada</span><span class="mono" id="valOut">60K</span></label>
+            <input type="range" id="slOut" min="10" max="500" step="10" value="60">
+          </div>
+        </div>
+        <div class="wrap" style="margin-bottom:0">
+          <table>
+            <thead>
+              <tr>
+                <th>Modelo</th>
+                <th class="num">Entrada / 1M</th>
+                <th class="num">Salida / 1M</th>
+                <th class="num">Caché / 1M</th>
+                <th class="num">Costo sesión</th>
+                <th class="num">Sesiones / $100</th>
+              </tr>
+            </thead>
+            <tbody id="calcBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <h2>1. Precios de lista (USD por 1M tokens)</h2>
+      <div class="wrap"><table>
+        <thead><tr><th>Modelo</th><th>Fecha</th><th>Entrada</th><th>Salida</th><th>Lectura caché</th><th>Notas</th></tr></thead>
+        <tbody>
+          <tr><td>GPT-6 Astra (OpenAI)</td><td>03-sep</td><td class="num">10.00</td><td class="num">50.00</td><td class="num">1.00</td><td>Tope de gama OpenAI; GPT-6.1 Astra cancelado</td></tr>
+          <tr><td>Claude Fable 5.1 (Anthropic)</td><td>01-sep</td><td class="num">10.00</td><td class="num">50.00</td><td class="num">0.25</td><td>Caché recortado 75%</td></tr>
+          <tr><td>Claude Opus 5.5</td><td>22-sep</td><td class="num">4.00</td><td class="num">20.00</td><td class="num">0.20</td><td></td></tr>
+          <tr><td>Gemini 4 Argon (Google)</td><td>30-sep</td><td class="num">2.00 → 4.00</td><td class="num">10.00 → 20.00</td><td class="num">95% desc.</td><td>Precio introductorio; acceso limitado (Fairwind)</td></tr>
+          <tr><td>GPT-6.1 Sol</td><td>29-sep</td><td class="num">2.00</td><td class="num">10.00</td><td class="num">0.10</td><td></td></tr>
+          <tr><td>Claude Sonnet 5.5</td><td>28-sep</td><td class="num">2.00</td><td class="num">10.00</td><td class="num">n/d</td><td></td></tr>
+          <tr><td>Kimi K3.1 Pro (Moonshot)</td><td>23-oct</td><td class="num">2.00</td><td class="num">10.00</td><td class="num">0.20</td><td>Pesos abiertos prometidos al 4-nov; Highspeed ~2×</td></tr>
+          <tr><td>Mistral Large 4</td><td>06-oct</td><td class="num">1.36</td><td class="num">4.18</td><td class="num">n/d</td><td>Descuento de lanzamiento terminó 20-oct</td></tr>
+          <tr><td><b>GPT-6.1 Terra</b></td><td><b>26-oct</b></td><td class="num">1.00</td><td class="num">5.00</td><td class="num">0.05</td><td>Mitad de Sol; enfocado a computer use</td></tr>
+          <tr><td>Gemini 3.8 Flash</td><td>02-sep</td><td class="num">0.75</td><td class="num">3.75</td><td class="num">n/d</td><td>Fuentes secundarias: se duplica el 1-ene-2027</td></tr>
+          <tr><td>Mercury 3 (Inception)</td><td>19-oct</td><td class="num">0.20</td><td class="num">0.70</td><td class="num">0.02</td><td>Difusión, 1,068 tok/s; promo 50%; 100M tokens gratis</td></tr>
+          <tr><td>MiniMax M3.1 Flash</td><td>19-oct</td><td class="num">0.15</td><td class="num">0.60</td><td class="num">0.015</td><td></td></tr>
+          <tr><td>DeepSeek V4.1 Flash 1017</td><td>17-oct</td><td class="num">0.15</td><td class="num">0.60</td><td class="num">0.003</td><td>Alias <code>deepseek-flash</code></td></tr>
+          <tr><td>Claude Haiku 5.5</td><td>07-oct</td><td class="num">0.10</td><td class="num">0.50</td><td class="num">0.01</td><td>Hasta 100K tokens de prompt; arriba: 0.50 / 2.50 / 0.05</td></tr>
+          <tr><td>GPT-6 Luna</td><td>22-sep</td><td class="num">0.10</td><td class="num">0.50</td><td class="num">0.01</td><td></td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>2. Calidad contra costo en la misma tarea (Terminal-Bench 4.0)</h2>
+      <p class="muted">Un solo benchmark con 8 modelos, cruzado con el costo de sesión (200K entrada + 1.8M caché + 60K salida). “$ por punto” = costo ÷ puntaje; menor es mejor.</p>
+      <div class="wrap"><table>
+        <thead><tr><th>Modelo</th><th class="num">TB4</th><th>Costo de la sesión</th><th class="num">$ por punto</th><th>Fuente de la cifra</th></tr></thead>
+        <tbody>
+          <tr><td>Claude Sonnet 5.5</td><td class="num">70.6%</td><td>~$1.36 <i>estimado</i> (caché supuesta al 10% = $0.20; rango $1.36–$4.60)</td><td class="num">~0.019</td><td>Página de Haiku 5.5 (Anthropic)</td></tr>
+          <tr><td>Claude Opus 5.5</td><td class="num">66.4%</td><td>$2.36</td><td class="num">0.036</td><td>Blog de Kimi K3.1 Pro (Moonshot)</td></tr>
+          <tr><td>Kimi K3.1 Pro</td><td class="num">65.7%</td><td>$1.36</td><td class="num">0.021</td><td>Moonshot</td></tr>
+          <tr><td>GPT-6 Astra</td><td class="num">58.2%</td><td>$6.80</td><td class="num">0.117</td><td>Moonshot</td></tr>
+          <tr><td>GPT-6.1 Terra</td><td class="num">50.3%</td><td>$0.59</td><td class="num">0.012</td><td>OpenAI (vía prensa)</td></tr>
+          <tr><td>Claude Haiku 5.5</td><td class="num">39.2%</td><td>$0.068</td><td class="num">0.0017</td><td>Anthropic</td></tr>
+          <tr><td>Mistral Large 4</td><td class="num">28.3%</td><td>$2.97</td><td class="num">0.105</td><td>Mistral (preview)</td></tr>
+          <tr><td>GPT-6 Luna</td><td class="num">16.4%</td><td>$0.068</td><td class="num">0.0041</td><td>Anthropic</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>3. Código de repositorios reales (DeepSWE v1.1) contra costo</h2>
+      <div class="wrap"><table>
+        <thead><tr><th>Modelo</th><th class="num">DeepSWE v1.1</th><th>Costo de la sesión</th><th class="num">$ por punto</th><th>Fuente</th></tr></thead>
+        <tbody>
+          <tr><td>Gemini 4 Argon</td><td class="num">77.9%</td><td>$1.18 (introductorio; acceso limitado)</td><td class="num">0.015</td><td>Google</td></tr>
+          <tr><td>MiniMax M3.1 Flash</td><td class="num">73.7%</td><td>$0.093</td><td class="num">0.0013</td><td>MiniMax</td></tr>
+          <tr><td>Mistral Large 4</td><td class="num">61.7%</td><td>$2.97</td><td class="num">0.048</td><td>Mistral (preview)</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>4. Contexto, velocidad y pesos descargables</h2>
+      <div class="wrap"><table>
+        <thead><tr><th>Modelo</th><th>Contexto</th><th>Velocidad</th><th>Pesos descargables</th></tr></thead>
+        <tbody>
+          <tr><td>GPT-6.1 Terra</td><td>1,050,000 (OpenRouter)</td><td>n/d</td><td>No</td></tr>
+          <tr><td>Kimi K3.1 Pro</td><td>1M</td><td>Highspeed 2–3× más rápido que estándar</td><td>Prometidos 4-nov</td></tr>
+          <tr><td>Mercury 3</td><td>1M</td><td>1,068 tok/s (GPUs NVIDIA)</td><td>No</td></tr>
+          <tr><td>MiniMax M3.1 Flash</td><td>n/d</td><td>200+ tok/s (mediana 170+)</td><td>“Más adelante”</td></tr>
+          <tr><td>Claude Haiku 5.5</td><td>1M en Claude Code (v2.1.293)</td><td>n/d</td><td>No</td></tr>
+          <tr><td>Muse Spark Open (Meta)</td><td>1M</td><td>n/d</td><td>Sí (Muse Model License)</td></tr>
+          <tr><td>Reflection Beam</td><td>n/d</td><td>n/d</td><td>Sí (Apache 2.0)</td></tr>
+          <tr><td>Gemini 4 Argon</td><td>Salida máx. 1M (antes 64K)</td><td>n/d</td><td>No</td></tr>
+          <tr><td>LFM3-1.7B (Liquid)</td><td>128K (1.6 GB KV cache)</td><td>n/d</td><td>Sí (licencia comercial &gt; $10M)</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>5. Qué usar para qué</h2>
+      <div class="wrap"><table>
+        <thead><tr><th>Necesidad</th><th>Primera opción</th><th>Por qué</th></tr></thead>
+        <tbody>
+          <tr><td>Agente que opera interfaces (computer use) barato</td><td>Claude Haiku 5.5</td><td>OSWorld 72.4% a $0.068 por sesión; Terra cuesta ~9× más.</td></tr>
+          <tr><td>Subagentes, resúmenes, clasificación masiva</td><td>Claude Haiku 5.5 o DeepSeek V4.1 Flash</td><td>~$0.07 por sesión de referencia.</td></tr>
+          <tr><td>Latencia mínima</td><td>Mercury 3</td><td>Difusión en paralelo, 1,068 tok/s.</td></tr>
+          <tr><td>Modelo grande autoalojado</td><td>Reflection Beam (Apache 2.0) o Muse Spark Open</td><td>Pesos abiertos descargables.</td></tr>
+          <tr><td>Correr en laptop / teléfono</td><td>LFM3-1.7B</td><td>~1 GB en 4 bits.</td></tr>
+          <tr><td>Calidad en código agéntico (TB4)</td><td>Sonnet 5.5 (70.6%) o Haiku/Terra por dólar</td><td>Confirma precio de caché de Sonnet antes de migrar.</td></tr>
+          <tr><td>Código en repositorios reales (DeepSWE) barato</td><td>MiniMax M3.1 Flash</td><td>73.7% por $0.093 la sesión.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <!-- TAB 3: FUENTES E IMPORTAR -->
+    <section id="tab-fuentes" class="hidden">
+      <h2>Estado del motor de actualización continua</h2>
+      <p class="muted">
+        Este sitio combina dos capas automáticas: <b>1) API en vivo en Vercel (<code>/api/live</code>)</b> con caché CDN de 5 minutos que consulta OpenRouter, Hacker News, GitHub Releases, Hugging Face Trending y blogs de laboratorios; y <b>2) GitHub Actions cada hora</b> que ejecuta <code>radar.py</code> completo (incluyendo repos nuevos por tema, 14 organizaciones de Hugging Face y arXiv) y acumula un archivo histórico de 30 días.
+      </p>
+      <div class="sources-grid" id="sourcesGrid"></div>
+
+      <div class="panel-box">
+        <h2 style="margin-top:0">Importar respaldo local (<code>nuevos.json</code>)</h2>
+        <p class="muted">
+          Si ejecutas <code>radar.py</code> localmente, también puedes cargar un archivo <code>nuevos.json</code> manualmente en este navegador sin esperar a la sincronización.
+        </p>
+        <input type="file" id="file" accept=".json,application/json">
+        <p id="impmsg" class="muted"></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+          <button id="borrar" class="chip">Borrar notas importadas</button>
+          <button id="restaurar" class="chip">Restaurar notas descartadas (<span id="descCount">0</span>)</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Radar IA · Monitor autónomo de Inteligencia Artificial</span>
+    <span id="footerMeta" class="mono"></span>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

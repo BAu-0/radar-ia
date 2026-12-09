@@ -1,0 +1,2 @@
+window.RADAR_CURADAS = [
+];
