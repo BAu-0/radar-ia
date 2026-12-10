@@ -211,3 +211,10 @@
 2026-12-09  Hacker News: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges  https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
 2026-12-09  Hacker News: Anthropic tries to block Claude from being used to crack security systems  https://www.bbc.com/news/articles/cmg46px4gee7o
 2026-12-10  Hacker News: US draft law that could restrict publication of open weights AI models [pdf]  https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+2026-12-07  ideogram-ai: Hugging Face: ideogram-ai/Ideogram-4.6-dev-Comfy  https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy
+2026-12-10  Hacker News: Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall  https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
+2026-12-10  Hacker News: Qwen-SVG  https://github.com/QwenLM/Qwen-SVG
+2026-12-10  Hacker News: Gemini Transcribe 1  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+2026-12-10  Hacker News: DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO  https://maccus.fr/en/deepseek-ipo-250-billion/
+2026-12-10  Hacker News: Grafana introduces open-weight models for Observability  https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/
+2026-12-10  Hacker News: Two House bills target open-weight AI with KYC checks and weight-release bans  https://twitter.com/superalesha/status/2130956967006908910
