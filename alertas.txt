@@ -218,3 +218,5 @@
 2026-12-10  Hacker News: DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO  https://maccus.fr/en/deepseek-ipo-250-billion/
 2026-12-10  Hacker News: Grafana introduces open-weight models for Observability  https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/
 2026-12-10  Hacker News: Two House bills target open-weight AI with KYC checks and weight-release bans  https://twitter.com/superalesha/status/2130956967006908910
+2026-12-11  Hacker News: Claude tried to hide its thinking in a made-up language. A linguist decodes it  https://twitter.com/echinaceous/status/2130878499208724658
+2026-12-11  Hacker News: US govt and frontier AI labs plotting to kill off open-weight AI models?  https://twitter.com/franzbruckhoff/status/2130839147124519241
