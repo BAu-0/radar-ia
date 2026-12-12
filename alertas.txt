@@ -229,3 +229,7 @@
 2026-12-11  Hacker News: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task  https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
 2026-12-11  Hacker News: Claude suspected I was removing DRM from Kindle books I own and shut itself down  https://twitter.com/jcenters/status/2131159012800626885
 2026-12-11  Hacker News: GPT-6.3 Astra  https://openai.com/index/introducing-gpt-6-3-astra/
+2026-12-12  GitHub (repo nuevo): xsser/agx: 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex A  https://github.com/xsser/agx
+2026-12-07  ukisai: Hugging Face: ukisai/Swift-Qwen4-35B-A3B  https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B
+2026-12-09  thinkingmachines: Hugging Face: thinkingmachines/Inkling-2-Mini-Base  https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base
+2026-12-10  SteelmanLabs: Hugging Face: SteelmanLabs/Dexter-1-0.8B  https://huggingface.co/SteelmanLabs/Dexter-1-0.8B
