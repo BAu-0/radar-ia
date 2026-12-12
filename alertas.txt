@@ -220,3 +220,12 @@
 2026-12-10  Hacker News: Two House bills target open-weight AI with KYC checks and weight-release bans  https://twitter.com/superalesha/status/2130956967006908910
 2026-12-11  Hacker News: Claude tried to hide its thinking in a made-up language. A linguist decodes it  https://twitter.com/echinaceous/status/2130878499208724658
 2026-12-11  Hacker News: US govt and frontier AI labs plotting to kill off open-weight AI models?  https://twitter.com/franzbruckhoff/status/2130839147124519241
+2026-12-11  openai: Nuevo en OpenRouter: OpenAI: GPT-6.3 Astra  https://openrouter.ai/openai/gpt-6.3-astra
+2026-12-11  ACE-Music: Hugging Face: ACE-Music/ACE-Music-V1-Flash  https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+2026-12-02  facebook: Hugging Face: facebook/universal-brain-base  https://huggingface.co/facebook/universal-brain-base
+2026-12-11  OpenAI: Introducing GPT‑6.3 Astra  https://openai.com/index/introducing-gpt-6-3-astra
+2026-12-11  Hacker News: Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning  https://arxiv.org/abs/2509.24372
+2026-12-11  Hacker News: Dario Amodei wants to destroy open LLMs through the TRACE Act?  https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
+2026-12-11  Hacker News: GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task  https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+2026-12-11  Hacker News: Claude suspected I was removing DRM from Kindle books I own and shut itself down  https://twitter.com/jcenters/status/2131159012800626885
+2026-12-11  Hacker News: GPT-6.3 Astra  https://openai.com/index/introducing-gpt-6-3-astra/
