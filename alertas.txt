@@ -235,3 +235,9 @@
 2026-12-10  SteelmanLabs: Hugging Face: SteelmanLabs/Dexter-1-0.8B  https://huggingface.co/SteelmanLabs/Dexter-1-0.8B
 2026-12-08  Cloudflare: Hugging Face: Cloudflare/clef-2  https://huggingface.co/Cloudflare/clef-2
 2026-12-13  Hacker News: Deterministic BitTorrent Infohashes for Open-Weight Models  https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
+2026-12-14  deepseek: Nuevo en OpenRouter: DeepSeek: DeepSeek V4.1 Flash 1214  https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214
+2026-12-14  Vercel: vercel-labs/skills v1.11.0  https://github.com/vercel-labs/skills/releases/tag/v1.11.0
+2026-12-13  GitHub (repo nuevo): sunnyhuihui/jarvis: Local-first Markdown memory for you and your AI agents. Explore a knowledge graph, trace answers to notes, and share context across Codex, C  https://github.com/sunnyhuihui/jarvis
+2026-12-13  GitHub (repo nuevo): sunnyhuihui/jarvis: Local-first Markdown memory for you and your AI agents. Explore a knowledge graph, trace answers to notes, and share context across Codex, C  https://github.com/sunnyhuihui/jarvis
+2026-12-12  deepseek-ai: Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-14  Hacker News: DeepSeek-v4.1-Flash-1214  https://api-docs.deepseek.com/zh-cn/updates/
