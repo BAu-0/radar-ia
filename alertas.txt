@@ -241,3 +241,12 @@
 2026-12-13  GitHub (repo nuevo): sunnyhuihui/jarvis: Local-first Markdown memory for you and your AI agents. Explore a knowledge graph, trace answers to notes, and share context across Codex, C  https://github.com/sunnyhuihui/jarvis
 2026-12-12  deepseek-ai: Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 2026-12-14  Hacker News: DeepSeek-v4.1-Flash-1214  https://api-docs.deepseek.com/zh-cn/updates/
+2026-12-13  GitHub (repo nuevo): Bochyn/LiDAR-to-CAD: An AI agent skill for interior LiDAR scans. Align a floor plan with a point cloud, review measurements, and build editable Rhino or Blender   https://github.com/Bochyn/LiDAR-to-CAD
+2026-12-14  GitHub (repo nuevo): A7s-AI/a7s-builder: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (M  https://github.com/A7s-AI/a7s-builder
+2026-12-15  GitHub (repo nuevo): EschatiaLabs/localdive: The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A   https://github.com/EschatiaLabs/localdive
+2026-12-05  shinmegamiboson: Hugging Face: shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB  https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB
+2026-12-14  Hacker News: LLM Memory Calculator  https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
+2026-12-15  Hacker News: Verification of the Alpöge–Anonymous–Claude Lean Proofs  https://math.mit.edu/~drew/alpoge-anon-claude/index.html
+2026-12-15  Hacker News: GPT-6.3 Astra is a beast at video creation and 3D modeling  https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+2026-12-14  Hacker News: Gemini Agent  https://gemini.google/overview/agent/
+2026-12-14  Hacker News: Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets  https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/
