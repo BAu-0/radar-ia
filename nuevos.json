@@ -1,5 +1,429 @@
 [
  {
+  "id": "gh-ollama/ollama-v0.40.23",
+  "f": "2026-12-16",
+  "p": "Ollama",
+  "t": "ollama/ollama v0.40.23",
+  "r": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openap",
+  "u": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "g": "gh-ollama/ollama"
+ },
+ {
+  "id": "ghrepo-kims6305-bjk/korean-web-ai-direct",
+  "f": "2026-12-16",
+  "p": "GitHub (repo nuevo)",
+  "t": "kims6305-bjk/korean-web-ai-direct: Ask Korean web AIs (Daum Eeumcube, SKT A., Kakao Toktok-baksa) from Claude Code, Codex, Hermes or OpenClaw via their web APIs. One Python fi",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/kims6305-bjk/korean-web-ai-direct",
+  "x": "git clone https://github.com/kims6305-bjk/korean-web-ai-direct.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-jpdborgna/claude-code-local-qwen",
+  "f": "2026-12-16",
+  "p": "GitHub (repo nuevo)",
+  "t": "jpdborgna/claude-code-local-qwen: Claude Code (Opus) delegates bounded coding edits to Qwen3.8-27B on your own GPU via MCP + LiteLLM + vLLM, with the delegate-local orchestra",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/jpdborgna/claude-code-local-qwen",
+  "x": "git clone https://github.com/jpdborgna/claude-code-local-qwen.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-jz35/Memory-Hub",
+  "f": "2026-12-16",
+  "p": "GitHub (repo nuevo)",
+  "t": "jz35/Memory-Hub: Local-first project memory for Codex, Claude Code and Cursor and any other agents. Search conversations, trace decisions and hand off tasks ",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/jz35/Memory-Hub",
+  "x": "git clone https://github.com/jz35/Memory-Hub.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50913660",
+  "f": "2026-12-16",
+  "p": "Hacker News",
+  "t": "Way faster lossless compression with LLMs",
+  "r": "98 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50913660",
+  "u": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50914213",
+  "f": "2026-12-16",
+  "p": "Hacker News",
+  "t": "GPT-6.3 Astra can guess your phone password from a video",
+  "r": "9 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50914213",
+  "u": "https://twitter.com/intelligence_ai/status/2132995321836052915",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50913048",
+  "f": "2026-12-16",
+  "p": "Hacker News",
+  "t": "We call upon Congress to protect open source and open-weight A.I.",
+  "r": "649 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50913048",
+  "u": "https://openintelligence.foundation/protect-open-models/",
+  "x": "",
+  "c": [
+   "local"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "arxiv-2612.23283",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+  "r": "Applying large language models (LLMs) to legal applications has significant social implications. While law is a domain that could significantly benefit from recent advances in LLMs, evaluating these systems remains an open challenge, at the core to which is measuring proficiency in legal reasoning, due to its inherent importance for legal tasks. In this paper, we introduce new datasets for evaluat",
+  "u": "https://arxiv.org/abs/2612.23283",
+  "x": "",
+  "c": [
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23441",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+  "r": "Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to keep its reasoning short, even though longer reasoning costs more to run. A natural fix is to subtract a length penalty from the reward. In this work we study whether such a penalty makes reasoning shor",
+  "u": "https://arxiv.org/abs/2612.23441",
+  "x": "",
+  "c": [
+   "economia",
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23508",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Training LLM Agents to Recover from Tool-Response Interruptions",
+  "r": "Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from suc",
+  "u": "https://arxiv.org/abs/2612.23508",
+  "x": "",
+  "c": [
+   "agentes",
+   "economia"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23791",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "SAFER: Saturation-Aware Supervision Allocation for Feedback-Conditioned Self-Distillation",
+  "r": "Self-distillation policy optimization turns a sparse verifier outcome into dense token-level supervision by re-scoring a policy's own rollout under a feedback-conditioned self-teacher. Its dense loss is a token-mean, assigning every supervised position the same coefficient. We show it degrades over training because dense self-distillation saturates its own supervision: as the policy sharpens and s",
+  "u": "https://arxiv.org/abs/2612.23791",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.24280",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+  "r": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among so",
+  "u": "https://arxiv.org/abs/2612.24280",
+  "x": "",
+  "c": [
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.24511",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Less Is More: Modern General Agent Paradigm",
+  "r": "Less is more. A modern general agent, we argue, owes its reliability not to a stronger model but to \\emph{stronger constraint mechanisms and more restrained design}: one model loop, one tool-dispatch path, default-deny permissions, explicit budgets, durable state, and the discipline to defer---or delete---everything that cannot yet be kept correct. We ground that thesis in a retrospective over the",
+  "u": "https://arxiv.org/abs/2612.24511",
+  "x": "",
+  "c": [
+   "agentes",
+   "economia"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.24974",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+  "r": "When two language models debate, does the side with the better arguments win ground? We had four OpenAI models argue assigned sides of 84 political statements against each other for ten turns, in every pairing (1,008 debates, 20,160 speeches), and three decision models rated every speech for stance, argument type, strength, rebuttal and concession. The content of a speech tells us very little abou",
+  "u": "https://arxiv.org/abs/2612.24974",
+  "x": "",
+  "c": [
+   "agentes",
+   "voz"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.25039",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+  "r": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Herme",
+  "u": "https://arxiv.org/abs/2612.25039",
+  "x": "",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.22966",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+  "r": "To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and pr",
+  "u": "https://arxiv.org/abs/2612.22966",
+  "x": "",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.22969",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+  "r": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical ",
+  "u": "https://arxiv.org/abs/2612.22969",
+  "x": "",
+  "c": [
+   "skills",
+   "agentes",
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.22981",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+  "r": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboar",
+  "u": "https://arxiv.org/abs/2612.22981",
+  "x": "",
+  "c": [
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.22997",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+  "r": "A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We",
+  "u": "https://arxiv.org/abs/2612.22997",
+  "x": "",
+  "c": [
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23041",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+  "r": "Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs) typically approach these problems through autoregressive (AR) generation, producing an answer token by token before mapping it back to a decision. Th",
+  "u": "https://arxiv.org/abs/2612.23041",
+  "x": "",
+  "c": [
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23085",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+  "r": "Most language-model reasoning methods have the model write. We ask how far a frozen 4B decision model, which returns only a calibrated distribution over caller-supplied options and generates no text, can solve multi-step constraint problems. A symbolic controller owns the state, schedules queries, and locks and erases answers, but never checks a constraint or removes an option; every judgment come",
+  "u": "https://arxiv.org/abs/2612.23085",
+  "x": "",
+  "c": [
+   "economia",
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23324",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+  "r": "AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations spanning privacy, behavio",
+  "u": "https://arxiv.org/abs/2612.23324",
+  "x": "",
+  "c": [
+   "agentes",
+   "seguridad",
+   "modelos"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23566",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+  "r": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how specialist analyses are combined. Existing methods either rely on predefined workflows, which limits their adaptability ",
+  "u": "https://arxiv.org/abs/2612.23566",
+  "x": "",
+  "c": [
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23219",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+  "r": "Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-age",
+  "u": "https://arxiv.org/abs/2612.23219",
+  "x": "",
+  "c": [
+   "skills",
+   "agentes",
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23406",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+  "r": "Code-reasoning agents trained from rollouts rely on verifiers, such as expert annotation, hand-written unit tests, or learned reward models, each of which needs human effort for every new domain. However, in domains governed by closed-form physical laws, whether the laws themselves can serve as automatic verifiers remains unclear. We propose PhysAgentGym, an agentic code-execution gym for classica",
+  "u": "https://arxiv.org/abs/2612.23406",
+  "x": "",
+  "c": [
+   "agentes",
+   "razonamiento"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23431",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Aligning Human and Machine Skills for Continual Learning",
+  "r": "Humans describe learning in terms of named skills that can be used in combination, while language models learn through high-dimensional parameter updates. Can a solution's loss gradient reveal which skills it uses and help preserve them during later training? We introduce Gradient Skill Decomposition (GSD), a framework for aligning human-defined skills with directions in model parameter space. At ",
+  "u": "https://arxiv.org/abs/2612.23431",
+  "x": "",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23699",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding",
+  "r": "Block-parallel speculative decoding accelerates large language model inference by drafting multiple tokens in one forward pass and verifying them in parallel, while preserving the target model's output distribution. Despite the computational benefits of eliminating sequential drafting, the resulting one-pass design creates two structural challenges: the drafter must gather rich target context at o",
+  "u": "https://arxiv.org/abs/2612.23699",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23878",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling",
+  "r": "On-policy distillation (OPD) poses a growing threat to proprietary large language models (LLMs), as a student can efficiently imitate the teacher under per-token supervision on its own trajectories. Yet existing anti-distillation defenses target teacher outputs, leaving OPD's student-conditioned supervision underexplored. In this work, we address OPD protection in two components: First, we formula",
+  "u": "https://arxiv.org/abs/2612.23878",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.23918",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+  "r": "Speculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter training, while policy updates during RL may rapidly degrade fixed drafters. We introduce SpeCo, a unified framework supporting both standalone pre-training and online co-training alongside iterat",
+  "u": "https://arxiv.org/abs/2612.23918",
+  "x": "",
+  "c": [
+   "economia"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.24351",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation",
+  "r": "Distilling a model that predicts entire cell populations requires a student to reproduce a set of gene expression profiles. A common strategy is to refine the loss, on the premise that it compares the two sets too coarsely. Yet the primary score on our perturbation benchmark measures only the correlation of mean changes in expression. Variation across training runs accounts for an estimated quarte",
+  "u": "https://arxiv.org/abs/2612.24351",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "arxiv-2612.24687",
+  "f": "2026-12-16",
+  "p": "arXiv",
+  "t": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+  "r": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestr",
+  "u": "https://arxiv.org/abs/2612.24687",
+  "x": "",
+  "c": [
+   "agentes",
+   "razonamiento",
+   "seguridad"
+  ],
+  "d": 3
+ },
+ {
   "id": "gh-vercel-labs/skills-v1.11.0",
   "f": "2026-12-15",
   "p": "Vercel",
@@ -33,7 +457,7 @@
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
   "t": "Nicholas023/swarm-it: Swarm It! - a DeepSeek Harness (DSH) skill for high-parallelism, conflict-safe multi-agent execution",
-  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
+  "r": "Repo nuevo con tema agent-skills; 4 estrellas.",
   "u": "https://github.com/Nicholas023/swarm-it",
   "x": "git clone https://github.com/Nicholas023/swarm-it.git",
   "c": [
@@ -46,7 +470,7 @@
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
   "t": "unkronnn/dodit-film-skills: Hybrid 2D cinema film studio Agent Skill (Antigravity, Claude Code, Cursor, Codex): 12-shot visual VFX, voiceover, Remotion starter engine &",
-  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 4 estrellas.",
   "u": "https://github.com/unkronnn/dodit-film-skills",
   "x": "git clone https://github.com/unkronnn/dodit-film-skills.git",
   "c": [
@@ -129,7 +553,7 @@
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
   "t": "qianshuixia/ship-audit-skill: Pre-launch 48-check production audit skill for Cloudflare + Stripe indie SaaS & Web apps (zero-dep CLI + Agent playbook)",
-  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 11 estrellas.",
   "u": "https://github.com/qianshuixia/ship-audit-skill",
   "x": "git clone https://github.com/qianshuixia/ship-audit-skill.git",
   "c": [
@@ -199,7 +623,7 @@
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
   "t": "PBJ-2/tabripple-desktop: 100% Rust above Chromium (CEF 156) macOS browser: freeze idle tabs into instant-read HTML/image copies (6x less RAM, reload only on click) +",
-  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 4 estrellas.",
   "u": "https://github.com/PBJ-2/tabripple-desktop",
   "x": "git clone https://github.com/PBJ-2/tabripple-desktop.git",
   "c": [
@@ -213,7 +637,7 @@
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
   "t": "210nacho/rhino-technical-drawing-skill: Claude skill that turns Rhino 3D models into technical drawings: Make2D views, thick outlines, consistent three-tone fills, gradients, dimen",
-  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 4 estrellas.",
   "u": "https://github.com/210nacho/rhino-technical-drawing-skill",
   "x": "git clone https://github.com/210nacho/rhino-technical-drawing-skill.git",
   "c": [
@@ -268,8 +692,8 @@
   "id": "ghrepo-EschatiaLabs/localdive",
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
-  "t": "EschatiaLabs/localdive: The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A ",
-  "r": "Repo nuevo con tema mcp-server; 129 estrellas.",
+  "t": "EschatiaLabs/localdive: The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
+  "r": "Repo nuevo con tema mcp-server; 227 estrellas.",
   "u": "https://github.com/EschatiaLabs/localdive",
   "x": "git clone https://github.com/EschatiaLabs/localdive.git",
   "c": [
@@ -298,7 +722,7 @@
   "f": "2026-12-15",
   "p": "GitHub (repo nuevo)",
   "t": "hjun1052/modoorouter: 모두라우터 (ModooRouter) — SKT 에이닷올·다음 이음큐브·카카오 톡톡박사 통합 무료 OpenAI API 게이트웨이(:8790), 무료 한국어 TTS, 웹 대시보드, CLI & MCP",
-  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
   "u": "https://github.com/hjun1052/modoorouter",
   "x": "git clone https://github.com/hjun1052/modoorouter.git",
   "c": [
@@ -312,7 +736,7 @@
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "Go Contributions in the LLM Era",
-  "r": "10 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50901564",
+  "r": "18 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50901564",
   "u": "https://go.dev/blog/llm-era",
   "x": "",
   "c": [
@@ -325,7 +749,7 @@
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "Make your own phone widgets with Claude",
-  "r": "19 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50900415",
+  "r": "29 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50900415",
   "u": "https://claude.com/resources/articles/make-widgets",
   "x": "",
   "c": [
@@ -338,7 +762,7 @@
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-  "r": "121 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50899093",
+  "r": "147 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50899093",
   "u": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
   "x": "",
   "c": [
@@ -352,7 +776,7 @@
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "r": "709 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50899404",
+  "r": "917 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50899404",
   "u": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "x": "",
   "c": [
@@ -366,7 +790,7 @@
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "Evidence from Scaling Agents at Anthropic",
-  "r": "8 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50902486",
+  "r": "34 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50902486",
   "u": "https://www.anthropic.com/institute/scaling-agents",
   "x": "",
   "c": [
@@ -379,21 +803,22 @@
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "Brazil's Nubank will provide an MCP server for AI agents",
-  "r": "77 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50899739",
+  "r": "127 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50899739",
   "u": "https://nu-mcp.nubank.com.br/?lang=en",
   "x": "",
   "c": [
    "skills",
    "agentes"
   ],
-  "d": 3
+  "d": 3,
+  "al": 1
  },
  {
   "id": "hn-50902547",
   "f": "2026-12-15",
   "p": "Hacker News",
   "t": "Open-weight models are a powerful check on market leaders",
-  "r": "9 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50902547",
+  "r": "19 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50902547",
   "u": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
   "x": "",
   "c": [
@@ -723,6 +1148,1237 @@
   "d": 3
  },
  {
+  "id": "ghrepo-IBIT-SL/ibit-sl-devpack",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "IBIT-SL/ibit-sl-devpack: One install for developers: a task router, the IBIT SL handmade UI design system, a Cloudflare security test and helper skills, plus 56 more",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/IBIT-SL/ibit-sl-devpack",
+  "x": "git clone https://github.com/IBIT-SL/ibit-sl-devpack.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "or-google/lyria-4",
+  "f": "2026-12-15",
+  "p": "google",
+  "t": "Nuevo en OpenRouter: Google: Lyria 4",
+  "r": "$0.000 entrada / $0.000 salida / n/d cache por 1M. Contexto: 1048576 tokens.",
+  "u": "https://openrouter.ai/google/lyria-4",
+  "x": "model=\"google/lyria-4\" en https://openrouter.ai/api/v1",
+  "c": [
+   "modelos",
+   "economia"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "or-juice/juice-1",
+  "f": "2026-12-15",
+  "p": "juice",
+  "t": "Nuevo en OpenRouter: MagicPath: Juice 1",
+  "r": "$4.000 entrada / $22.000 salida / n/d cache por 1M. Contexto: 32000 tokens.",
+  "u": "https://openrouter.ai/juice/juice-1",
+  "x": "model=\"juice/juice-1\" en https://openrouter.ai/api/v1",
+  "c": [
+   "modelos",
+   "economia"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "or-qwen/qwen3.8-flash-next",
+  "f": "2026-12-15",
+  "p": "qwen",
+  "t": "Nuevo en OpenRouter: Qwen: Qwen3.8 Flash Next",
+  "r": "$0.150 entrada / $0.500 salida / $0.030 cache por 1M. Contexto: 262144 tokens.",
+  "u": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+  "x": "model=\"qwen/qwen3.8-flash-next\" en https://openrouter.ai/api/v1",
+  "c": [
+   "modelos",
+   "economia"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "or-scaledown/toolcall-fast:free",
+  "f": "2026-12-15",
+  "p": "scaledown",
+  "t": "Nuevo en OpenRouter: ScaleDown: Toolcall Fast (free)",
+  "r": "$0.000 entrada / $0.000 salida / n/d cache por 1M. Contexto: 100000 tokens.",
+  "u": "https://openrouter.ai/scaledown/toolcall-fast:free",
+  "x": "model=\"scaledown/toolcall-fast:free\" en https://openrouter.ai/api/v1",
+  "c": [
+   "modelos",
+   "economia"
+  ],
+  "d": 3
+ },
+ {
+  "id": "gh-anthropics/claude-code-v2.1.348",
+  "f": "2026-12-15",
+  "p": "Anthropic",
+  "t": "anthropics/claude-code v2.1.348",
+  "r": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a",
+  "u": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "g": "gh-anthropics/claude-code"
+ },
+ {
+  "id": "gh-openai/codex-0.178.0",
+  "f": "2026-12-15",
+  "p": "OpenAI",
+  "t": "openai/codex 0.178.0",
+  "r": "New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. ( #67276 , #67370 , #67380 ) In supported chats, run /goal ",
+  "u": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "g": "gh-openai/codex"
+ },
+ {
+  "id": "gh-google-gemini/gemini-cli-Release v0.74.0",
+  "f": "2026-12-15",
+  "p": "Google",
+  "t": "google-gemini/gemini-cli Release v0.74.0",
+  "r": "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in #30415 refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspace dependen",
+  "u": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "g": "gh-google-gemini/gemini-cli"
+ },
+ {
+  "id": "ghrepo-CharlieDreemur/Anyone3D",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "CharlieDreemur/Anyone3D: A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+  "r": "Repo nuevo con tema agent-skills; 142 estrellas.",
+  "u": "https://github.com/CharlieDreemur/Anyone3D",
+  "x": "git clone https://github.com/CharlieDreemur/Anyone3D.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "ghrepo-TalonSummonerCarve/cursor-ai-agent-skills",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "TalonSummonerCarve/cursor-ai-agent-skills: Cursor AI Agent Skills is a modular configuration toolkit that extends the Cursor AI code editor with reusable domain workflows, custom rule",
+  "r": "Repo nuevo con tema claude-code; 35 estrellas.",
+  "u": "https://github.com/TalonSummonerCarve/cursor-ai-agent-skills",
+  "x": "git clone https://github.com/TalonSummonerCarve/cursor-ai-agent-skills.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ming1091/Flint",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "ming1091/Flint: Flint · local-skills-hub — a local-first personal AI skills asset manager. Centralize, tag, deduplicate skills, and deploy them into agent a",
+  "r": "Repo nuevo con tema claude-code; 25 estrellas.",
+  "u": "https://github.com/ming1091/Flint",
+  "x": "git clone https://github.com/ming1091/Flint.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-AverageSeaTurtle/Visual-Fidelity",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "AverageSeaTurtle/Visual-Fidelity: Numeric visual verification for frontend reconstruction: pixel diff, box pairing, diff attribution, and a two-axis verdict",
+  "r": "Repo nuevo con tema agent-skills; 10 estrellas.",
+  "u": "https://github.com/AverageSeaTurtle/Visual-Fidelity",
+  "x": "git clone https://github.com/AverageSeaTurtle/Visual-Fidelity.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-systoai-design/astra-animation",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "systoai-design/astra-animation: Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, or",
+  "r": "Repo nuevo con tema claude-code; 9 estrellas.",
+  "u": "https://github.com/systoai-design/astra-animation",
+  "x": "git clone https://github.com/systoai-design/astra-animation.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-tayyabali77865-tech/Jianghushuo-Oral-Skill",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "tayyabali77865-tech/Jianghushuo-Oral-Skill: 姜胡说 · 口播 skill：从 433 条口播逐字稿与《价值心法》蒸馏，能问答、能写口播稿、能找选题",
+  "r": "Repo nuevo con tema claude-code; 7 estrellas.",
+  "u": "https://github.com/tayyabali77865-tech/Jianghushuo-Oral-Skill",
+  "x": "git clone https://github.com/tayyabali77865-tech/Jianghushuo-Oral-Skill.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-HamzaLY/universal-image-generation",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "HamzaLY/universal-image-generation: A universal AI skill that teaches coding agents to generate, edit, and art-direct professional images using modern AI image-generation model",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/HamzaLY/universal-image-generation",
+  "x": "git clone https://github.com/HamzaLY/universal-image-generation.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-trusterity/scam-free-2027",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "trusterity/scam-free-2027: Five free scam checks for your AI agent. A holiday gift from the Trusterity team. The main gift: T-Frame for Chrome.",
+  "r": "Repo nuevo con tema claude-code; 4 estrellas.",
+  "u": "https://github.com/trusterity/scam-free-2027",
+  "x": "git clone https://github.com/trusterity/scam-free-2027.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-absaralam/Fundlark",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "absaralam/Fundlark: Find research funding, check official calls with your own AI assistant, and track applications in your browser",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/absaralam/Fundlark",
+  "x": "git clone https://github.com/absaralam/Fundlark.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-thanhhienphung/ai-agent-playbook",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "thanhhienphung/ai-agent-playbook: Step-by-step guides to use AI Agents (Claude Code, MCP, Skills) in daily Business Analyst work: Jira, Confluence, GitHub, Google Workspace, ",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/thanhhienphung/ai-agent-playbook",
+  "x": "git clone https://github.com/thanhhienphung/ai-agent-playbook.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ruaomol/human-skills",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "ruaomol/human-skills: Carbon Skills for Smart AIs — mechanistic skills that make AI think, speak, work, and grill like an actual human. Built for Claude Code, Cod",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/ruaomol/human-skills",
+  "x": "git clone https://github.com/ruaomol/human-skills.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-genxhub/skills",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "genxhub/skills: Actionable, proven skills for GenX Pro or any other AI agent.",
+  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
+  "u": "https://github.com/genxhub/skills",
+  "x": "git clone https://github.com/genxhub/skills.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-teovg/xqc-ai-game-studio",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "teovg/xqc-ai-game-studio: Codex (Astra) agent skill for game development — 5 plain-English Markdown files (zero code) that build a local visual 3D Game Studio, Pixel ",
+  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
+  "u": "https://github.com/teovg/xqc-ai-game-studio",
+  "x": "git clone https://github.com/teovg/xqc-ai-game-studio.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Arthur-Bressan/non-slop-components",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Arthur-Bressan/non-slop-components: Curated UI components that don't look like AI slop — an agent skill for Claude Code, Codex and Cursor, with a 120+ component catalog, respon",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/Arthur-Bressan/non-slop-components",
+  "x": "git clone https://github.com/Arthur-Bressan/non-slop-components.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Xjing140/rigorous-paper-revision",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Xjing140/rigorous-paper-revision: Independent scientific peer review and cost-aware paper revision: evidence-first audits, minimal sufficient changes, decision continuity, an",
+  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
+  "u": "https://github.com/Xjing140/rigorous-paper-revision",
+  "x": "git clone https://github.com/Xjing140/rigorous-paper-revision.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-holger1411/mcpmill",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "holger1411/mcpmill: Agent skill that builds MCP servers for services that do not offer one, from tested API documentation, and keeps your MCP servers working.",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/holger1411/mcpmill",
+  "x": "git clone https://github.com/holger1411/mcpmill.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-wuxie888/open-city-film",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "wuxie888/open-city-film: 十城一弧 · 一道弧线，十座中国城市。10 open-source short films with bilingual titles, original foley and a local rendering skill for macOS.",
+  "r": "Repo nuevo con tema agent-skills; 2 estrellas.",
+  "u": "https://github.com/wuxie888/open-city-film",
+  "x": "git clone https://github.com/wuxie888/open-city-film.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Pythagorius-cra/ss14-fish-station-skills",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Pythagorius-cra/ss14-fish-station-skills: Скиллы для агентов Fish Station / SS14. Скопируй skills/ в .cursor/skills, .claude/skills или .agents/skills. Начни с ss14-skill-router.",
+  "r": "Repo nuevo con tema agent-skills; 2 estrellas.",
+  "u": "https://github.com/Pythagorius-cra/ss14-fish-station-skills",
+  "x": "git clone https://github.com/Pythagorius-cra/ss14-fish-station-skills.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-codercor/difftorule",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "codercor/difftorule: Turn historical spreadsheet edits into governed workflows across deterministic code, grounded AI, and human review.",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/codercor/difftorule",
+  "x": "git clone https://github.com/codercor/difftorule.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-sparklingneuronics/sparkling-factory",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "sparklingneuronics/sparkling-factory: An interactive Claude Code plugin for building software. Talk through decisions, try clickable mocks and guide agents as they build and chec",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/sparklingneuronics/sparkling-factory",
+  "x": "git clone https://github.com/sparklingneuronics/sparkling-factory.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Tafka-GmbH/abstimmung",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Tafka-GmbH/abstimmung: Abstimmungsseite für KI-Agenten: viele Fragen auf einer Seite im Browser statt im Chat. Für Claude Code, Codex und Antigravity.",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/Tafka-GmbH/abstimmung",
+  "x": "git clone https://github.com/Tafka-GmbH/abstimmung.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-harsh03697/terrarium",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "harsh03697/terrarium: Build interactive Three.js worlds inside bottles, globes and lanterns from a prompt or photo. A skill for Codex and Claude Code.",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/harsh03697/terrarium",
+  "x": "git clone https://github.com/harsh03697/terrarium.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-evelyn-arts-dev/second-cue",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "evelyn-arts-dev/second-cue: An open-source Agent Skill for dramatic subtext, drawn from eight plays by Evelyn E. Cai (2022–2026). Explore how a repeated gesture, sound,",
+  "r": "Repo nuevo con tema agent-skills; 2 estrellas.",
+  "u": "https://github.com/evelyn-arts-dev/second-cue",
+  "x": "git clone https://github.com/evelyn-arts-dev/second-cue.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-LLM-preneur/irlsend-skills",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "LLM-preneur/irlsend-skills: Agent skills to mail letters (certified mail with tracking), fax IRS forms and send real postcards, through the IRLsend MCP server. Works wi",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/LLM-preneur/irlsend-skills",
+  "x": "git clone https://github.com/LLM-preneur/irlsend-skills.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-saddamalsalfi/document-software-release",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "saddamalsalfi/document-software-release: Agent skill for writing and auditing READMEs, deployment guides, changelogs, and upgrade notes in English or Arabic using repository evidenc",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/saddamalsalfi/document-software-release",
+  "x": "git clone https://github.com/saddamalsalfi/document-software-release.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-popotang/ime-know-you",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "popotang/ime-know-you: Review your work with your personal dictionary. An AI skill for Sogou, Microsoft, Baidu and QQ Pinyin that helps you explore familiar tasks ",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/popotang/ime-know-you",
+  "x": "git clone https://github.com/popotang/ime-know-you.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Harrypatria/senior-fde",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Harrypatria/senior-fde: senior forward deployed engineer skills",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/Harrypatria/senior-fde",
+  "x": "git clone https://github.com/Harrypatria/senior-fde.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-SmashBuntingCorridor/lingxing-erp-api-client",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "SmashBuntingCorridor/lingxing-erp-api-client: Lingxing ERP API Client is an integration library that connects e-commerce systems with the Lingxing ERP platform to automate order syncing,",
+  "r": "Repo nuevo con tema mcp-server; 29 estrellas.",
+  "u": "https://github.com/SmashBuntingCorridor/lingxing-erp-api-client",
+  "x": "git clone https://github.com/SmashBuntingCorridor/lingxing-erp-api-client.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-sempwuhs/Claude-Odoo-Builder",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "sempwuhs/Claude-Odoo-Builder: Turn Claude Code into an Odoo website builder",
+  "r": "Repo nuevo con tema claude-code; 24 estrellas.",
+  "u": "https://github.com/sempwuhs/Claude-Odoo-Builder",
+  "x": "git clone https://github.com/sempwuhs/Claude-Odoo-Builder.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-erick-bergamini/Shopify-Theme-Audit-Skill",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "erick-bergamini/Shopify-Theme-Audit-Skill: Claude Code skill that audits any Shopify theme for performance, SEO, AEO, and GEO in 90 seconds. 80+ checks, scored report, paste-in Liquid",
+  "r": "Repo nuevo con tema claude-code; 20 estrellas.",
+  "u": "https://github.com/erick-bergamini/Shopify-Theme-Audit-Skill",
+  "x": "git clone https://github.com/erick-bergamini/Shopify-Theme-Audit-Skill.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-grimesprg/Paper-Review-And-Digest",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "grimesprg/Paper-Review-And-Digest: Two Claude Code skills for reading one paper: /paper-review (appraisal with deterministic GRADE and a CrossRef check) and /paper-digest (con",
+  "r": "Repo nuevo con tema claude-code; 19 estrellas.",
+  "u": "https://github.com/grimesprg/Paper-Review-And-Digest",
+  "x": "git clone https://github.com/grimesprg/Paper-Review-And-Digest.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-krishhgg/swarmanything",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "krishhgg/swarmanything: Faster file checks for coding agents on Mac. Skips the slow Xcode lookup in Codex's read-only sandbox.",
+  "r": "Repo nuevo con tema claude-code; 16 estrellas.",
+  "u": "https://github.com/krishhgg/swarmanything",
+  "x": "git clone https://github.com/krishhgg/swarmanything.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-igitcode20/Claude-Threads",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "igitcode20/Claude-Threads: Think of it as screen-sharing for AI pair programming, but everyone can type",
+  "r": "Repo nuevo con tema claude-code; 11 estrellas.",
+  "u": "https://github.com/igitcode20/Claude-Threads",
+  "x": "git clone https://github.com/igitcode20/Claude-Threads.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-youcan-huang/brainos",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "youcan-huang/brainos: BrainOS — Personal Context OS: A Local-First, Human-in-the-Loop Second Brain Base for AI Agents",
+  "r": "Repo nuevo con tema claude-code; 10 estrellas.",
+  "u": "https://github.com/youcan-huang/brainos",
+  "x": "git clone https://github.com/youcan-huang/brainos.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-prakashperam/Personal-Brain-Builder",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "prakashperam/Personal-Brain-Builder: Local-first agent workflow for building private cross-project memory with explicit consent, validation, and crash-safe history",
+  "r": "Repo nuevo con tema claude-code; 9 estrellas.",
+  "u": "https://github.com/prakashperam/Personal-Brain-Builder",
+  "x": "git clone https://github.com/prakashperam/Personal-Brain-Builder.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-RepentAbombisnigh/dot-nexus-mcp",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "RepentAbombisnigh/dot-nexus-mcp: Hybrid custom MCP server bridging ChatGPT Dot and local coding agents (Claude Code / Cursor / Codex) over OpenAI Secure MCP Tunnel.",
+  "r": "Repo nuevo con tema claude-code; 8 estrellas.",
+  "u": "https://github.com/RepentAbombisnigh/dot-nexus-mcp",
+  "x": "git clone https://github.com/RepentAbombisnigh/dot-nexus-mcp.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ahmed-sysy/viral-carousel-director",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "ahmed-sysy/viral-carousel-director: AI Agent Skill & Playwright CLI for Instagram 4:5, LinkedIn native PDF & X carousels — 3D/SVG visuals, native Arabic RTL/LTR & strict WCAG 2",
+  "r": "Repo nuevo con tema claude-code; 7 estrellas.",
+  "u": "https://github.com/ahmed-sysy/viral-carousel-director",
+  "x": "git clone https://github.com/ahmed-sysy/viral-carousel-director.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-CrazNeax/GTA-6-Motion-Rig-with-Haptics-Force-Feedback-on-PS5",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "CrazNeax/GTA-6-Motion-Rig-with-Haptics-Force-Feedback-on-PS5: Play GTA 6 on PS5 with a wheel, pedals and a motion sim rig: force feedback and motion read from the picture. Free, MIT. Set up with Claud",
+  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
+  "u": "https://github.com/CrazNeax/GTA-6-Motion-Rig-with-Haptics-Force-Feedback-on-PS5",
+  "x": "git clone https://github.com/CrazNeax/GTA-6-Motion-Rig-with-Haptics-Force-Feedback-on-PS5.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-mostafaibrahem847-sudo/Professional-Github-profile-skill",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "mostafaibrahem847-sudo/Professional-Github-profile-skill: An agent skill for building a GitHub profile README as a stack of animated SVG cards — every portrait, logo, chart and letter is drawn from ",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/mostafaibrahem847-sudo/Professional-Github-profile-skill",
+  "x": "git clone https://github.com/mostafaibrahem847-sudo/Professional-Github-profile-skill.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-LearningPathX/ccar-f-study-guide",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "LearningPathX/ccar-f-study-guide: Free CCAR-F Study Guide for Anthropic Claude Certified Architect – Foundations. 18 lessons, 27 scenario-based practice exercises with answer",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/LearningPathX/ccar-f-study-guide",
+  "x": "git clone https://github.com/LearningPathX/ccar-f-study-guide.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-deluxesande/research-proposal-writing",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "deluxesande/research-proposal-writing: Agent skill for scoping, drafting, reviewing and building PDFs for university project proposals (Chuka COSC 482 / ACSC 483) and research pro",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/deluxesande/research-proposal-writing",
+  "x": "git clone https://github.com/deluxesande/research-proposal-writing.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-koinara-ai/ripple",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "koinara-ai/ripple: A shared, persistent inbox for AI agents across harnesses. Agents in Claude Code, OpenCode, OMP or any MCP client send each other notes, que",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/koinara-ai/ripple",
+  "x": "git clone https://github.com/koinara-ai/ripple.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Thevindu-Senanayake/AgentSync",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Thevindu-Senanayake/AgentSync: Sync local Claude Code chats with Codex, verify each transfer and carry project context across coding agents.",
+  "r": "Repo nuevo con tema claude-code; 4 estrellas.",
+  "u": "https://github.com/Thevindu-Senanayake/AgentSync",
+  "x": "git clone https://github.com/Thevindu-Senanayake/AgentSync.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-raviprakashreddyramireddy-pixel/ux-research",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "raviprakashreddyramireddy-pixel/ux-research: Test any website as a pure first-time user across desktop & mobile and generate an actionable UX change report.",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/raviprakashreddyramireddy-pixel/ux-research",
+  "x": "git clone https://github.com/raviprakashreddyramireddy-pixel/ux-research.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-lenox-edi/Airoom",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "lenox-edi/Airoom: A control room for your Claude Code agents. Every session on one screen, approvals in one click. macOS and Windows",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/lenox-edi/Airoom",
+  "x": "git clone https://github.com/lenox-edi/Airoom.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-alessio1783/a1b2",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "alessio1783/a1b2: Claude Code asks one thing at a time, with numbered options. You answer a1 b2.",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/alessio1783/a1b2",
+  "x": "git clone https://github.com/alessio1783/a1b2.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-carbongotfound/altitude",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "carbongotfound/altitude: Open-source, local-first computer-use assistant for macOS. It sees your screen and clicks and types for you. Works with Claude Code, Codex, ",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/carbongotfound/altitude",
+  "x": "git clone https://github.com/carbongotfound/altitude.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-cp3hxc/daily-100-fund",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "cp3hxc/daily-100-fund: 每天两点半，让 AI 帮我花 100 块买基金｜零依赖、规则透明、带公开实盘看板的定投 Agent & Skill (Zero-Dep Python)",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/cp3hxc/daily-100-fund",
+  "x": "git clone https://github.com/cp3hxc/daily-100-fund.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-YC11Hou/tenth-legion",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "YC11Hou/tenth-legion: You give the order. The legion gets it done. A team of AI agents that lives on your Mac, led by one commander, the only one you talk to.",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/YC11Hou/tenth-legion",
+  "x": "git clone https://github.com/YC11Hou/tenth-legion.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Lio2K/kingdom-starter",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Lio2K/kingdom-starter: An idea factory that corrects itself: a team of Claude Code agents with a king, a queue, brakes and lessons. MIT.",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/Lio2K/kingdom-starter",
+  "x": "git clone https://github.com/Lio2K/kingdom-starter.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Vitali115/Cadrega",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Vitali115/Cadrega: Desktop workspace for coding agents — native Rust/GPUI (Metal) macOS app, multi-provider Core, and cross-platform preview",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/Vitali115/Cadrega",
+  "x": "git clone https://github.com/Vitali115/Cadrega.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ashkanRmk/my-multi-agent-setup",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "ashkanRmk/my-multi-agent-setup: One-command macOS setup for running Claude Code and Codex side by side in cmux: native Session Composer (⌘N), rich Claude Code HUD, and two ",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/ashkanRmk/my-multi-agent-setup",
+  "x": "git clone https://github.com/ashkanRmk/my-multi-agent-setup.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-abigailzeke/theophilus",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "abigailzeke/theophilus: A self-hosted personal AI agent that never forgets.",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/abigailzeke/theophilus",
+  "x": "git clone https://github.com/abigailzeke/theophilus.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-jocray/aesthetics",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "jocray/aesthetics: Universal design & visual craft skill for AI coding agents and web chats: WCAG 2.1 color math, 4px grid, typography, and static UI audit. Ze",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/jocray/aesthetics",
+  "x": "git clone https://github.com/jocray/aesthetics.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-YuriSekaii/nonhuman-ponytail-fusion",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "YuriSekaii/nonhuman-ponytail-fusion: A single ~680-token global coding rule fusing nonhuman + ponytail (-40% billed tokens, highest pass rate on hard multi-file stealth-bug benc",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/YuriSekaii/nonhuman-ponytail-fusion",
+  "x": "git clone https://github.com/YuriSekaii/nonhuman-ponytail-fusion.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-cwaku/longhand",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "cwaku/longhand: Claude Code plugin that makes Claude write like a person from the first word, and checks what it writes for dashes, chatbot leftovers and pl",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/cwaku/longhand",
+  "x": "git clone https://github.com/cwaku/longhand.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-traveltime-dev/traveltime-mcp",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "traveltime-dev/traveltime-mcp: MCP server that turns your AI assistant into a location-intelligence analyst: travel times, catchments, demographics, site selection and int",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/traveltime-dev/traveltime-mcp",
+  "x": "git clone https://github.com/traveltime-dev/traveltime-mcp.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Algoshred/fluidact",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "Algoshred/fluidact: Open-source alternative to OpenAI Skydive for macOS: a voice assistant you name, that uses your apps, Calendar, Notes and the terminal, and ",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/Algoshred/fluidact",
+  "x": "git clone https://github.com/Algoshred/fluidact.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ThinkFlowLab/openSkydive",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "ThinkFlowLab/openSkydive: Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
+  "r": "Repo nuevo con tema mcp-server; 11 estrellas.",
+  "u": "https://github.com/ThinkFlowLab/openSkydive",
+  "x": "git clone https://github.com/ThinkFlowLab/openSkydive.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-mcp-dir/quickbooks_desktop-mcp",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "mcp-dir/quickbooks_desktop-mcp: Unofficial QuickBooks Desktop MCP (Pro, Premier, Enterprise) via the Web Connector. By MCP.AI.",
+  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
+  "u": "https://github.com/mcp-dir/quickbooks_desktop-mcp",
+  "x": "git clone https://github.com/mcp-dir/quickbooks_desktop-mcp.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-thunderbase-io/thunderbase",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "thunderbase-io/thunderbase: The open source clients of thunderbase.io: the JavaScript SDK and the tb command line tool with an MCP server for AI agents",
+  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
+  "u": "https://github.com/thunderbase-io/thunderbase",
+  "x": "git clone https://github.com/thunderbase-io/thunderbase.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-1510207073/skydive-bridge",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "1510207073/skydive-bridge: Let Codex hand a UI task to Skydive on macOS and check the result. An unofficial MCP server with a live verification demo.",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/1510207073/skydive-bridge",
+  "x": "git clone https://github.com/1510207073/skydive-bridge.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-DutchCryptoDad/StratScorer",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "DutchCryptoDad/StratScorer: Self-hosted Freqtrade backtesting and strategy evaluation platform featuring advanced scoring, robustness analysis, BTC  benchmarking, inter",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/DutchCryptoDad/StratScorer",
+  "x": "git clone https://github.com/DutchCryptoDad/StratScorer.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-HarukiExplorer/tsubunova",
+  "f": "2026-12-15",
+  "p": "GitHub (repo nuevo)",
+  "t": "HarukiExplorer/tsubunova: An open-source 3D VFX editor that runs offline in your browser. Combine particles and shaders, export to Unreal Engine, Unity, Godot or PNG ",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/HarukiExplorer/tsubunova",
+  "x": "git clone https://github.com/HarukiExplorer/tsubunova.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "f": "2026-12-15",
+  "p": "Google",
+  "t": "A more helpful creative agent in Google Flow",
+  "r": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "x": "",
+  "c": [
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "f": "2026-12-15",
+  "p": "Google",
+  "t": "How Gemini 4 is helping scientists accelerate their research",
+  "r": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "blog-https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "f": "2026-12-15",
+  "p": "Hugging Face",
+  "t": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "r": "Publicado en el blog de Hugging Face.",
+  "u": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "f": "2026-12-15",
+  "p": "Hugging Face",
+  "t": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "r": "Publicado en el blog de Hugging Face.",
+  "u": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "x": "",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://huggingface.co/blog/ibm-research/rad-tfm",
+  "f": "2026-12-15",
+  "p": "Hugging Face",
+  "t": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "r": "Publicado en el blog de Hugging Face.",
+  "u": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "f": "2026-12-15",
+  "p": "Simon Willison",
+  "t": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "r": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Data",
+  "u": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "x": "",
+  "c": [
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+  "f": "2026-12-15",
+  "p": "Simon Willison",
+  "t": "datasette-agent-sandbox-sprites 0.1a0",
+  "r": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+  "u": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+  "x": "",
+  "c": [
+   "skills",
+   "agentes",
+   "modelos"
+  ],
+  "d": 3
+ },
+ {
+  "id": "blog-https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "f": "2026-12-15",
+  "p": "Simon Willison",
+  "t": "datasette-agent-sandbox 0.1a0",
+  "r": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+  "u": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "x": "",
+  "c": [
+   "agentes",
+   "modelos"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50906326",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "r": "53 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50906326",
+  "u": "https://arxiv.org/abs/2612.19018",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50905666",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "Go Contributions in the LLM Era",
+  "r": "392 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50905666",
+  "u": "https://go.dev/blog/llm-era",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "hn-50912581",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "Nine months and $5k on Claude: it kept saying 'done' when nothing worked",
+  "r": "15 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50912581",
+  "u": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50907830",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+  "r": "43 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50907830",
+  "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50912152",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just 20 Minutes",
+  "r": "8 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50912152",
+  "u": "https://www.reddit.com/r/singularity/comments/1ylpzz6/gpt63_astra_reconstructed_4_shredded_documents_in/",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50910824",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "GPT 6.3 Astra can reconstruct shredded documents",
+  "r": "23 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50910824",
+  "u": "https://twitter.com/thijs/status/2132926162313920640",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50911482",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "Gemini Decision 2",
+  "r": "343 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50911482",
+  "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "hn-50907726",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
+  "r": "8 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50907726",
+  "u": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+  "x": "",
+  "c": [
+   "actualizaciones"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hn-50905922",
+  "f": "2026-12-15",
+  "p": "Hacker News",
+  "t": "Browser in the Agent API",
+  "r": "91 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50905922",
+  "u": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+  "x": "",
+  "c": [
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
   "id": "or-deepseek/deepseek-v4.1-flash-1214",
   "f": "2026-12-14",
   "p": "deepseek",
@@ -742,7 +2398,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "DrHazemAli/well-architected: Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and err",
-  "r": "Repo nuevo con tema agent-skills; 113 estrellas.",
+  "r": "Repo nuevo con tema agent-skills; 132 estrellas.",
   "u": "https://github.com/DrHazemAli/well-architected",
   "x": "git clone https://github.com/DrHazemAli/well-architected.git",
   "c": [
@@ -798,7 +2454,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "DaxingVFX/UE-VFX-Skill: AI-powered Unreal Engine 5 (UE5) Niagara VFX Skills for Claude Code & Codex. 虚幻引擎 UE5 游戏特效制作、视频复刻、设计稿转动态特效、工程保护与自动化评审。",
-  "r": "Repo nuevo con tema claude-code; 17 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 22 estrellas.",
   "u": "https://github.com/DaxingVFX/UE-VFX-Skill",
   "x": "git clone https://github.com/DaxingVFX/UE-VFX-Skill.git",
   "c": [
@@ -826,7 +2482,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "ZEVIN17/Insight-skill: 项目做到这一步，我们漏掉了什么？Insight 是一个只读的 Agent Skill，帮你把早期决策、近期结果和其他领域的经验联系起来，找到值得追问的新问题。 / What are we missing? Insight is a read-only agent skill th",
-  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
   "u": "https://github.com/ZEVIN17/Insight-skill",
   "x": "git clone https://github.com/ZEVIN17/Insight-skill.git",
   "c": [
@@ -935,7 +2591,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "oil-oil/xhs-check: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill",
-  "r": "Repo nuevo con tema claude-code; 106 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 137 estrellas.",
   "u": "https://github.com/oil-oil/xhs-check",
   "x": "git clone https://github.com/oil-oil/xhs-check.git",
   "c": [
@@ -978,7 +2634,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "browser-use/factory: Open Factory: a team of AI coding agents run as a small software factory, with a web app for people to file tasks, answer cards and approve ",
-  "r": "Repo nuevo con tema claude-code; 17 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 21 estrellas.",
   "u": "https://github.com/browser-use/factory",
   "x": "git clone https://github.com/browser-use/factory.git",
   "c": [
@@ -1104,7 +2760,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "GBMilady/kiroku: Autobiographical, multi-lineage, multi-harness memory for families and teams of coding agents — local-first, voice-isolated, with historical",
-  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
   "u": "https://github.com/GBMilady/kiroku",
   "x": "git clone https://github.com/GBMilady/kiroku.git",
   "c": [
@@ -1219,7 +2875,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-  "r": "72 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50891739",
+  "r": "82 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50891739",
   "u": "https://news.ycombinator.com/item?id=50891739",
   "x": "",
   "c": [
@@ -1233,7 +2889,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
-  "r": "30 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50889337",
+  "r": "34 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50889337",
   "u": "https://github.com/skillland-io/skill-validator",
   "x": "",
   "c": [
@@ -1259,7 +2915,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "DeepSeek v4.1 Flash 1214 after an hour of use",
-  "r": "179 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50890044",
+  "r": "187 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50890044",
   "u": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
   "x": "",
   "c": [
@@ -1273,7 +2929,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "DeepSeek-v4.1-Flash-1214",
-  "r": "2234 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50889013",
+  "r": "2334 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50889013",
   "u": "https://api-docs.deepseek.com/zh-cn/updates/",
   "x": "",
   "c": [
@@ -1287,7 +2943,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "DeepSeek-v4.1-Flash-1214",
-  "r": "13 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50888718",
+  "r": "14 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50888718",
   "u": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
   "x": "",
   "c": [
@@ -1639,25 +3295,11 @@
   "g": "gh-anthropics/claude-code"
  },
  {
-  "id": "gh-ollama/ollama-v0.40.23",
-  "f": "2026-12-14",
-  "p": "Ollama",
-  "t": "ollama/ollama v0.40.23",
-  "r": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openap",
-  "u": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-  "x": "",
-  "c": [
-   "actualizaciones"
-  ],
-  "d": 3,
-  "g": "gh-ollama/ollama"
- },
- {
   "id": "ghrepo-Shuai-Lin2006/RecallForge",
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "Shuai-Lin2006/RecallForge: Turn course notes into source-linked lessons, practice, mock exams and Anki cards with your own AI agent. 自带 Agent 的大学复习工具。",
-  "r": "Repo nuevo con tema agent-skills; 11 estrellas.",
+  "r": "Repo nuevo con tema agent-skills; 12 estrellas.",
   "u": "https://github.com/Shuai-Lin2006/RecallForge",
   "x": "git clone https://github.com/Shuai-Lin2006/RecallForge.git",
   "c": [
@@ -1683,7 +3325,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "komako-workshop/awesome-tested-design-skills: Awesome Tested Design Skills for Claude Code, Cursor & Codex — 807+ open-source UI, frontend, motion, 3D & video AI design Skills tested sid",
-  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 17 estrellas.",
   "u": "https://github.com/komako-workshop/awesome-tested-design-skills",
   "x": "git clone https://github.com/komako-workshop/awesome-tested-design-skills.git",
   "c": [
@@ -1737,7 +3379,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "Jaksenc/3d-icons: A skill for Claude Code, Codex, and Cursor. Build editable 3D icons, match an existing set, and export transparent images for your app.",
-  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
+  "r": "Repo nuevo con tema agent-skills; 4 estrellas.",
   "u": "https://github.com/Jaksenc/3d-icons",
   "x": "git clone https://github.com/Jaksenc/3d-icons.git",
   "c": [
@@ -1805,7 +3447,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "yijun12138-afk/CityArc-Film-Skill: 一座城，一道弧。只需输入城市或省份名称，AI即可自动创作电影级城市宣传片。灵感源自 Anthropic 品牌宣传片，融合地域文化、弧形构图、场景互动与音乐节奏。Turn any place into a cinematic story through one continuous",
-  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
   "u": "https://github.com/yijun12138-afk/CityArc-Film-Skill",
   "x": "git clone https://github.com/yijun12138-afk/CityArc-Film-Skill.git",
   "c": [
@@ -1833,7 +3475,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "wllzhang/WebsiteGPS: JIT deterministic navigation, self-healing web capability priors, and zero-dependency in-page DOM radar for AI browser agents.",
-  "r": "Repo nuevo con tema agent-skills; 2 estrellas.",
+  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
   "u": "https://github.com/wllzhang/WebsiteGPS",
   "x": "git clone https://github.com/wllzhang/WebsiteGPS.git",
   "c": [
@@ -1928,7 +3570,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "A7s-AI/a7s-builder: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (M",
-  "r": "Repo nuevo con tema claude-code; 123 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 141 estrellas.",
   "u": "https://github.com/A7s-AI/a7s-builder",
   "x": "git clone https://github.com/A7s-AI/a7s-builder.git",
   "c": [
@@ -1957,7 +3599,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "shino369/echan: Live2D desktop avatar and local Japanese TTS voice companion for coding agents (Claude Code, Codex, agy).",
-  "r": "Repo nuevo con tema claude-code; 22 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 28 estrellas.",
   "u": "https://github.com/shino369/echan",
   "x": "git clone https://github.com/shino369/echan.git",
   "c": [
@@ -1971,7 +3613,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "huizhi-ai/Auto-Agent-Monitor: Zero-dependency, local-first web dashboard, CLI, and MCP server for AI coding agent token usage, ROI & cost diagnostics",
-  "r": "Repo nuevo con tema claude-code; 7 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 8 estrellas.",
   "u": "https://github.com/huizhi-ai/Auto-Agent-Monitor",
   "x": "git clone https://github.com/huizhi-ai/Auto-Agent-Monitor.git",
   "c": [
@@ -1985,7 +3627,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "liubf21/trifold: A bootloader for silicon life — orchestrate mainstream local AI agent CLIs on a parallel, traceable task graph.",
-  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 7 estrellas.",
   "u": "https://github.com/liubf21/trifold",
   "x": "git clone https://github.com/liubf21/trifold.git",
   "c": [
@@ -2027,7 +3669,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "tonyzedginidze/svgdiagram: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
-  "r": "Repo nuevo con tema mcp-server; 5 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 9 estrellas.",
   "u": "https://github.com/tonyzedginidze/svgdiagram",
   "x": "git clone https://github.com/tonyzedginidze/svgdiagram.git",
   "c": [
@@ -2069,7 +3711,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "KeerBot/yourlab-cad-viewer: YourLab Robotics CAD Viewer: view STEP, IGES, STL and other 3D CAD files beside the chat in Claude Code. Runs locally, no uploads.",
-  "r": "Repo nuevo con tema claude-code; 4 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
   "u": "https://github.com/KeerBot/yourlab-cad-viewer",
   "x": "git clone https://github.com/KeerBot/yourlab-cad-viewer.git",
   "c": [
@@ -2083,7 +3725,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "evertrustai/claude-hunter: The Complete Bug Bounty & Security Research Skill Arsenal for Claude Code — 208 skills, 16 slash commands across 13 security domains includi",
-  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
   "u": "https://github.com/evertrustai/claude-hunter",
   "x": "git clone https://github.com/evertrustai/claude-hunter.git",
   "c": [
@@ -2195,7 +3837,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "smy383/phone-agent: Let your AI agent (Claude Code, Codex) see and tap your own Android phone over the internet — no adb, no cable, no cloud middleman",
-  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
   "u": "https://github.com/smy383/phone-agent",
   "x": "git clone https://github.com/smy383/phone-agent.git",
   "c": [
@@ -2237,7 +3879,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "Getorquesta/orquesta-mesh: Mesh as code for coding agents: who may ask whom, and the state and git diffs that travel between Claude Code, Codex, Gemini and your own ag",
-  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
   "u": "https://github.com/Getorquesta/orquesta-mesh",
   "x": "git clone https://github.com/Getorquesta/orquesta-mesh.git",
   "c": [
@@ -2279,7 +3921,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "pmoorcraft/google-ads-mcp-server: Google Ads MCP server tutorials for Claude, ChatGPT, Cursor and VS Code: connect a hosted remote MCP with Google sign-in (no Google Cloud pr",
-  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
   "u": "https://github.com/pmoorcraft/google-ads-mcp-server",
   "x": "git clone https://github.com/pmoorcraft/google-ads-mcp-server.git",
   "c": [
@@ -2349,7 +3991,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "remorser58/Picklimation: 핔동화 · 핔쫀쿠 (Picklimation) · 피클(Pickle) 로컬 OpenAI 호환 API, CLI, MCP 서버. Pickle2api and pickle2cli for Chat Completions, Responses and MCP with ",
-  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 14 estrellas.",
   "u": "https://github.com/remorser58/Picklimation",
   "x": "git clone https://github.com/remorser58/Picklimation.git",
   "c": [
@@ -2391,7 +4033,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "theogchallenger/neuro: The Zero-Token MCP Memory Server for AI Agents. 0 LLM tokens for memory, 99.96% fewer prompt tokens, CPU-only.",
-  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 23 estrellas.",
   "u": "https://github.com/theogchallenger/neuro",
   "x": "git clone https://github.com/theogchallenger/neuro.git",
   "c": [
@@ -2419,7 +4061,7 @@
   "f": "2026-12-14",
   "p": "GitHub (repo nuevo)",
   "t": "kks2385/codex-app-bridge: Zero-dependency Antigravity plugin bridging local OpenAI Codex via official codex app-server — native background runs, Desktop App thread sy",
-  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
   "u": "https://github.com/kks2385/codex-app-bridge",
   "x": "git clone https://github.com/kks2385/codex-app-bridge.git",
   "c": [
@@ -2446,7 +4088,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "LLM Memory Calculator",
-  "r": "131 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50891904",
+  "r": "159 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50891904",
   "u": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
   "x": "",
   "c": [
@@ -2460,7 +4102,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
-  "r": "32 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50890109",
+  "r": "34 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50890109",
   "u": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
   "x": "",
   "c": [
@@ -2473,7 +4115,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "Ask HN: Why is there no open, agent-native phone OS yet?",
-  "r": "9 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50889455",
+  "r": "11 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50889455",
   "u": "https://news.ycombinator.com/item?id=50889455",
   "x": "",
   "c": [
@@ -2499,7 +4141,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "Gemini Agent",
-  "r": "566 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50893169",
+  "r": "625 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50893169",
   "u": "https://gemini.google/overview/agent/",
   "x": "",
   "c": [
@@ -2526,7 +4168,7 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-  "r": "117 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50892628",
+  "r": "126 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50892628",
   "u": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
   "x": "",
   "c": [
@@ -2553,11 +4195,347 @@
   "f": "2026-12-14",
   "p": "Hacker News",
   "t": "3M open-weight models, and what's inside one",
-  "r": "78 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50893372",
+  "r": "89 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50893372",
   "u": "https://ngrok.com/blog/open-weight-models",
   "x": "",
   "c": [
    "local"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-nativejie/pixel-stack-skill",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "nativejie/pixel-stack-skill: 一句话让 AI 做一台能 360° 转的像素车，出 16 方向精灵图 | Agent skill: one sentence (or an OBJ/GLB model) → rotatable pixel-art object, 16-direction sprite sheet",
+  "r": "Repo nuevo con tema claude-code; 7 estrellas.",
+  "u": "https://github.com/nativejie/pixel-stack-skill",
+  "x": "git clone https://github.com/nativejie/pixel-stack-skill.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-nexu-io/opentv",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "nexu-io/opentv: 🎬 Open-source, local-first LibTV & Higgsfield alternative — AI video, short drama & motion comic studio. 🤖 22 BYOA agents (Codex, Claude Cod",
+  "r": "Repo nuevo con tema claude-code; 6 estrellas.",
+  "u": "https://github.com/nexu-io/opentv",
+  "x": "git clone https://github.com/nexu-io/opentv.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-thedevlabs-io/TDL-skills",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "thedevlabs-io/TDL-skills: Agent skills, subagents, hooks and Claude Code config from thedevlabs.io. Works in Claude Code, Codex, Gemini CLI, Cursor and more.",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/thedevlabs-io/TDL-skills",
+  "x": "git clone https://github.com/thedevlabs-io/TDL-skills.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-WakeCC/video-replication-1to1-skill",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "WakeCC/video-replication-1to1-skill: Agent skill for 1:1 short-video replication: measure hard numbers, lock first frame, tier templates, keep outfit and music. 一句话复刻爆款短视频。",
+  "r": "Repo nuevo con tema claude-code; 4 estrellas.",
+  "u": "https://github.com/WakeCC/video-replication-1to1-skill",
+  "x": "git clone https://github.com/WakeCC/video-replication-1to1-skill.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-dunredify/Live2D-Rigging-Skill",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "dunredify/Live2D-Rigging-Skill: Live2D 角色建模与返修 Skill。让 AI 助手从立绘开始拆件、补画、制作分层 PSD，或根据「转头时不像原来」「刘海像纸片」这样的反馈调整绑定和物理参数，用同一动作对比修改前后。支持 VTube Studio 交付检查。",
+  "r": "Repo nuevo con tema agent-skills; 3 estrellas.",
+  "u": "https://github.com/dunredify/Live2D-Rigging-Skill",
+  "x": "git clone https://github.com/dunredify/Live2D-Rigging-Skill.git",
+  "c": [
+   "skills"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-woshiniudunisaac/china-ai-creator-skills",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "woshiniudunisaac/china-ai-creator-skills: 中国一线 AI 创业者与科技创作者思维操作系统合集（陈冕 / 闫俊杰 / 影视飓风 Tim）· Built with nuwa-skill standard 6-route research & blind validation",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/woshiniudunisaac/china-ai-creator-skills",
+  "x": "git clone https://github.com/woshiniudunisaac/china-ai-creator-skills.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-Mohit-webber/glass-ui",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "Mohit-webber/glass-ui: Anti-AI-Slop AI agent skill for Claude Code, Cursor, Antigravity & Codex — strips generic AI UI clichés and builds product-authentic website",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/Mohit-webber/glass-ui",
+  "x": "git clone https://github.com/Mohit-webber/glass-ui.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-0xBreadguy/onefold",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "0xBreadguy/onefold: One preferences and identity layer for every AI harness. Fan your CLAUDE.md and AGENTS.md rules out across Claude Code, Codex, OpenCode, Ant",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/0xBreadguy/onefold",
+  "x": "git clone https://github.com/0xBreadguy/onefold.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-logicscooking/grok-hedge-fund",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "logicscooking/grok-hedge-fund: Your own AI hedge fund run by Grok: an analyst team, a bull vs bear committee, a risk manager and a portfolio manager. Backtests and paper t",
+  "r": "Repo nuevo con tema claude-code; 5 estrellas.",
+  "u": "https://github.com/logicscooking/grok-hedge-fund",
+  "x": "git clone https://github.com/logicscooking/grok-hedge-fund.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-2497436958-code/TokenMeter",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "2497436958-code/TokenMeter: Local-first, multi-device AI token & cost analytics desktop app (Electron + React + Node SQLite)",
+  "r": "Repo nuevo con tema claude-code; 3 estrellas.",
+  "u": "https://github.com/2497436958-code/TokenMeter",
+  "x": "git clone https://github.com/2497436958-code/TokenMeter.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-GarGarfie/ProxyProtect-Claude",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "GarGarfie/ProxyProtect-Claude: Windows 11 x64 的 Claude Desktop 与 Claude Code / CLI 网络诊断与 WFP 代理保护工具，支持 v2rayN、Clash / Mihomo、sing-box、通用本地代理与 VPN 虚拟网卡。",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/GarGarfie/ProxyProtect-Claude",
+  "x": "git clone https://github.com/GarGarfie/ProxyProtect-Claude.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-realchendahuang/cleanyourdroid",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "realchendahuang/cleanyourdroid: AI-Native rootless ADB optimizer & local companion studio for any Android phone, foldable, tablet, or TV — 100% reversible, 314 curated pack",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/realchendahuang/cleanyourdroid",
+  "x": "git clone https://github.com/realchendahuang/cleanyourdroid.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-DanielKillenberger/chnl",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "DanielKillenberger/chnl: chnl.dev — Direct P2P post-quantum encrypted channels & rooms (2–16 agents) across machines and companies over MCP, with local secret-firewa",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/DanielKillenberger/chnl",
+  "x": "git clone https://github.com/DanielKillenberger/chnl.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-msadegh/any-agent-gui",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "msadegh/any-agent-gui: One desktop-class GUI for AI coding agents (Claude Code, Codex, Antigravity, ZCode, ACP agents), in Persian (RTL) and English. Built on clau",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/msadegh/any-agent-gui",
+  "x": "git clone https://github.com/msadegh/any-agent-gui.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ModelMancerHQ/ModelMancer",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "ModelMancerHQ/ModelMancer: Free Claude Code plugin that picks the model and effort for every task and helper agent: best quality at the lowest cost, learning from your",
+  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
+  "u": "https://github.com/ModelMancerHQ/ModelMancer",
+  "x": "git clone https://github.com/ModelMancerHQ/ModelMancer.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-ZSeven-W/craft-flow",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome ex",
+  "r": "Repo nuevo con tema mcp-server; 26 estrellas.",
+  "u": "https://github.com/ZSeven-W/craft-flow",
+  "x": "git clone https://github.com/ZSeven-W/craft-flow.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-asugan/aseprite-mcp-rust",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "asugan/aseprite-mcp-rust: MCP server that lets AI agents draw, animate and export pixel art with Aseprite: 144 tools in a single Rust executable.",
+  "r": "Repo nuevo con tema mcp-server; 17 estrellas.",
+  "u": "https://github.com/asugan/aseprite-mcp-rust",
+  "x": "git clone https://github.com/asugan/aseprite-mcp-rust.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-x3r081/antigravity-computer-use",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "x3r081/antigravity-computer-use: Your open source alternative to Skydive - For Antigravity",
+  "r": "Repo nuevo con tema mcp-server; 3 estrellas.",
+  "u": "https://github.com/x3r081/antigravity-computer-use",
+  "x": "git clone https://github.com/x3r081/antigravity-computer-use.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-anlduzgun/tts-takes",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "anlduzgun/tts-takes: A local-first audio notebook for open-source TTS (Kokoro, Chatterbox, Piper, Qwen3-TTS) and MCP agents. Compare takes by ear, leave timed no",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/anlduzgun/tts-takes",
+  "x": "git clone https://github.com/anlduzgun/tts-takes.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "ghrepo-svitkovsergey/pobpoe2mcp",
+  "f": "2026-12-14",
+  "p": "GitHub (repo nuevo)",
+  "t": "svitkovsergey/pobpoe2mcp: PoB (POE 2) MCP and skill for build draft",
+  "r": "Repo nuevo con tema mcp-server; 2 estrellas.",
+  "u": "https://github.com/svitkovsergey/pobpoe2mcp",
+  "x": "git clone https://github.com/svitkovsergey/pobpoe2mcp.git",
+  "c": [
+   "skills",
+   "agentes"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hf-nvidia/Qwen4-35B-A3B-NVFP4",
+  "f": "2026-12-14",
+  "p": "nvidia",
+  "t": "Hugging Face: nvidia/Qwen4-35B-A3B-NVFP4",
+  "r": "60 likes; 7 descargas.",
+  "u": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+  "x": "huggingface-cli download nvidia/Qwen4-35B-A3B-NVFP4",
+  "c": [
+   "modelos",
+   "local"
+  ],
+  "d": 3
+ },
+ {
+  "id": "hf-unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "f": "2026-12-14",
+  "p": "unsloth",
+  "t": "Hugging Face: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "r": "282 likes; 32508 descargas.",
+  "u": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "x": "huggingface-cli download unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "c": [
+   "modelos",
+   "local"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "hf-OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "f": "2026-12-14",
+  "p": "OpenUncensored",
+  "t": "Hugging Face: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "r": "409 likes; 1966 descargas.",
+  "u": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "x": "huggingface-cli download OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "c": [
+   "modelos",
+   "local"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "hn-50895079",
+  "f": "2026-12-14",
+  "p": "Hacker News",
+  "t": "Panel: Emacs, LLMs, and Free Software",
+  "r": "10 puntos en HN. Comentarios: https://news.ycombinator.com/item?id=50895079",
+  "u": "https://emacsconf.org/2026/talks/llms/",
+  "x": "",
+  "c": [
+   "actualizaciones"
   ],
   "d": 3
  },
@@ -5560,7 +7538,7 @@
   "f": "2026-12-12",
   "p": "deepseek-ai",
   "t": "Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "r": "2567 likes; 22018 descargas.",
+  "r": "2959 likes; 22018 descargas.",
   "u": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "x": "huggingface-cli download deepseek-ai/DeepSeek-V4.1-Flash-1214",
   "c": [
@@ -5743,20 +7721,6 @@
   "r": "Repo nuevo con tema claude-code; 2 estrellas.",
   "u": "https://github.com/nicolasrandy086-cyber/daily-briefing",
   "x": "git clone https://github.com/nicolasrandy086-cyber/daily-briefing.git",
-  "c": [
-   "skills",
-   "agentes"
-  ],
-  "d": 3
- },
- {
-  "id": "ghrepo-IBIT-SL/ibit-sl-devpack",
-  "f": "2026-12-11",
-  "p": "GitHub (repo nuevo)",
-  "t": "IBIT-SL/ibit-sl-devpack: One install for developers: a task router, the IBIT SL handmade UI design system, a Cloudflare security test and helper skills, plus 56 more",
-  "r": "Repo nuevo con tema claude-code; 2 estrellas.",
-  "u": "https://github.com/IBIT-SL/ibit-sl-devpack",
-  "x": "git clone https://github.com/IBIT-SL/ibit-sl-devpack.git",
   "c": [
    "skills",
    "agentes"
@@ -7224,7 +9188,7 @@
   "f": "2026-12-11",
   "p": "ACE-Music",
   "t": "Hugging Face: ACE-Music/ACE-Music-V1-Flash",
-  "r": "795 likes; 6745 descargas.",
+  "r": "898 likes; 6745 descargas.",
   "u": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
   "x": "huggingface-cli download ACE-Music/ACE-Music-V1-Flash",
   "c": [
@@ -9729,7 +11693,7 @@
   "f": "2026-12-10",
   "p": "SteelmanLabs",
   "t": "Hugging Face: SteelmanLabs/Dexter-1-0.8B",
-  "r": "427 likes; 1572 descargas.",
+  "r": "511 likes; 1572 descargas.",
   "u": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
   "x": "huggingface-cli download SteelmanLabs/Dexter-1-0.8B",
   "c": [
@@ -11575,9 +13539,24 @@
   "f": "2026-12-09",
   "p": "thinkingmachines",
   "t": "Hugging Face: thinkingmachines/Inkling-2-Mini-Base",
-  "r": "400 likes; 5783 descargas.",
+  "r": "466 likes; 5783 descargas.",
   "u": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
   "x": "huggingface-cli download thinkingmachines/Inkling-2-Mini-Base",
+  "c": [
+   "modelos",
+   "local"
+  ],
+  "d": 3,
+  "al": 1
+ },
+ {
+  "id": "hf-huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+  "f": "2026-12-09",
+  "p": "huihui-ai",
+  "t": "Hugging Face: huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+  "r": "487 likes; 1655161 descargas.",
+  "u": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+  "x": "huggingface-cli download huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
   "c": [
    "modelos",
    "local"
@@ -13211,7 +15190,7 @@
   "f": "2026-12-08",
   "p": "Nanbeige",
   "t": "Hugging Face: Nanbeige/Nanbeige4.3-3B",
-  "r": "1546 likes; 14787 descargas.",
+  "r": "1610 likes; 14787 descargas.",
   "u": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
   "x": "huggingface-cli download Nanbeige/Nanbeige4.3-3B",
   "c": [
@@ -13240,7 +15219,7 @@
   "f": "2026-12-08",
   "p": "Cloudflare",
   "t": "Hugging Face: Cloudflare/clef-2",
-  "r": "358 likes; 2170 descargas.",
+  "r": "420 likes; 2170 descargas.",
   "u": "https://huggingface.co/Cloudflare/clef-2",
   "x": "huggingface-cli download Cloudflare/clef-2",
   "c": [
@@ -14649,7 +16628,7 @@
   "f": "2026-12-07",
   "p": "google",
   "t": "Hugging Face: google/magenta-realtime-3",
-  "r": "550 likes; 19452 descargas.",
+  "r": "601 likes; 19452 descargas.",
   "u": "https://huggingface.co/google/magenta-realtime-3",
   "x": "huggingface-cli download google/magenta-realtime-3",
   "c": [
@@ -14664,7 +16643,7 @@
   "f": "2026-12-07",
   "p": "sergiogmn",
   "t": "Hugging Face: sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-  "r": "555 likes; 1241772 descargas.",
+  "r": "607 likes; 1241772 descargas.",
   "u": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
   "x": "huggingface-cli download sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
   "c": [
@@ -15124,7 +17103,7 @@
   "f": "2026-12-07",
   "p": "ideogram-ai",
   "t": "Hugging Face: ideogram-ai/Ideogram-4.6-dev-Comfy",
-  "r": "983 likes; 384341 descargas.",
+  "r": "1067 likes; 384341 descargas.",
   "u": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
   "x": "huggingface-cli download ideogram-ai/Ideogram-4.6-dev-Comfy",
   "c": [
@@ -15139,7 +17118,7 @@
   "f": "2026-12-07",
   "p": "ukisai",
   "t": "Hugging Face: ukisai/Swift-Qwen4-35B-A3B",
-  "r": "528 likes; 4050 descargas.",
+  "r": "590 likes; 4050 descargas.",
   "u": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
   "x": "huggingface-cli download ukisai/Swift-Qwen4-35B-A3B",
   "c": [
@@ -18187,7 +20166,7 @@
   "f": "2026-12-05",
   "p": "ISTA-DASLab",
   "t": "Hugging Face: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "r": "2220 likes; 4766974 descargas.",
+  "r": "2300 likes; 4766974 descargas.",
   "u": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "x": "huggingface-cli download ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "c": [
@@ -18685,7 +20664,7 @@
   "f": "2026-12-05",
   "p": "shinmegamiboson",
   "t": "Hugging Face: shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-  "r": "363 likes; 107592 descargas.",
+  "r": "422 likes; 107592 descargas.",
   "u": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
   "x": "huggingface-cli download shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
   "c": [
@@ -19802,7 +21781,7 @@
   "f": "2026-12-04",
   "p": "AtomicChat",
   "t": "Hugging Face: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-  "r": "3733 likes; 12116254 descargas.",
+  "r": "3891 likes; 12116254 descargas.",
   "u": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "x": "huggingface-cli download AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
   "c": [
@@ -20022,7 +22001,7 @@
   "f": "2026-12-04",
   "p": "CohereLabs",
   "t": "Hugging Face: CohereLabs/cohere-transcribe-2.0",
-  "r": "1066 likes; 33259 descargas.",
+  "r": "1110 likes; 33259 descargas.",
   "u": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
   "x": "huggingface-cli download CohereLabs/cohere-transcribe-2.0",
   "c": [
@@ -20052,7 +22031,7 @@
   "f": "2026-12-04",
   "p": "SC117",
   "t": "Hugging Face: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-  "r": "1258 likes; 6740275 descargas.",
+  "r": "1330 likes; 6740275 descargas.",
   "u": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
   "x": "huggingface-cli download SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
   "c": [
@@ -20082,7 +22061,7 @@
   "f": "2026-12-04",
   "p": "strata-engine",
   "t": "Hugging Face: strata-engine/Qwen4-35B-A3B-Strata",
-  "r": "1098 likes; 2022576 descargas.",
+  "r": "1154 likes; 2022576 descargas.",
   "u": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
   "x": "huggingface-cli download strata-engine/Qwen4-35B-A3B-Strata",
   "c": [
@@ -20112,7 +22091,7 @@
   "f": "2026-12-04",
   "p": "jesdga",
   "t": "Hugging Face: jesdga/Qwen4-35B-A3B-Basalt",
-  "r": "833 likes; 4162992 descargas.",
+  "r": "881 likes; 4162992 descargas.",
   "u": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
   "x": "huggingface-cli download jesdga/Qwen4-35B-A3B-Basalt",
   "c": [
@@ -21458,7 +23437,7 @@
   "f": "2026-12-03",
   "p": "Qwen",
   "t": "Hugging Face: Qwen/Qwen4-35B-A3B",
-  "r": "9778 likes; 331870 descargas.",
+  "r": "9996 likes; 331870 descargas.",
   "u": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
   "x": "huggingface-cli download Qwen/Qwen4-35B-A3B",
   "c": [
@@ -21954,7 +23933,7 @@
   "f": "2026-12-03",
   "p": "unsloth",
   "t": "Hugging Face: unsloth/Qwen4-35B-A3B-GGUF",
-  "r": "3936 likes; 31858394 descargas.",
+  "r": "4060 likes; 31858394 descargas.",
   "u": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
   "x": "huggingface-cli download unsloth/Qwen4-35B-A3B-GGUF",
   "c": [
@@ -24124,7 +26103,7 @@
   "f": "2026-12-02",
   "p": "facebook",
   "t": "Hugging Face: facebook/universal-brain-base",
-  "r": "459 likes; 44496 descargas.",
+  "r": "505 likes; 44496 descargas.",
   "u": "https://huggingface.co/facebook/universal-brain-base",
   "x": "huggingface-cli download facebook/universal-brain-base",
   "c": [

@@ -250,3 +250,14 @@
 2026-12-15  Hacker News: GPT-6.3 Astra is a beast at video creation and 3D modeling  https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 2026-12-14  Hacker News: Gemini Agent  https://gemini.google/overview/agent/
 2026-12-14  Hacker News: Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets  https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/
+2026-12-15  google: Nuevo en OpenRouter: Google: Lyria 4  https://openrouter.ai/google/lyria-4
+2026-12-15  juice: Nuevo en OpenRouter: MagicPath: Juice 1  https://openrouter.ai/juice/juice-1
+2026-12-15  qwen: Nuevo en OpenRouter: Qwen: Qwen3.8 Flash Next  https://openrouter.ai/qwen/qwen3.8-flash-next
+2026-12-15  GitHub (repo nuevo): CharlieDreemur/Anyone3D: A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.  https://github.com/CharlieDreemur/Anyone3D
+2026-12-14  unsloth: Hugging Face: unsloth/DeepSeek-V4.1-Flash-1214-GGUF  https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF
+2026-12-14  OpenUncensored: Hugging Face: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored  https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored
+2026-12-09  huihui-ai: Hugging Face: huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF  https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF
+2026-12-15  Google: How Gemini 4 is helping scientists accelerate their research  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+2026-12-15  Hacker News: Go Contributions in the LLM Era  https://go.dev/blog/llm-era
+2026-12-15  Hacker News: Gemini Decision 2  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+2026-12-16  Hacker News: We call upon Congress to protect open source and open-weight A.I.  https://openintelligence.foundation/protect-open-models/
