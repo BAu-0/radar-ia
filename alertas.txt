@@ -270,3 +270,7 @@
 2026-12-16  Google: Advancing frontier cyber defense with Gemini Titanium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 2026-12-16  Hacker News: Gemini Titanium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 2026-12-16  Hacker News: New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index  https://twitter.com/ArtificialAnlys/status/2133008110524805444
+2026-12-16  LoyalAI: Hugging Face: LoyalAI/loyal-6gb  https://huggingface.co/LoyalAI/loyal-6gb
+2026-12-08  banyohavlusu23: Hugging Face: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF  https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF
+2026-12-16  Hacker News: Further theorems beyond the 41 dropped by Alpöge–Anon–Claude  https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
+2026-12-16  Hacker News: Gemini Live 1 and Gemini Live Duplex 1  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
