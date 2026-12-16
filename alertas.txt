@@ -261,3 +261,12 @@
 2026-12-15  Hacker News: Go Contributions in the LLM Era  https://go.dev/blog/llm-era
 2026-12-15  Hacker News: Gemini Decision 2  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
 2026-12-16  Hacker News: We call upon Congress to protect open source and open-weight A.I.  https://openintelligence.foundation/protect-open-models/
+2026-12-16  GitHub (repo nuevo): TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.  https://github.com/TiElixir/blender-anything
+2026-12-15  GitHub (repo nuevo): icodehq/icode-dive: Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI  https://github.com/icodehq/icode-dive
+2026-12-16  GitHub (repo nuevo): TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.  https://github.com/TiElixir/blender-anything
+2026-12-16  GitHub (repo nuevo): phannho1232/bct-compliance: Skill AI chuẩn hóa website TMĐT Việt Nam theo NĐ 248/2026: 8 trang chính sách theo cổng online.gov.vn, footer pháp nhân, xuất PDF hồ sơ, xác  https://github.com/phannho1232/bct-compliance
+2026-12-14  AtomicChat: Hugging Face: AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF  https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF
+2026-12-11  fishaudio: Hugging Face: fishaudio/realtime1-mini-thinker  https://huggingface.co/fishaudio/realtime1-mini-thinker
+2026-12-16  Google: Advancing frontier cyber defense with Gemini Titanium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+2026-12-16  Hacker News: Gemini Titanium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+2026-12-16  Hacker News: New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index  https://twitter.com/ArtificialAnlys/status/2133008110524805444
