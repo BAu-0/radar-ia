@@ -276,3 +276,7 @@
 2026-12-16  Hacker News: Gemini Live 1 and Gemini Live Duplex 1  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
 2026-12-16  GitHub (repo nuevo): xuliang2024/lowb: AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API   https://github.com/xuliang2024/lowb
 2026-12-16  Hacker News: I don't want your goddamn Claude output  https://news.ycombinator.com/item?id=50927814
+2026-12-15  GitHub (repo nuevo): n4wmachine/creator-distill: Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.  https://github.com/n4wmachine/creator-distill
+2026-12-15  GitHub (repo nuevo): n4wmachine/creator-distill: Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.  https://github.com/n4wmachine/creator-distill
+2026-12-11  ukisai: Hugging Face: ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF  https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-04  Sandflow: Hugging Face: Sandflow/dust-research-v1-9b  https://huggingface.co/Sandflow/dust-research-v1-9b
