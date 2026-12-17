@@ -280,3 +280,10 @@
 2026-12-15  GitHub (repo nuevo): n4wmachine/creator-distill: Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.  https://github.com/n4wmachine/creator-distill
 2026-12-11  ukisai: Hugging Face: ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF  https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF
 2026-12-04  Sandflow: Hugging Face: Sandflow/dust-research-v1-9b  https://huggingface.co/Sandflow/dust-research-v1-9b
+2026-12-17  mistralai: Nuevo en OpenRouter: Mistral: Mistral 5 Flash  https://openrouter.ai/mistralai/mistral-5-flash
+2026-12-17  mistralai: Nuevo en OpenRouter: Mistral: Mistral 5 Nano  https://openrouter.ai/mistralai/mistral-5-nano
+2026-12-16  GitHub (repo nuevo): DeadInternetStudios/dead-internet-skills: Skills from Dead Internet Studios. Each skill lives in its own repository.  https://github.com/DeadInternetStudios/dead-internet-skills
+2026-12-15  GitHub (repo nuevo): UcheKulkarni94/cinema-4d-2025: Cinema 4D 2025 is 3D modeling and animation software used by motion designers to build scenes and render them for film and broadcast.  https://github.com/UcheKulkarni94/cinema-4d-2025
+2026-12-17  GitHub (repo nuevo): vbc-official/vn-tmdt-compliance: VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-  https://github.com/vbc-official/vn-tmdt-compliance
+2026-12-16  GitHub (repo nuevo): DeadInternetStudios/dead-internet-skills: Skills from Dead Internet Studios. Each skill lives in its own repository.  https://github.com/DeadInternetStudios/dead-internet-skills
+2026-12-10  ego-ai: Hugging Face: ego-ai/Gemma-4-31B-Persona-Voice-GGUF  https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF
