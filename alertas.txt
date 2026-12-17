@@ -287,3 +287,7 @@
 2026-12-17  GitHub (repo nuevo): vbc-official/vn-tmdt-compliance: VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-  https://github.com/vbc-official/vn-tmdt-compliance
 2026-12-16  GitHub (repo nuevo): DeadInternetStudios/dead-internet-skills: Skills from Dead Internet Studios. Each skill lives in its own repository.  https://github.com/DeadInternetStudios/dead-internet-skills
 2026-12-10  ego-ai: Hugging Face: ego-ai/Gemma-4-31B-Persona-Voice-GGUF  https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF
+2026-12-17  Google: Introducing EmbeddingGemma for Biomedicine  https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+2026-12-17  Hacker News: Claude Conjectures  https://www.anthropic.com/conjectures
+2026-12-17  Hacker News: Google suspended our whole GCP project on a suspected Gemini terms violation  https://canarics.com/blog/google-suspended-our-gcp-project
+2026-12-17  Hacker News: Mistral 5 Nano and Flash  https://mistral.ai/news/mistral-5/
