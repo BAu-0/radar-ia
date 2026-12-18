@@ -291,3 +291,4 @@
 2026-12-17  Hacker News: Claude Conjectures  https://www.anthropic.com/conjectures
 2026-12-17  Hacker News: Google suspended our whole GCP project on a suspected Gemini terms violation  https://canarics.com/blog/google-suspended-our-gcp-project
 2026-12-17  Hacker News: Mistral 5 Nano and Flash  https://mistral.ai/news/mistral-5/
+2026-12-17  GitHub (repo nuevo): web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-  https://github.com/web-casa/divemakeup
