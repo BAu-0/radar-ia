@@ -295,3 +295,6 @@
 2026-12-14  apple: Hugging Face: apple/FLiTo  https://huggingface.co/apple/FLiTo
 2026-12-17  GitHub (repo nuevo): papirrikofer-tech/FigmaDesing-Desktop-PC: A creative library of free UI kits, design templates, reusable components, and resources for modern digital creators. 🎨  https://github.com/papirrikofer-tech/FigmaDesing-Desktop-PC
 2026-12-18  OpenAI: Introducing GPT-Live-1.2 with full-duplex video  https://openai.com/index/introducing-gpt-live-1-2
+2026-12-18  ~google: Nuevo en OpenRouter: Google: Gemini Helium Latest  https://openrouter.ai/~google/gemini-helium-latest
+2026-12-18  google: Nuevo en OpenRouter: Google: Gemini Helium  https://openrouter.ai/google/gemini-helium
+2026-12-18  Hacker News: Gemini Helium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
