@@ -300,3 +300,5 @@
 2026-12-18  Hacker News: Gemini Helium  https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 2026-12-10  meta-models: Hugging Face: meta-models/Muse-Glimmer-1.5-30B  https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
 2026-12-16  naklecha: Hugging Face: naklecha/caramel-2  https://huggingface.co/naklecha/caramel-2
+2026-12-19  prime-intellect: Nuevo en OpenRouter: Prime Intellect: INTELLECT-4  https://openrouter.ai/prime-intellect/intellect-4
+2026-12-18  meta: Nuevo en OpenRouter: Meta: Muse Glimmer 1.5  https://openrouter.ai/meta/muse-glimmer-1.5
