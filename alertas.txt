@@ -307,3 +307,4 @@
 2026-12-19  Hacker News: MIT + NO CLAUDE License (MITNC-1.0)  https://github.com/the-shop/mitnc
 2026-12-18  unsloth: Hugging Face: unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF  https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF
 2026-12-19  Hacker News: Cancel Claude and Keep AI Research Open  https://dumpclaude.com/
+2026-12-19  Hacker News: Don't pay Claude API rates  https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
