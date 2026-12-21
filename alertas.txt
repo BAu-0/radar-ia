@@ -313,3 +313,8 @@
 2026-12-19  GitHub (repo nuevo): vreauestimare/vreauestimare-mcp: VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on VreauEstimare.ro and clai  https://github.com/vreauestimare/vreauestimare-mcp
 2026-12-10  meta-models: Hugging Face: meta-models/Muse-Glimmer-1.5-30B-GGUF  https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF
 2026-12-17  jesdga: Hugging Face: jesdga/Mistral-5-Nano-Basalt  https://huggingface.co/jesdga/Mistral-5-Nano-Basalt
+2026-12-21  Vercel: vercel-labs/skills v1.12.1  https://github.com/vercel-labs/skills/releases/tag/v1.12.1
+2026-12-21  Vercel: vercel-labs/skills v1.12.0  https://github.com/vercel-labs/skills/releases/tag/v1.12.0
+2026-12-21  Hacker News: Anthropic to block Claude from being used to pretrain new AI models  https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+2026-12-21  Hacker News: EY study: 58% employees say checking the output of AI agents takes more effort  https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+2026-12-21  Hacker News: OpenAI halts AI experiment after agents begin pursuing own goals  https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
