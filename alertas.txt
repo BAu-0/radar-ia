@@ -1226,3 +1226,4 @@
 2026-12-23  Hacker News: Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB  https://github.com/erfanzar/inferrex
 2026-12-23  Hacker News: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails  https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
 2026-12-23  Hacker News: Ask HN: What is your experience with DeepSeek harness?  https://news.ycombinator.com/item?id=51021542
+2026-12-22  GitHub (repo nuevo): manurueda/dardo: Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model   https://github.com/manurueda/dardo
