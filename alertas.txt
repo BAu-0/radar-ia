@@ -1222,3 +1222,7 @@
 2026-12-23  Hacker News: Tell HN: Claude Is Stopping My Everything  https://news.ycombinator.com/item?id=51019938
 2026-12-23  Hacker News: Moonshot Kimi 3.2 Flash  https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
 2026-12-23  Hacker News: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems  https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+2026-12-10  meta-models: Hugging Face: meta-models/Muse-Glimmer-1.5-30B-NVFP4  https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4
+2026-12-23  Hacker News: Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB  https://github.com/erfanzar/inferrex
+2026-12-23  Hacker News: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails  https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+2026-12-23  Hacker News: Ask HN: What is your experience with DeepSeek harness?  https://news.ycombinator.com/item?id=51021542
