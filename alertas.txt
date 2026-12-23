@@ -1216,3 +1216,9 @@
 2026-12-22  Hacker News: Mistral Discovery: Frontier AI in the hands of scientists  https://mistral.ai/news/mistral-discovery/
 2026-12-22  Hacker News: Google got Gemini back to the frontier  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
 2026-12-23  Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data  https://news.ycombinator.com/item?id=51016411
+2026-12-22  GitHub (repo nuevo): nyosegawa/muse-talk: Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, Español)  https://github.com/nyosegawa/muse-talk
+2026-12-22  GitHub (repo nuevo): enhengX/krita-relay: KritaRelay lets AI agents like Codex and Claude Code inspect the canvas, edit layers and export images in Krita 5 on macOS.  https://github.com/enhengX/krita-relay
+2026-12-22  GitHub (repo nuevo): enhengX/krita-relay: KritaRelay lets AI agents like Codex and Claude Code inspect the canvas, edit layers and export images in Krita 5 on macOS.  https://github.com/enhengX/krita-relay
+2026-12-23  Hacker News: Tell HN: Claude Is Stopping My Everything  https://news.ycombinator.com/item?id=51019938
+2026-12-23  Hacker News: Moonshot Kimi 3.2 Flash  https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+2026-12-23  Hacker News: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems  https://metr.org/blog/2026-12-22-anthropic-control-assessment/
