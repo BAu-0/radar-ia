@@ -1227,3 +1227,6 @@
 2026-12-23  Hacker News: Claude 5.6 kills guaranteed JSON outputs and bills you when it fails  https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
 2026-12-23  Hacker News: Ask HN: What is your experience with DeepSeek harness?  https://news.ycombinator.com/item?id=51021542
 2026-12-22  GitHub (repo nuevo): manurueda/dardo: Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model   https://github.com/manurueda/dardo
+2026-12-23  GitHub (repo nuevo): aminulzisan/kinetic-reel-editor: AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motio  https://github.com/aminulzisan/kinetic-reel-editor
+2026-12-23  GitHub (repo nuevo): aminulzisan/kinetic-reel-editor: AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motio  https://github.com/aminulzisan/kinetic-reel-editor
+2026-12-10  facebook: Hugging Face: facebook/ActionMeshV2  https://huggingface.co/facebook/ActionMeshV2
