@@ -1230,3 +1230,9 @@
 2026-12-23  GitHub (repo nuevo): aminulzisan/kinetic-reel-editor: AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motio  https://github.com/aminulzisan/kinetic-reel-editor
 2026-12-23  GitHub (repo nuevo): aminulzisan/kinetic-reel-editor: AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motio  https://github.com/aminulzisan/kinetic-reel-editor
 2026-12-10  facebook: Hugging Face: facebook/ActionMeshV2  https://huggingface.co/facebook/ActionMeshV2
+2026-12-24  tencent: Nuevo en OpenRouter: Tencent: Hy4.1 flash  https://openrouter.ai/tencent/hy4.1-flash
+2026-12-23  GitHub (repo nuevo): CaoGongce02/insight-research-skills: 见地｜我用 Claude Code 和 Codex 做科研的七个 Skills。  https://github.com/CaoGongce02/insight-research-skills
+2026-12-23  GitHub (repo nuevo): CaoGongce02/insight-research-skills: 见地｜我用 Claude Code 和 Codex 做科研的七个 Skills。  https://github.com/CaoGongce02/insight-research-skills
+2026-12-24  GitHub (repo nuevo): ABurakk/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.  https://github.com/ABurakk/paywall-expert
+2026-12-22  tencent: Hugging Face: tencent/Hy4.1-flash  https://huggingface.co/tencent/Hy4.1-flash
+2026-12-22  Hacker News: Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)  https://github.com/thom-heinrich/piratecontextprotocol
