@@ -1236,3 +1236,4 @@
 2026-12-24  GitHub (repo nuevo): ABurakk/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.  https://github.com/ABurakk/paywall-expert
 2026-12-22  tencent: Hugging Face: tencent/Hy4.1-flash  https://huggingface.co/tencent/Hy4.1-flash
 2026-12-22  Hacker News: Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)  https://github.com/thom-heinrich/piratecontextprotocol
+2026-12-23  FermionResearch: Hugging Face: FermionResearch/Neutrino-2  https://huggingface.co/FermionResearch/Neutrino-2
