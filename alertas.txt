@@ -1241,3 +1241,5 @@
 2026-12-24  GitHub (repo nuevo): Barrierpacut/vibe-audit: Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Clau  https://github.com/Barrierpacut/vibe-audit
 2026-12-24  GitHub (repo nuevo): Abomination81/magic-scraper: A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields a  https://github.com/Abomination81/magic-scraper
 2026-12-22  ISTA-DASLab: Hugging Face: ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF  https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF
+2026-12-25  moonshotai: Nuevo en OpenRouter: MoonshotAI: Kimi K3.2 Flash  https://openrouter.ai/moonshotai/kimi-k3.2-flash
+2026-12-15  neuphonic: Hugging Face: neuphonic/neutts-mini-1  https://huggingface.co/neuphonic/neutts-mini-1
