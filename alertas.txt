@@ -1243,3 +1243,8 @@
 2026-12-22  ISTA-DASLab: Hugging Face: ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF  https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF
 2026-12-25  moonshotai: Nuevo en OpenRouter: MoonshotAI: Kimi K3.2 Flash  https://openrouter.ai/moonshotai/kimi-k3.2-flash
 2026-12-15  neuphonic: Hugging Face: neuphonic/neutts-mini-1  https://huggingface.co/neuphonic/neutts-mini-1
+2026-12-25  GitHub (repo nuevo): dilmithjone/ninjaone-mcp-katalan: Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.  https://github.com/dilmithjone/ninjaone-mcp-katalan
+2026-12-25  GitHub (repo nuevo): moysesinsan23/clickup-full-bajaren: Connect AI assistants to ClickUp and call API operations through a local MCP server.  https://github.com/moysesinsan23/clickup-full-bajaren
+2026-12-25  GitHub (repo nuevo): farrashaykar/AnywhereMCP: A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, a  https://github.com/farrashaykar/AnywhereMCP
+2026-12-25  GitHub (repo nuevo): dilmithjone/ninjaone-mcp-katalan: Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.  https://github.com/dilmithjone/ninjaone-mcp-katalan
+2026-12-24  inclusionAI: Hugging Face: inclusionAI/Ling-3.3-flash  https://huggingface.co/inclusionAI/Ling-3.3-flash
