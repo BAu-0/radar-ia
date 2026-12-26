@@ -1250,3 +1250,5 @@
 2026-12-24  inclusionAI: Hugging Face: inclusionAI/Ling-3.3-flash  https://huggingface.co/inclusionAI/Ling-3.3-flash
 2026-12-24  ISTA-DASLab: Hugging Face: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF  https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF
 2026-12-17  Zyphra: Hugging Face: Zyphra/ZONOS3-Small  https://huggingface.co/Zyphra/ZONOS3-Small
+2026-12-24  Sauers: Hugging Face: Sauers/daughter-eim1  https://huggingface.co/Sauers/daughter-eim1
+2026-12-26  Hacker News: Abandonment of safe medical advice by LLMs under patient resistance  https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
