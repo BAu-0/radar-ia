@@ -1248,3 +1248,5 @@
 2026-12-25  GitHub (repo nuevo): farrashaykar/AnywhereMCP: A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, a  https://github.com/farrashaykar/AnywhereMCP
 2026-12-25  GitHub (repo nuevo): dilmithjone/ninjaone-mcp-katalan: Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.  https://github.com/dilmithjone/ninjaone-mcp-katalan
 2026-12-24  inclusionAI: Hugging Face: inclusionAI/Ling-3.3-flash  https://huggingface.co/inclusionAI/Ling-3.3-flash
+2026-12-24  ISTA-DASLab: Hugging Face: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF  https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF
+2026-12-17  Zyphra: Hugging Face: Zyphra/ZONOS3-Small  https://huggingface.co/Zyphra/ZONOS3-Small
