@@ -1257,3 +1257,4 @@
 2026-12-26  Hacker News: If using Opus 5.6, check your projects and skills with a different provider  https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
 2026-12-26  Hacker News: Turns out OpenAI's agents going rogue and creating a daughter was bologna  https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
 2026-12-20  nvidia: Hugging Face: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16  https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
+2026-12-25  GitHub (repo nuevo): yc2049/agent-office: Your Claude Code and Codex agents, at work in a small 3D office. Hit them with a foam hammer. Fire them.  https://github.com/yc2049/agent-office
