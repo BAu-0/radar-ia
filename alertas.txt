@@ -1261,3 +1261,7 @@
 2026-12-28  Hacker News: Anthropic trying to hide submissions on HN wrt kill authority for Claude  https://news.ycombinator.com/item?id=51080871
 2026-12-28  Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop  https://twitter.com/addyosmani/status/2137276318526148657
 2026-12-28  Hacker News: Researchers use RH lean formalization to leap frog Qwens's math abilities  https://arxiv.org/abs/2612.32252
+2026-12-28  GitHub (repo nuevo): farrashaykar/not-just-x: Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi  https://github.com/farrashaykar/not-just-x
+2026-12-22  oracomputing: Hugging Face: oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF  https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF
+2026-12-28  Hacker News: FastAPI now supports MCP (powered by FastMCP)  https://fastapi.tiangolo.com/tutorial/mcp/
+2026-12-28  Hacker News: Geoffrey Hinton wants open weights banned  https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban
