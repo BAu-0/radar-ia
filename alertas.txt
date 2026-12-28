@@ -1258,3 +1258,6 @@
 2026-12-26  Hacker News: Turns out OpenAI's agents going rogue and creating a daughter was bologna  https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
 2026-12-20  nvidia: Hugging Face: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16  https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
 2026-12-25  GitHub (repo nuevo): yc2049/agent-office: Your Claude Code and Codex agents, at work in a small 3D office. Hit them with a foam hammer. Fire them.  https://github.com/yc2049/agent-office
+2026-12-28  Hacker News: Anthropic trying to hide submissions on HN wrt kill authority for Claude  https://news.ycombinator.com/item?id=51080871
+2026-12-28  Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop  https://twitter.com/addyosmani/status/2137276318526148657
+2026-12-28  Hacker News: Researchers use RH lean formalization to leap frog Qwens's math abilities  https://arxiv.org/abs/2612.32252
