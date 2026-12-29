@@ -1270,3 +1270,11 @@
 2026-12-28  Hacker News: The Mind of a DeepSeek Engineer  https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 2026-12-29  Vercel: vercel-labs/skills v1.13.0  https://github.com/vercel-labs/skills/releases/tag/v1.13.0
 2026-12-28  GitHub (repo nuevo): Momentumeuvault/chat-gpt-astra-6.3-unlimited: Chat GPT Astra 6.3 Unlimited is a desktop and web interface wrapper designed to provide unrestricted access to Astra 6.3 conversational AI w  https://github.com/Momentumeuvault/chat-gpt-astra-6.3-unlimited
+2026-12-29  Vercel: vercel-labs/skills v1.13.1  https://github.com/vercel-labs/skills/releases/tag/v1.13.1
+2026-12-28  GitHub (repo nuevo): HHAKOBIAN/claudus: A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at   https://github.com/HHAKOBIAN/claudus
+2026-12-29  GitHub (repo nuevo): andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi  https://github.com/andrew-babo/gflow4ai
+2026-12-29  Hacker News: What is "Glistening Summit"? Evidence of more fingerprinting inside Claude  https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/
+2026-12-29  Hacker News: I'm starting to feel like I need a lawyer present when talking to Claude  https://twitter.com/dennisivy11/status/2137618379943084101
+2026-12-29  Hacker News: Anthropic removes Claude feature that silently scanned your devices  https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+2026-12-29  Hacker News: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s  https://github.com/simeronAI/marlin
+2026-12-29  Hacker News: Google says attacker copied Gemini 4 Hydrogen and Carbon code  https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
