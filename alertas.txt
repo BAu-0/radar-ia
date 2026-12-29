@@ -1278,3 +1278,5 @@
 2026-12-29  Hacker News: Anthropic removes Claude feature that silently scanned your devices  https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
 2026-12-29  Hacker News: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s  https://github.com/simeronAI/marlin
 2026-12-29  Hacker News: Google says attacker copied Gemini 4 Hydrogen and Carbon code  https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+2026-12-28  openbmb: Hugging Face: openbmb/MiniCPM-o-5_5  https://huggingface.co/openbmb/MiniCPM-o-5_5
+2026-12-22  inclusionAI: Hugging Face: inclusionAI/Agent-Venus-35BA3B  https://huggingface.co/inclusionAI/Agent-Venus-35BA3B
