@@ -1268,3 +1268,5 @@
 2026-12-20  sand-ai: Hugging Face: sand-ai/MAGI-2  https://huggingface.co/sand-ai/MAGI-2
 2026-12-28  Hacker News: Check if Claude Desktop's hidden device check ran on your computer  https://github.com/LayoutXML/Umber-Finch-check
 2026-12-28  Hacker News: The Mind of a DeepSeek Engineer  https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+2026-12-29  Vercel: vercel-labs/skills v1.13.0  https://github.com/vercel-labs/skills/releases/tag/v1.13.0
+2026-12-28  GitHub (repo nuevo): Momentumeuvault/chat-gpt-astra-6.3-unlimited: Chat GPT Astra 6.3 Unlimited is a desktop and web interface wrapper designed to provide unrestricted access to Astra 6.3 conversational AI w  https://github.com/Momentumeuvault/chat-gpt-astra-6.3-unlimited
