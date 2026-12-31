@@ -1293,3 +1293,7 @@
 2026-12-28  vllm-sr: Hugging Face: vllm-sr/mobius-1-flash  https://huggingface.co/vllm-sr/mobius-1-flash
 2026-12-31  Hacker News: Anthropic Claude Desktop Privacy Class Action Complaint  https://www.hallattorneys.com/dockets/anthropic
 2026-12-31  Hacker News: Request Your Claude Data  https://declauding.org/
+2026-12-29  GitHub (repo nuevo): sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.  https://github.com/sunmodza/picgrep
+2026-12-29  GitHub (repo nuevo): sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.  https://github.com/sunmodza/picgrep
+2026-12-29  GitHub (repo nuevo): sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.  https://github.com/sunmodza/picgrep
+2026-12-31  Hacker News: Claude Sift Beacon Evidence  https://github.com/DavidBellamy/claude-sift-beacon-evidence
