@@ -1288,3 +1288,5 @@
 2026-12-24  facebook: Hugging Face: facebook/stem-fission  https://huggingface.co/facebook/stem-fission
 2026-12-30  Hacker News: How LLMs work, an intuitive and visual guide  https://www.jonathanlhuang.com/llms/
 2026-12-30  Hacker News: Shrooms.md – recreational drugs for your agent  https://github.com/xraymemory/shrooms.md
+2026-12-29  GitHub (repo nuevo): kkmookhey/outpace: Offline DFIR tools and agent skills for Claude Code and Codex: an indicator feed, a log scanner, and skills to investigate and report machin  https://github.com/kkmookhey/outpace
+2026-12-29  GitHub (repo nuevo): kkmookhey/outpace: Offline DFIR tools and agent skills for Claude Code and Codex: an indicator feed, a log scanner, and skills to investigate and report machin  https://github.com/kkmookhey/outpace
