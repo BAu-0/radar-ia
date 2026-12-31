@@ -1297,3 +1297,7 @@
 2026-12-29  GitHub (repo nuevo): sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.  https://github.com/sunmodza/picgrep
 2026-12-29  GitHub (repo nuevo): sunmodza/picgrep: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.  https://github.com/sunmodza/picgrep
 2026-12-31  Hacker News: Claude Sift Beacon Evidence  https://github.com/DavidBellamy/claude-sift-beacon-evidence
+2026-12-31  GitHub (repo nuevo): KinGao294/voicedive: 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-so  https://github.com/KinGao294/voicedive
+2026-12-31  Hacker News: Claude Sift Beacon Evidence  https://github.com/DavidBellamy/claude-sift-beacon-evidence
+2026-12-31  Hacker News: Unrequested "safety" changes by Claude  https://claude-safety-audit.hambonethewise.workers.dev
+2026-12-31  Hacker News: River-1-Base: 2.66T-parameter open-weight model  https://river.ai/river-1-base
