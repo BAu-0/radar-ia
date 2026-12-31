@@ -1290,3 +1290,6 @@
 2026-12-30  Hacker News: Shrooms.md – recreational drugs for your agent  https://github.com/xraymemory/shrooms.md
 2026-12-29  GitHub (repo nuevo): kkmookhey/outpace: Offline DFIR tools and agent skills for Claude Code and Codex: an indicator feed, a log scanner, and skills to investigate and report machin  https://github.com/kkmookhey/outpace
 2026-12-29  GitHub (repo nuevo): kkmookhey/outpace: Offline DFIR tools and agent skills for Claude Code and Codex: an indicator feed, a log scanner, and skills to investigate and report machin  https://github.com/kkmookhey/outpace
+2026-12-28  vllm-sr: Hugging Face: vllm-sr/mobius-1-flash  https://huggingface.co/vllm-sr/mobius-1-flash
+2026-12-31  Hacker News: Anthropic Claude Desktop Privacy Class Action Complaint  https://www.hallattorneys.com/dockets/anthropic
+2026-12-31  Hacker News: Request Your Claude Data  https://declauding.org/
