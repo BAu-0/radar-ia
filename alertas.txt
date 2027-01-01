@@ -1301,3 +1301,6 @@
 2026-12-31  Hacker News: Claude Sift Beacon Evidence  https://github.com/DavidBellamy/claude-sift-beacon-evidence
 2026-12-31  Hacker News: Unrequested "safety" changes by Claude  https://claude-safety-audit.hambonethewise.workers.dev
 2026-12-31  Hacker News: River-1-Base: 2.66T-parameter open-weight model  https://river.ai/river-1-base
+2026-12-31  riverai-org: Hugging Face: riverai-org/River-1-Base  https://huggingface.co/riverai-org/River-1-Base
+2026-12-31  Agnes-AI: Hugging Face: Agnes-AI/Agnes-3.1-Flash  https://huggingface.co/Agnes-AI/Agnes-3.1-Flash
+2026-12-31  Hacker News: Ask HN: Good Alternatives to Claude?  https://news.ycombinator.com/item?id=51139409
