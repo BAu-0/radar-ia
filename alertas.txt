@@ -1304,3 +1304,4 @@
 2026-12-31  riverai-org: Hugging Face: riverai-org/River-1-Base  https://huggingface.co/riverai-org/River-1-Base
 2026-12-31  Agnes-AI: Hugging Face: Agnes-AI/Agnes-3.1-Flash  https://huggingface.co/Agnes-AI/Agnes-3.1-Flash
 2026-12-31  Hacker News: Ask HN: Good Alternatives to Claude?  https://news.ycombinator.com/item?id=51139409
+2026-12-30  GitHub (repo nuevo): lokospace-ai/LokoSpace-AI-Desktop: Multi-agent AI desktop & MIT Plugin SDK (v4.2.0). Bring Claude Code, Codex & DeepSeek Harness into one group chat with SOP human approvals,   https://github.com/lokospace-ai/LokoSpace-AI-Desktop
