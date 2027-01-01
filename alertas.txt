@@ -1305,3 +1305,8 @@
 2026-12-31  Agnes-AI: Hugging Face: Agnes-AI/Agnes-3.1-Flash  https://huggingface.co/Agnes-AI/Agnes-3.1-Flash
 2026-12-31  Hacker News: Ask HN: Good Alternatives to Claude?  https://news.ycombinator.com/item?id=51139409
 2026-12-30  GitHub (repo nuevo): lokospace-ai/LokoSpace-AI-Desktop: Multi-agent AI desktop & MIT Plugin SDK (v4.2.0). Bring Claude Code, Codex & DeepSeek Harness into one group chat with SOP human approvals,   https://github.com/lokospace-ai/LokoSpace-AI-Desktop
+2027-01-01  river: Nuevo en OpenRouter: River: River-1 Base  https://openrouter.ai/river/river-1-base
+2027-01-01  GitHub (repo nuevo): 7shdcd77cb-ship-it/awesome-free-ai-apis: 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with dail  https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis
+2027-01-01  GitHub (repo nuevo): wenfengwang/paddock: #1 open-source platform for building self-improving, always-on agents at scale.  https://github.com/wenfengwang/paddock
+2026-12-31  Agnes-AI: Hugging Face: Agnes-AI/Agnes-3.1-Pro  https://huggingface.co/Agnes-AI/Agnes-3.1-Pro
+2026-12-29  pewdsiepie: Hugging Face: pewdsiepie/Ajax-9B-GGUF  https://huggingface.co/pewdsiepie/Ajax-9B-GGUF
