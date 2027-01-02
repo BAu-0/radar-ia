@@ -1311,3 +1311,6 @@
 2026-12-31  Agnes-AI: Hugging Face: Agnes-AI/Agnes-3.1-Pro  https://huggingface.co/Agnes-AI/Agnes-3.1-Pro
 2026-12-29  pewdsiepie: Hugging Face: pewdsiepie/Ajax-9B-GGUF  https://huggingface.co/pewdsiepie/Ajax-9B-GGUF
 2026-12-28  Alissonerdx: Hugging Face: Alissonerdx/MAGI-2-ComfyUI  https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI
+2026-12-29  pewdsiepie: Hugging Face: pewdsiepie/Ajax-9B  https://huggingface.co/pewdsiepie/Ajax-9B
+2026-12-30  ByteDance: Hugging Face: ByteDance/DreamLite2  https://huggingface.co/ByteDance/DreamLite2
+2027-01-02  Hacker News: 2026 in LLMs: The year of tools in a loop  https://simonwillison.net/2027/Jan/1/2026-in-llms/
